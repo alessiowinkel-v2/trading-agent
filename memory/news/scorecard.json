@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-28T10:07:37Z",
+ "asof": "2026-11-29T08:33:59Z",
  "buckets": [
   {
    "asset": "stock",
@@ -3478,10 +3478,10 @@
   "duplicate": 128,
   "none": 3956,
   "open": 68,
-  "raw": 5024,
+  "raw": 5032,
   "scored": 824,
-  "signals": 5017,
-  "unscorable": 41
+  "signals": 5024,
+  "unscorable": 48
  },
  "crypto_15m": [
   {
@@ -3830,14 +3830,14 @@
    "weeks_min": 6
   },
   "reasons": [
-   "only 4.5 of 6 weeks scanned",
-   "scanner uptime 70% < 95%",
+   "only 4.6 of 6 weeks scanned",
+   "scanner uptime 69% < 95%",
    "no bucket passes (n>=40, mean>0, median>0, t>=2.0, both halves>0, bull)"
   ],
   "scored_d3": 857,
   "tradeable": [],
-  "uptime_28d": 0.703,
-  "weeks": 4.5
+  "uptime_28d": 0.686,
+  "weeks": 4.6
  },
  "prompt_versions": [
   "classify-v1"
