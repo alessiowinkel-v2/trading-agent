@@ -1522,3 +1522,66 @@ CANDIDATE: AMT ref=184.59 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
 EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.2% vs 30.0%). KS-11 cleared, but SAT_SLOTS=0 (positions 2/2 at risk-off cap): expect no satellite entries today unless a slot frees. Candidates planned (WELL, XLF, AMT; 2 sectors). Early close 13:00 ET is not a block. Invested ~50% is structural to risk-off core target 30%; flagged for weekly review.
 
 Health: run 07:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-11-30 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-11-30 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-08
+
+### Regime and sectors
+REGIME risk-off | SPY 728.32 vs SMA200 733.34 (-0.7%) | 7 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+13.11) · 2 XLV (+10.57) · 3 XLY (+8.70) · 4 XLU (+8.14) · 5 XLRE (+7.52) · 6 XLF (+5.62) · 7 XLC (+5.18) · 8 XLB · … · 11 XLK (-9.44)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 728.32 vs SMA200 733.34; 7 consecutive closes below)
+CORE SPYM: 7 sh = $601.37 (31.2%) | target 30.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+SECTOR_COOLDOWNS=XLV: 2 losers in a row, last 2026-11-19 - 4 trading days left
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 18 | G4 67 | G5 48 | G8 42 | ALL 9
+Top 9: PG(XLP) +33.02 · XLP +20.00 · KO(XLP) +19.90 · WELL(XLRE) +18.01 · XLV +17.05 · AMT(XLRE) +13.44 · JNJ(XLV) +11.79 · NUE(XLB) +7.91 · XLF +7.48
+
+### Candidates
+- PG, KO: held (G0). XLP: sector 33.9% > 25% cap. XLV, JNJ: XLV sector cooldown (4 days left).
+
+#### 1. WELL — Welltower (XLRE, rank 5)
+G1-G5, G8 PASS (close 249.69 > 236.31 > 223.76, R5 +2.7%, RS63 +10.2%, stop 7.0% ~232.21, target 284.65, qty 1 = $249.69, 13.0%)
+G6 PASS — next report 2027-02-09 (estimated) >= 2026-12-08 [perplexity: seekingalpha.com/symbol/WELL/earnings]
+G7 PASS — Q3 beat (normalized FFO $1.67, occupancy 88.3%, SS NOI +21.0%) with raised FY guidance (11-24); ~$15.5B senior-housing acquisitions to feed NOI growth. Risk: rate sensitivity.
+News feed: 0 signals (48h).
+CANDIDATE: WELL ref=249.69 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+#### 2. XLF — Financial Select Sector SPDR (XLF, rank 6)
+G1-G5, G8 PASS (close 57.16 > 55.87 > 54.07, R5 +2.8%, RS63 +3.7% rank 6 OK, stop 7.0% ~53.16, target 65.16, qty 5 = $285.80, 14.8%)
+G6 PASS — ETF, no earnings.
+G7 PASS — Rank-6 sector ETF in confirmed uptrend; diversifier outside staples/healthcare/REIT. Risk: thin G3 margin ($1.29 over SMA50).
+CANDIDATE: XLF ref=57.16 stop_pct=7.0 sector=XLF g6=PASS g7=PASS
+
+#### 3. NUE — Nucor (XLB, rank 8)
+G1-G5, G8 PASS (close 256.75 > 253.47 > 230.84, R5 +3.8%, RS63 +7.8% override, stop 7.0% ~238.68, target 292.89, qty 1 = $256.75, 13.3%)
+G6 PASS — next report 2027-01-25 (estimated) >= 2026-12-08 [perplexity: clearthesis.ai/earnings/NUE]
+G7 PASS — Q3 beat on higher steel prices/shipments, upward estimate revisions (11-25), Zacks Rank #1 (11-26), possible early-Dec dividend raise (prospective). Risk: Asian imports despite tariffs (11-24).
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=256.75 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 4. AMT — American Tower (XLRE, rank 5)
+G1-G5, G8 PASS (close 184.93 > 180.15 > 178.35, R5 +2.1%, RS63 +10.3%, stop 7.0% ~171.98, target 210.82, qty 1 = $184.93, 9.6%)
+G6 PASS — next report 2027-02-25 (estimated) >= 2026-12-08 [perplexity: tipranks.com]
+G7 PASS — $525M DISH/EchoStar settlement cash by 12-31 (8-K 11-23); Q3 AFFO $2.87 beat; 2027 tenant-billings growth should improve as DISH churn fades. Risk: rate sensitivity; same sector as WELL.
+News feed: 0 signals (48h).
+CANDIDATE: AMT ref=184.93 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+### Yesterday's candidates (2026-11-27 plan)
+- WELL: not filled: no slots (2/2)
+- XLF: not filled: no slots (2/2)
+- AMT: not filled: no slots (2/2); also G11 spread 6.08%
+- XLP: not planned (sector cap)
+
+### Decision
+EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.2% vs 30.0%). SAT_SLOTS=0 (positions 2/2 at risk-off cap): expect no satellite entries unless a slot frees. Candidates planned: WELL, XLF, NUE, AMT (3 sectors). Invested ~50% is structural to the risk-off core target; already flagged in LESSONS 11-27 for weekly review.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
