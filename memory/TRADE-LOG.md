@@ -810,3 +810,16 @@ KS failing: none
 MISSING_COMMITS: midday 2026-11-27
 **Notes:** Early-close day, no fills; +0.62% vs SPY +1.62%, phase -3.59% vs SPY -5.37%. Invested 50.4% is below the 70% floor for 4 days (risk-off core target 30%, satellites 2/2). Next: Monday 11-30 no blocking event; NFP 12-04.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-11-30 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3) | failing: none
+Core: CORE_ACTION=HOLD (SPYM 7 sh = $602.07, 31.3% vs target 30.0% risk-off, in band) — no order
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| WELL | 249.69 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 11.33%, ask +6.1%) | SKIP | - | - | - |
+| XLF | 57.16 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| NUE | 256.75 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 6.40%) | SKIP | - | - | - |
+| AMT | 184.93 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.39%) | SKIP | - | - | - |
+New positions: none. Maintenance: none.
+Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
