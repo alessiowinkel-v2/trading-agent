@@ -823,3 +823,10 @@ Core: CORE_ACTION=HOLD (SPYM 7 sh = $602.07, 31.3% vs target 30.0% risk-off, in 
 | AMT | 184.93 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.39%) | SKIP | - | - | - |
 New positions: none. Maintenance: none.
 Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-11-30 — Midday (run 13:08 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 7 sh = $605.04, 31.4% vs 30.0% risk-off, in band)
+Stops: KO, PG protected (trailing 7%). Gap exits: none (no satellite below stop). Newsfeed 6h KO/PG: 0 signals. change_today: KO -1.06%, PG +0.05% (no ≤-4%, no perplexity check).
+Exits: none | Retries: WELL SKIP (G9,G11), XLF SKIP (G9), NUE SKIP (G9,G11), AMT SKIP (G9) — no slots 2/2; dropped for today.
+Health: run 13:09 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
