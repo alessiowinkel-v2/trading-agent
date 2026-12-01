@@ -845,3 +845,16 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Flat day (+0.07%) vs SPY +0.63%; risk-off regime keeps invested at 50.3%, 5 days below the 70% floor (known floor/regime conflict, see 11-27 lesson). Tomorrow 2026-12-01: no blocking event in EVENTS.md.
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-01 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3) | failing: none
+Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.5% vs 30.0% risk-off target, in band). Maintenance: none.
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| WELL | 245.35 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.84%) | SKIP | - | - | - |
+| AMZN | 258.74 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| NUE | 258.87 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 6.65%) | SKIP | - | - | - |
+| AMT | 184.57 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.36%) | SKIP | - | - | - |
+New positions: none.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
