@@ -858,3 +858,10 @@ Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.5% vs 30.0% risk-off target, in band). Ma
 | AMT | 184.57 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.36%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-01 — Midday (run 13:08 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3) | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.6% vs 30.0% risk-off target, in band).
+Gap/thesis check: KO -1.6%, PG -0.9% today (no ≥4% drop); both stops in place; newsfeed 0 signals (6h). No exits.
+Retries: AMZN, NUE, AMT SKIP (G9 no slots 2/2; NUE also G11 spread 5.07%, ask +8.4% vs ref). WELL SKIP (G9 no slots; output truncated, verdict line not viewed). All dropped for today. Orders placed: none.
+Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
