@@ -1585,3 +1585,70 @@ CANDIDATE: AMT ref=184.93 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
 EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.2% vs 30.0%). SAT_SLOTS=0 (positions 2/2 at risk-off cap): expect no satellite entries unless a slot frees. Candidates planned: WELL, XLF, NUE, AMT (3 sectors). Invested ~50% is structural to the risk-off core target; already flagged in LESSONS 11-27 for weekly review.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-01 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-01 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-09
+
+### Regime and sectors
+REGIME risk-off | SPY 732.92 vs SMA200 733.60 (-0.1%) | 8 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+9.98) · 2 XLV (+8.13) · 3 XLY (+7.94) · 4 XLC (+7.58) · 5 XLU (+6.65) · 6 XLRE (+4.85) · 7 XLF (+3.80) · 8 XLB · … · 11 XLK (-9.14)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 3 consecutive losers, last 2026-11-19, shown PASS by script).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 732.92 vs SMA200 733.60; 8 consecutive closes below)
+CORE SPYM: 7 sh = $607.30 (31.5%) | target 30.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+SECTOR_COOLDOWNS=XLV: 2 losers in a row, last 2026-11-19 - 3 trading days left
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 43 | G2 68 | G3 20 | G4 65 | G5 47 | G8 41 | ALL 11
+Top 10: PG(XLP) +29.85 · KO(XLP) +16.70 · XLP +15.87 · XLV +14.10 · WELL(XLRE) +13.29 · AMT(XLRE) +11.51 · AMZN(XLY) +9.49 · JNJ(XLV) +7.97 · NUE(XLB) +7.53 · COP(XLE) +7.49
+
+### Candidates
+- PG, KO: held (G0). XLP: sector at cap (>25%). XLV, JNJ: XLV sector cooldown (3 days left). COP: SCREEN_OK but not researched (4 candidates from 3 sectors already; pipeline minimum met).
+
+#### 1. WELL — Welltower (XLRE, rank 6)
+G1-G5, G8 PASS (close 245.35 > SMA50 236.64 > SMA200 223.95, R5 +2.1%, RS63 +8.3%, stop 7.0% ~228.18, target 279.70, qty 1 = $245.35, 12.7%)
+G6 PASS — next report 2027-02-09 (estimated) >= 2026-12-09 [seekingalpha.com/symbol/WELL/earnings]
+G7 PASS — Q3 normalized FFO $1.67 beat ($1.64 cons.) with raised FY26 guidance (11-26); ~$15.5B senior-housing acquisitions feed NOI growth; Barclays PT $273 from $246 (12-01). Risk: rate sensitivity.
+News feed: 0 signals (48h).
+CANDIDATE: WELL ref=245.35 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+#### 2. AMZN — Amazon (XLY, rank 3)
+G1-G5, G8 PASS (close 258.74 > SMA50 255.28 > SMA200 246.33, R5 +4.8%, RS63 +4.1% but XLY rank 3 OK, stop 7.9% ~238.36, target 299.51, qty 1 = $258.74, 13.4%)
+G6 PASS — next report 2027-02-04 (estimated) >= 2026-12-09 [fintwit.ai]
+G7 PASS — Leader of top-3 sector (XLY) in confirmed uptrend; AWS re:Invent 11-30 to 12-04 plus AI/Decart deal (11-24) and holiday retail strength are near-term drivers. Risk: Bernstein flagged AWS usage ~16% below Q3 levels (11-26); insider scheduled sales.
+News feed: 0 signals (48h).
+CANDIDATE: AMZN ref=258.74 stop_pct=7.9 sector=XLY g6=PASS g7=PASS
+
+#### 3. NUE — Nucor (XLB, rank 8)
+G1-G5, G8 PASS (close 258.87 > SMA50 253.68 > SMA200 231.19, R5 +8.0%, RS63 +8.1% override, stop 7.0% ~240.75, target 295.11, qty 1 = $258.87, 13.4%)
+G6 PASS — next report 2027-01-25 (estimated) >= 2026-12-09 [clearthesis.ai/earnings/NUE]
+G7 PASS — Q3 EPS $5.80 vs $2.63 y/y on higher steel prices/shipments; BofA Buy PT $300 (11-24), UBS Buy PT $307; possible early-Dec dividend raise (prospective only). Risk: Asian imports despite tariffs (11-24).
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=258.87 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 4. AMT — American Tower (XLRE, rank 6)
+G1-G5, G8 PASS (close 184.57 > SMA50 180.37 > SMA200 178.33, R5 +0.2%, RS63 +9.5%, stop 7.0% ~171.65, target 210.41, qty 1 = $184.57, 9.6%)
+G6 PASS — next report 2027-02-23 (estimated) >= 2026-12-09 [seekingalpha.com/symbol/AMT/earnings]
+G7 PASS — $525M DISH/EchoStar settlement cash expected by 12-31 (11-24, subject to court approval); EUR1.2B refinancing done (11-25); data-center/tower leasing demand. Risk: rate sensitivity; DISH churn; same sector as WELL.
+News feed: 0 signals (48h).
+CANDIDATE: AMT ref=184.57 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+### Rejected screen passers
+- PG, KO: G0 (held). XLP: sector cap. XLV, JNJ: sector cooldown. COP: not researched (surplus; screen passed).
+
+### Yesterday's candidates (2026-11-30 plan)
+- WELL: not filled: no slots (2/2); G11 spread 11.33%
+- XLF: not filled: no slots (2/2)
+- NUE: not filled: no slots (2/2); G11 spread 6.40%
+- AMT: not filled: no slots (2/2); G11 spread 5.39%
+
+### Decision
+EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.5% vs 30.0%). SAT_SLOTS=0 (positions 2/2 at risk-off cap): expect no satellite entries unless a slot frees. Candidates planned: WELL, AMZN, NUE, AMT (3 sectors). Invested ~50% is structural to the risk-off target (see LESSONS 11-27).
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
