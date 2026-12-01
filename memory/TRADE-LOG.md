@@ -865,3 +865,18 @@ Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.6% vs 30.0% risk-off target, in band).
 Gap/thesis check: KO -1.6%, PG -0.9% today (no ≥4% drop); both stops in place; newsfeed 0 signals (6h). No exits.
 Retries: AMZN, NUE, AMT SKIP (G9 no slots 2/2; NUE also G11 spread 5.07%, ask +8.4% vs ref). WELL SKIP (G9 no slots; output truncated, verdict line not viewed). All dropped for today. Orders placed: none.
 Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-01 - EOD Snapshot (Day 24, Tuesday)
+**Portfolio:** $1,926.32 | **Cash:** $957.25 (49.7%) | **Invested:** 50.3% (risk-off floor 70%, days below: 6) | **Day P&L:** $1.18 (+0.06%) | **Phase P&L:** $-73.68 (-3.68%) | **SPY today:** +0.84% | **SPY phase:** -3.98% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 7 | 90.71 | 87.00 | +1.0% | $-25.97 (-4.1%) | 31.6% | - |
+| KO | satellite | 2 | 94.53 | 94.03 | -2.0% | $-0.99 (-0.5%) | 9.8% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 172.01 | -0.5% | $8.73 (+5.3%) | 8.9% | trailing_stop 7%/hwm 174.56 (440e2534) |
+
+**Fills today:** none
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** No trades; core HOLD, both stops in place, maintenance none. Bot +0.06% vs SPY +0.84% (lagged: 50% in cash/risk-off); phase -3.68% vs SPY -3.98%. Tomorrow 12-02: no blocking event (NFP Fri 12-04).
+Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
