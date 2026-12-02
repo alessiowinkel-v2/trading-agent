@@ -898,3 +898,18 @@ KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | fa
 Core: CORE_ACTION=BUY 4 SPYM (target 50% risk-off per A002, was 30% at open runs) → order ff66f131-e703-4c45-a361-59d623031479 (core-2026-12-02) filled 4 @ 87.16.
 Exits: none (no gap/thesis break; newsfeed 0 signals KO,PG) | Retries: AMZN SKIP (G9), NUE SKIP (G9,G11), ANET SKIP (G9) — dropped for today
 Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-02 - EOD Snapshot (Day 25, Wednesday)
+**Portfolio:** $1,928.05 | **Cash:** $608.61 (31.6%) | **Invested:** 68.4% (risk-off floor 45%, days below: 0) | **Day P&L:** $1.82 (+0.09%) | **Phase P&L:** $-71.95 (-3.60%) | **SPY today:** -0.03% | **SPY phase:** -4.00% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 89.42 | 86.90 | -0.1% | $-27.72 (-2.8%) | 49.6% | - |
+| KO | satellite | 2 | 94.53 | 94.61 | +0.7% | $0.17 (+0.1%) | 9.8% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 174.32 | +1.3% | $11.04 (+6.8%) | 9.0% | trailing_stop 7%/hwm 174.56 (440e2534) |
+
+**Fills today:** buy 4 SPYM @ 87.16 (core-2026-12-02)
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Core topped up to 11 SPYM (49.6% vs 50% risk-off target); no satellite entries (slots 2/2). Bot +0.09% vs SPY -0.03% on the day, phase -3.60% vs SPY -4.00%. Tomorrow (12-03): no blocking event; NFP 12-04.
+Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
