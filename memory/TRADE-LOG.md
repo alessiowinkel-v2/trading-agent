@@ -892,3 +892,9 @@ Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.6% vs 30.0% risk-off target, in band) —
 | ANET | 195.71 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.19%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-02 — Midday (run 13:08 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none (stops KO, PG in place)
+Core: CORE_ACTION=BUY 4 SPYM (target 50% risk-off per A002, was 30% at open runs) → order ff66f131-e703-4c45-a361-59d623031479 (core-2026-12-02) filled 4 @ 87.16.
+Exits: none (no gap/thesis break; newsfeed 0 signals KO,PG) | Retries: AMZN SKIP (G9), NUE SKIP (G9,G11), ANET SKIP (G9) — dropped for today
+Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
