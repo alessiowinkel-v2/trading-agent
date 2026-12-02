@@ -880,3 +880,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** No trades; core HOLD, both stops in place, maintenance none. Bot +0.06% vs SPY +0.84% (lagged: 50% in cash/risk-off); phase -3.68% vs SPY -3.98%. Tomorrow 12-02: no blocking event (NFP Fri 12-04).
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-02 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 7 sh = 31.6% vs 30.0% risk-off target, in band) — no order. Maintenance: none.
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| AMZN | 262.48 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| NUE | 268.83 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| ANET | 195.71 | PASS | PASS | FAIL (no slots 2/2) | PASS | FAIL (spread 5.19%) | SKIP | - | - | - |
+New positions: none.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
