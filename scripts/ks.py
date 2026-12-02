@@ -23,6 +23,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tlib  # noqa: E402
+import rules  # noqa: E402
 
 STATE_JSON = os.path.join(tlib.MEM, "STATE.json")
 STATE_MD = os.path.join(tlib.MEM, "STATE.md")
@@ -340,23 +341,41 @@ def kill_switches(c):
     add("KS-10 stops", not unprotected, "%d satellites, unprotected: %s" % (len(c.sats()), ", ".join(unprotected) or "none"),
         "all protected")
     # KS-11 consecutive satellite losers
-    streak, last_loss = 0, None
+    streak, last_loss, scratches = 0, None, 0
     for t in c.trips:
-        if t["pnl"] < 0:
+        kind = trip_kind(P, t)
+        if kind == "loss":
             streak += 1
             last_loss = c.et_date(t["exit_t"])
+        elif kind == "win":
+            streak, scratches = 0, 0
         else:
-            streak = 0
+            scratches += 1                              # a scratch neither extends nor resets the streak
     cooling = streak >= P["ks11_loss_streak"] and last_loss and c.trading_days_after(last_loss) < P["ks11_cooldown_days"]
-    add("KS-11 loss streak", not cooling, "%d consecutive losers%s" % (streak, " (last %s)" % last_loss if last_loss else ""),
+    add("KS-11 loss streak", not cooling, "%d consecutive losers of %.0f%%+%s%s" % (
+        streak, P.get("ks11_min_loss", 0) * 100, " (last %s)" % last_loss if last_loss else "",
+        ", %d loss(es) under the minimum ignored" % scratches if scratches else ""),
         "< %d (else %d-day pause)" % (P["ks11_loss_streak"], P["ks11_cooldown_days"]))
     # PDT guard
     dtc = int(c.acct.get("daytrade_count") or 0)
     pdt_ok = dtc <= P["pdt_max_daytrades"] and not c.acct.get("pattern_day_trader")
     add("PDT", pdt_ok, "daytrade_count %d%s" % (dtc, ", FLAGGED PDT" if c.acct.get("pattern_day_trader") else ""),
         "<= %d for new satellites" % P["pdt_max_daytrades"])
+    # KS-12 rules integrity: the params block must sit inside the hard limits in scripts/rules.py
+    bad = rules.violations(P)
+    moved = rules.drift() if not bad else ""
+    add("KS-12 rules", not bad, "; ".join(bad) if bad else (moved or "params inside hard limits, matches RULES.json"),
+        "inside hard limits", warn=bool(moved))
     c.ks_rows = rows
     return rows
+
+
+def trip_kind(P, t):
+    """win / loss / scratch. A loss smaller than ks11_min_loss is a scratch: it does not count
+    towards KS-11 or a sector cooldown, and it does not reset them either."""
+    if t["pnl"] >= 0:
+        return "win"
+    return "loss" if t["pnl_pct"] <= -P.get("ks11_min_loss", 0) else "scratch"
 
 
 def sector_cooldowns(c):
@@ -366,8 +385,8 @@ def sector_cooldowns(c):
     out = {}
     n, days = int(c.P["sector_loss_streak"]), c.P["sector_cooldown_days"]
     for s, ts in by_sector.items():
-        last = ts[-n:]
-        if len(last) == n and all(t["pnl"] < 0 for t in last):
+        last = [t for t in ts if trip_kind(c.P, t) != "scratch"][-n:]
+        if len(last) == n and all(trip_kind(c.P, t) == "loss" for t in last):
             d = c.et_date(last[-1]["exit_t"])
             left = days - c.trading_days_after(d)
             if left > 0:
@@ -381,7 +400,7 @@ def flags(c):
     blocked = bool(c.acct.get("trading_blocked") or c.acct.get("account_blocked"))
     c.paused = tlib.paused()
     c.orders_allowed = not ({"KS-6", "KS-8", "KS-9"} & failed) and not blocked
-    c.buys_allowed = c.orders_allowed and not ({"KS-1", "KS-2", "KS-3", "KS-7"} & failed) and not c.paused
+    c.buys_allowed = c.orders_allowed and not ({"KS-1", "KS-2", "KS-3", "KS-7", "KS-12"} & failed) and not c.paused
     c.sat_allowed = c.buys_allowed and not ({"KS-4", "KS-5", "KS-10", "KS-11", "PDT"} & failed)
     maxpos = c.P["sat_max_positions_riskoff"] if c.reg["state"] == "risk-off" else c.P["sat_max_positions"]
     c.maxpos = int(maxpos)
@@ -403,10 +422,22 @@ def core_plan(c):
     core_qty = float(cp["qty"]) if cp else 0.0
     core_mv = c.mv(cp) if cp else 0.0
     sat = c.sat_pct()
+    reserve = 0.0                                  # cash kept free for satellite slots (risk-on, core_fill_idle)
     if "KS-3" in c.failed:
-        target, why = P["core_riskoff_target"], "KS-3 halt"
+        target, why = P.get("ks3_core_target", P["core_riskoff_target"]), "KS-3 halt"
     elif c.reg["state"] == "risk-off":
         target, why = P["core_riskoff_target"], "risk-off"
+    elif P.get("core_fill_idle"):
+        # The core takes everything the satellites cannot use: 100% - cash reserve - satellites held
+        # - room kept for the free slots. With every slot free this is the base target.
+        free = max(0, int(P["sat_max_positions"]) - len(c.sats()) - len(getattr(c, "pending_sat", [])))
+        reserve = min(free * P["sat_max_pct"], P["sat_total_max"] - sat, 1 - P["cash_min"] - P["core_target_base"])
+        if reserve < P["sat_min_pct"]:
+            reserve = 0.0                          # too small to fund a minimum-size satellite
+        target = min(max(1 - P["cash_min"] - sat - reserve, P["core_target_min"]), P["core_target_max"])
+        why = "risk-on: 100%% - cash %.0f%% - satellites %.1f%% - %.0f%% kept for %d free slot%s, clamped %.0f-%.0f%%" % (
+            P["cash_min"] * 100, sat * 100, reserve * 100, free, "" if free == 1 else "s",
+            P["core_target_min"] * 100, P["core_target_max"] * 100)
     else:
         target = min(max(P["core_target_base"] - sat, P["core_target_min"]), P["core_target_max"])
         why = "risk-on: %.0f%% - satellites %.1f%%, clamped %.0f-%.0f%%" % (
@@ -425,13 +456,14 @@ def core_plan(c):
         return "BLOCKED (%s)" % ", ".join(sorted(c.failed & {"KS-6", "KS-8", "KS-9"}) or ["account blocked"])
     if pct < target:
         if not c.buys_allowed:
-            return "BLOCKED buy (%s)" % (", ".join(sorted(c.failed & {"KS-1", "KS-2", "KS-3", "KS-7"})) or "paused: %s" % c.paused)
+            return "BLOCKED buy (%s)" % (", ".join(sorted(c.failed & {"KS-1", "KS-2", "KS-3", "KS-7", "KS-12"})) or "paused: %s" % c.paused)
         px = c.price(c.core, "buy")
         if not px:
             return "BLOCKED (no %s quote)" % c.core
         limit = round(px * 1.001, 2)
         qty = int(round((target * E - core_mv) / limit))
-        qty = min(qty, int(math.floor((c.cash_avail - P["cash_min"] * E) / limit)), int(os.environ.get("MAX_ORDER_QTY", "25")))
+        qty = min(qty, int(math.floor((c.cash_avail - (P["cash_min"] + reserve) * E) / limit)),
+                  int(os.environ.get("MAX_ORDER_QTY", "25")))
         if qty < 1:
             return "HOLD (below band but cash reserve allows 0 shares)"
         body = {"symbol": c.core, "qty": str(qty), "side": "buy", "type": "limit", "limit_price": "%.2f" % limit,
@@ -475,7 +507,8 @@ def maintenance(c):
             bad, " (unprotected: %s)" % ", ".join(c.unprotected) if c.unprotected else "")]
     if "KS-3" in c.failed:
         acts.append("KS-3 HALT: cancel every satellite stop, close every satellite (alpaca.sh close SYM), "
-                    "sell core down to %.0f%%, alert the user. Manual reset required." % (c.P["core_riskoff_target"] * 100))
+                    "sell core down to %.0f%%, alert the user. Manual reset required."
+                    % (c.P.get("ks3_core_target", c.P["core_riskoff_target"]) * 100))
     for sym in c.unprotected:
         p = next(p for p in c.positions if p["symbol"] == sym)
         px = float(p.get("current_price") or 0)
@@ -514,6 +547,26 @@ def maintenance(c):
 
 
 # ================================================================ --check
+def entry_price(P, q):
+    """(price, limit, basis) for a satellite buy.
+
+    A tight quote is used as before (limit = ask + 0.1%). Real-time quotes are IEX, not NBBO,
+    and often show a 3-10% spread on liquid large caps; such a quote says nothing about the
+    real market, so the price then comes from the last trade and the limit caps what we pay
+    at last trade + max_spread. A limit that is too low simply does not fill."""
+    if not q:
+        return 0, 0, "no snapshot"
+    ask, last, spread = q["ask"], q["last"], q["spread"]
+    if ask > 0 and spread is not None and spread <= P["max_spread"]:
+        return ask, round(ask * 1.001, 2), "ask (quote spread ok)"
+    if last > 0 and q["status"] == "OK":
+        cap = last * (1 + P["max_spread"])
+        limit = round(min(cap, ask * 1.001) if ask > 0 else cap, 2)
+        return last, limit, "last trade (quote spread %s ignored: IEX quote, not NBBO)" % (
+            "n/a" if spread is None else "%.2f%%" % (spread * 100))
+    return (ask or last or 0), 0, "no usable price (wide quote and no fresh trade)"
+
+
 def check(c, spec):
     sym = spec.partition(":")[0].upper()
     P, E = c.P, c.equity
@@ -534,8 +587,7 @@ def check(c, spec):
     except tlib.AlpacaError:
         snap = None
     q = tlib.quote_from_snapshot(snap, bool(c.clock.get("is_open")), c.now) if snap else None
-    ask = q["ask_or_last"] if q else 0
-    limit = round(ask * 1.001, 2) if ask else 0
+    ask, limit, basis = entry_price(P, q)
     stop = atr_stop_pct(c, sym, ask) if ask else P["stop_max"]
     cash_avail = c.cash_avail - c.sim["cash"]
     budget = min(P["sat_max_pct"] * E, cash_avail - P["cash_min"] * E)
@@ -545,7 +597,7 @@ def check(c, spec):
     gates.append(("G8", g8, "qty %d @ limit %.2f = %s (%.1f%% of equity; budget %s, min %.0f%%); trailing stop %.1f%%"
                   % (qty, limit, money(size), size / E * 100 if E else 0, money(budget), P["sat_min_pct"] * 100, stop * 100)))
     if ask and ask > P["sat_price_max_pct"] * E:
-        gates[1] = ("G1", False, "ask %.2f above the %.0f%%-of-equity price cap %s" % (ask, P["sat_price_max_pct"] * 100,
+        gates[1] = ("G1", False, "price %.2f above the %.0f%%-of-equity price cap %s" % (ask, P["sat_price_max_pct"] * 100,
                                                                                     money(P["sat_price_max_pct"] * E)))
     sec_pos = [p for p in c.sats() if tlib.sector_of(p["symbol"]) == sector]
     sec_n = len(sec_pos) + c.sim["sector_n"][sector]
@@ -580,12 +632,13 @@ def check(c, spec):
     else:
         r = float(ref) if ref else 0
         dev = ask / r - 1 if r else None
-        ok = q["status"] == "OK" and q["spread"] is not None and q["spread"] <= P["max_spread"] \
+        ok = q["status"] == "OK" and bool(limit) \
             and dev is not None and abs(dev) <= P["max_ref_deviation"] and bool(c.clock.get("is_open"))
-        gates.append(("G11", ok, "market %s, status %s, last trade %s min, spread %s, ask %.2f vs ref %s (%s; max +/-%.0f%%)" % (
+        gates.append(("G11", ok, "market %s, status %s, last trade %s min, quote spread %s, price %.2f from %s, "
+                      "limit %.2f, vs ref %s (%s; max +/-%.0f%%)" % (
             "open" if c.clock.get("is_open") else "CLOSED", q["status"],
             "n/a" if q["age_min"] is None else "%.0f" % q["age_min"],
-            "n/a" if q["spread"] is None else "%.2f%%" % (q["spread"] * 100), ask, ref or "none",
+            "n/a" if q["spread"] is None else "%.2f%%" % (q["spread"] * 100), ask, basis, limit, ref or "none",
             tlib.fmt_pct(dev), P["max_ref_deviation"] * 100)))
     for g, ok, why_ in gates:
         out.append("  %s %s - %s" % (g, "PASS" if ok else "FAIL", why_))

@@ -3,7 +3,7 @@
 The satellite universe. `scripts/screen.py` screens every row below plus the 11 sector ETFs (XLK XLF XLE XLV XLI XLY XLP XLU XLB XLRE XLC) every morning.
 Gate G1 drops names whose share price exceeds 15% of equity (≈$300 at $2,000) automatically — the expensive names stay listed for when capital grows.
 
-Rules: the agent may propose additions/removals in the Friday review (max 5 per month, with a reason); the user edits this table. Keep the column order — `tlib.py` parses it.
+Rules: the agent adds/removes rows only with `python3 scripts/rules.py watchlist add|remove …` in the Friday review (max 5 changes per 30 days, with evidence; logged in RULES-CHANGELOG.md). Never edit this table by hand. Keep the column order — `tlib.py` parses it.
 "Earnings months" is a hint only: gate G6 must still confirm the actual date.
 
 | Ticker | Sector ETF | Name | Earnings months (hint) | Added | Note |

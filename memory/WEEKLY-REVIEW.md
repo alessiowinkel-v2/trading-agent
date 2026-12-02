@@ -26,15 +26,21 @@ Phase 1 reviews: `memory/archive/phase1-2026/WEEKLY-REVIEW.md`.
 (paste the GATE line, counts and tradeable buckets from `bash scripts/memtail.sh memory/NEWS-SCORECARD.md 1`, or "scorer not yet running")
 
 ### Grade: <A–F>
-Caps applied: none / "PASS candidate with free slots but 0 entries → max C" / "invested < 70% on ≥2 EODs → max C−" / "planned order without outcome → max D"
+Caps applied: none / "PASS candidate with free slots but 0 entries → max C" / "invested below the regime floor on ≥2 EODs → max C−" / "planned order without outcome → max D" / "rule edited outside rules.py or a due review undecided → max D"
 One honest sentence on why.
 
 ### What worked (≤3) / What didn't (≤3)
 
 ### Lessons (also appended to LESSONS.md)
 
-### Suggestions for the user (never applied by the agent)
-- … (include: EVENTS.md runway if < 8 weeks of dates remain; watchlist changes, max 5/month)
+### Rule changes (only via `scripts/rules.py`)
+- Status: (paste the lines above the table from `python3 scripts/rules.py status`)
+- Reviews decided: <ID> kept/reverted — measured result vs expected effect; or none due
+- New: <ID> <param old -> new> — evidence (dates/backtest line), expected effect, review date; or none (the normal week)
+- Refused: (any `REFUSED` line, verbatim) or none
+
+### Change requests for the user
+- … (anything that needs code or is user-only: new gates, script fixes, safety limits, graduation)
 
 ### Graduation checklist (TRADING-STRATEGY.md)
 1–11: ✅ / 🟡 / ❌ with one line of evidence each
