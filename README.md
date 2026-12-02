@@ -35,6 +35,7 @@ scripts/notify.sh         webhook alerts                   scripts/perplexity.sh
 scripts/gitpush.sh        commit + push to main            scripts/memtail.sh    read the tail of a log
 scripts/watchdog.sh       cadence check (GitHub Actions)   scripts/selftest.sh   end-to-end self-test
 scripts/tlib.py           shared library (ET time, indicators, params)
+scripts/rules.py          rule changes by the agent: hard limits, evidence, changelog      scripts/backtest.py  regime/core backtest on SPY
 scripts/newsscan.sh/.py   news-sleeve scanner (run every 15 min by newsloop.sh in Actions)   scripts/newslib.py  news helpers
 scripts/newsclassify.py   headline -> signal (Claude API, strict JSON)     scripts/claude.sh   Messages API wrapper
 scripts/newsfeed.sh       recent signals for the routines (read-only)      scripts/prompts/    classifier prompt + schema
@@ -42,6 +43,7 @@ scripts/newsscore.py      nightly outcome scoring + NEWS-SCORECARD.md    scripts
 site/                     dashboard page (vanilla JS, no secrets)           memory/NEWS-SCORECARD.md  gate status + buckets
 memory/NEWS-UNIVERSE.md   news-sleeve universe   memory/news/        raw headlines, signals, scanner state
 memory/TRADING-STRATEGY.md   rules + params block   memory/KILL-SWITCHES.md   halts
+memory/RULES-CHANGELOG.md    every rule change      memory/RULES.json         its machine record
 memory/WATCHLIST.md          satellite universe     memory/EVENTS.md          FOMC/CPI/NFP days
 memory/PROJECT-CONTEXT.md    phase + account block  memory/STATE.md/.json     written by ks.py
 memory/RESEARCH-LOG.md, TRADE-LOG.md, WEEKLY-REVIEW.md, LESSONS.md, notifications/YYYY-MM.md
@@ -73,7 +75,8 @@ plans/news-sleeve/           news-signal research sleeve: PLAN.md, STATUS.md, on
 
 - **Daily**: read the EOD message. No EOD message by 18:00 ET = incident: check claude.ai/code/routines.
 - **Weekly**: read the Friday review in `memory/WEEKLY-REVIEW.md`, then add `Reviewed: YYYY-MM-DD` under it (graduation criterion 10).
-- **Quarterly**: extend `memory/EVENTS.md` from the Fed and BLS calendars (the weekly review warns when < 8 weeks remain).
+- **Quarterly**: check `memory/EVENTS.md` against the Fed and BLS calendars (the weekly review now adds dates itself when < 8 weeks remain, and logs each one).
+- **Rule changes**: the agent tunes its own rules in the Friday review through `scripts/rules.py` — params inside the hard limits at the top of that file, watchlist rows, event dates — with evidence, a review date and a message to you for each change. Read `memory/RULES-CHANGELOG.md`. Undo one with `python3 scripts/rules.py revert <ID> --reason "…"` (or edit the params block and run `python3 scripts/rules.py adopt --reason "…"`); stop all of it by committing `memory/RULES-FROZEN.flag`. To widen or narrow what the agent may change, edit the tables at the top of `scripts/rules.py`. On a live account the script refuses agent changes.
 - **Pause**: commit `memory/PAUSED.flag` (any content). Buys stop immediately; stops and exits continue. **Resume**: delete it and commit.
 - **Model changes**: routines use `claude-sonnet-5-5`; if behaviour shifts after a model update, pause and review.
 
@@ -82,5 +85,5 @@ plans/news-sleeve/           news-signal research sleeve: PLAN.md, STATUS.md, on
 1. Open and fund a **separate live Alpaca account with $2,000** (start the application early — approval and ACH settlement take days).
 2. In `memory/PROJECT-CONTEXT.md`: `phase: 2-live`, new `start_date`, `start_equity: 2000`, the live `account_number`. Commit.
 3. In the cloud environment only: `ALPACA_ENDPOINT=https://api.alpaca.markets/v2`, the live keys (preferably as network secrets), `LIVE_TRADING_CONFIRMED=yes`, `MAX_LIVE_EQUITY=3000`. Preflight and alpaca.sh refuse live trading without the confirmation flag; KS-9 halts if the account number or equity doesn't match.
-4. Week 1: core only (pause satellites by temporarily setting `sat_max_positions: 0` in the params block). Weeks 2–3: `sat_max_positions: 2`. Week 4+: 3.
+4. Week 1: core only (pause satellites by temporarily setting `sat_max_positions: 0` in the params block). Weeks 2–3: `sat_max_positions: 2`. Week 4+: 3. After each hand edit run `python3 scripts/rules.py adopt --reason "…"` so KS-12 stops warning; on a live account the agent itself cannot change rules.
 5. Stop or delete the paper routines' environment so only one account is traded. Rollback: commit `memory/PAUSED.flag`, or point `ALPACA_ENDPOINT` back to paper.

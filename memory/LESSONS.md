@@ -1,7 +1,7 @@
 # Lessons
 
 What the agent has learned. Every routine reads the "Standing lessons" section (first ~60 lines) and the newest dated entries (`bash scripts/memtail.sh memory/LESSONS.md 3`).
-Append new dated entries at the bottom. A lesson may suggest a rule; only the user changes TRADING-STRATEGY.md.
+Append new dated entries at the bottom. A lesson may suggest a rule; rules change only in the Friday review through `scripts/rules.py`.
 Full Phase-1 lessons (359 lines) are archived in `memory/archive/phase1-2026/LESSONS.md`.
 
 ## Standing lessons
@@ -50,7 +50,7 @@ Currently empty. Add a ticker with a reason only after repeated bad decisions on
 ## YYYY-MM-DD — Lesson title
 **Context**: what happened (with numbers from the logs)
 **Insight**: what we learned
-**Suggested rule change**: none / proposal for the user (never edit the strategy yourself)
+**Suggested rule change**: none / param and value for the Friday review to weigh (never hand-edit the strategy)
 ```
 
 ---

@@ -1,7 +1,7 @@
 # Trading Strategy (v2 — core + satellite)
 
-The agent may NOT edit this file. Suggest changes in the Friday review; the user decides.
-Every number the scripts use comes from the `params` block below — the text explains it, the block is the law.
+Every number the scripts use comes from the `params` block at the bottom — the text explains it, the block is the law. Where the text and the block differ, the block wins (`python3 scripts/rules.py status` prints the live values).
+The agent may change these rules, but only through `scripts/rules.py` in the weekly review — see "Changing the rules". Never edit this file by hand.
 
 ## Mission
 Beat SPY with lower max drawdown by **always** holding a core index sleeve and adding satellite stock picks under gates computed from real price data.
@@ -23,16 +23,18 @@ Idle capital is not neutral: it is a position that earns 0% while SPY earns its 
 
 | Sleeve | Rule |
 |--------|------|
-| Core (SPYM, always held) | target = clamp(75% − satellite%, 55%, 80%); rebalance only when actual is more than ±5pp from target |
-| Core in risk-off regime | target 30% |
+| Core (SPYM, always held) | target = clamp(100% − cash reserve − satellites held − room kept for free satellite slots, 55%, 80%); rebalance only when actual is more than ±5pp from target |
+| Room kept for free slots | min(free slots × 15%, 35% − satellites held, 20%); counted as 0 when it is below the 8% minimum satellite size. With every slot free the core target is 75%; with every slot full the core takes the cash no satellite can use (`core_fill_idle: 1`; `0` restores the old `75% − satellite%` rule) |
+| Core in risk-off regime | target 50% (`core_riskoff_target`) |
 | Satellites | ≤3 positions (≤2 in risk-off); each ≤15% and ≥8% of equity; total ≤35%; ≤2 per sector and ≤25% of equity per sector; share price ≤15% of equity |
 | Cash | ≥5% of equity at all times |
-| Deployment floor (health metric) | invested ≥70% at EOD — structural: with no satellites the core sits at 75% ±5pp |
+| Deployment floor (health metric) | invested ≥70% at EOD in risk-on (with no satellites the core sits at 75% ±5pp); ≥45% in risk-off (`deploy_floor_riskoff` = risk-off core target minus the band) |
 
 Whole-share sizing at $2,000: one satellite is usually 1–2 shares (sizes snap to 8–15%), so "3 satellites" is realistically two full positions plus one small one. That is expected.
 
 ## Regime filter (the core's only risk rule)
 - SPY vs its 200-day SMA on completed daily closes. Risk-off after 3 consecutive closes below; back to risk-on after 3 consecutive closes above. Replayed from bars every run (`ks.py`, `screen.py sectors`) — never carried in a log.
+- Risk-off halves nothing by panic: it trims the core to `core_riskoff_target` and caps satellites at 2. Check any change to these two numbers with `python3 scripts/backtest.py regime` first.
 - The core has **no trailing stop and no −7% cut**. A stop on a 55–80% index sleeve would sell every ordinary correction and recreate Phase 1's cash drag.
 
 ## Core orders
@@ -56,7 +58,7 @@ Every candidate gets a table with every gate as PASS/FAIL **and its number**. G1
 | G8 | Stop = max(7%, 2×ATR14/price), capped at 10%; target ≥ entry + 2×risk; qty = floor(min(15% of equity, cash − 5% reserve) / limit) ≥ 1 and ≥ 8% of equity | screen.py / ks.py |
 | G9 | Slots: ≤2 entries today, ≤3 this week, position/sector/total caps, cash reserve, `daytrade_count` ≤1, no kill switch, no sector cooldown | ks.py |
 | G10 | Today is not an FOMC / CPI / NFP day listed in EVENTS.md | preflight / ks.py |
-| G11 | Market open; last trade ≤15 min old; spread ≤1%; ask within ±3% of the research reference price | ks.py |
+| G11 | Market open; last trade ≤15 min old; entry price within ±3% of the research reference price. Entry price = the ask when the quote spread is ≤1%; otherwise the last trade, with the buy limit capped at last trade +1% (real-time quotes are IEX, not NBBO — a wide IEX quote is not a reason to skip, the limit is the protection) | ks.py |
 
 ## Timing blocks — CLOSED list
 No **new satellite entries** on exactly these days, as listed in `memory/EVENTS.md`:
@@ -79,8 +81,20 @@ Core orders and all exits are never blocked. Citing a block that is not on this 
 - Manual close only if price is below the stop level and the stop order is missing/unfilled (gap), or on a logged thesis break (fraud, failed M&A, guidance withdrawn). Cancel the stop first, then `alpaca.sh close SYM`.
 - No separate −7% hard cut — the ATR-based trailing stop is the cut.
 - Two consecutive losing satellites in one sector → no new entries in that sector for 10 trading days (ks.py tracks it).
+- A loss smaller than `ks11_min_loss` (2%) is a scratch: it counts neither for the sector rule nor for KS-11, and it does not reset them.
+
+## Changing the rules
+The agent tunes its own rules; the user sets the outer limits and can undo anything.
+- **How**: only `python3 scripts/rules.py …`, only in the weekly review (the script refuses outside Friday 16:00 ET – Monday 09:00 ET, on a live account, or while `memory/RULES-FROZEN.flag` exists). It edits the file, logs the change in `memory/RULES-CHANGELOG.md` and messages the user. A hand edit of the params block shows up as KS-12 WARN until the user runs `rules.py adopt`.
+- **What**: the numbers in the params block inside their hard limits (`rules.py status` lists them), WATCHLIST.md rows (≤5 changes per 30 days, never leveraged/inverse products) and new FOMC/CPI/NFP dates in EVENTS.md.
+- **Budget**: at most 2 param changes per week, one step per change, 14 days between changes of the same param.
+- **Evidence standard**: every change names the dates and numbers that justify it and the measurable effect expected. One bad week is not evidence: a pattern needs ≥3 occurrences in the logs or a backtest (`scripts/backtest.py`). When in doubt, change nothing.
+- **Review**: every change gets a review date (default 14 days). At that weekly review the agent compares the result with the expected effect and runs `keep` or `revert`. An unreviewed change blocks further changes to that param.
+- **Never by the agent**: loosening a safety limit (KS-1/2/3/4, PDT, cash reserve — stricter is allowed); the deployment floors and the graduation criteria (the agent does not move its own goalposts); the instrument list under "Never"; the closed list of timing blocks; PROJECT-CONTEXT.md; `scripts/` and `routines/`. A rule that needs new code is written up as a change request in the weekly review.
+- **No rules the scripts cannot check.** A new idea is either a param, a watchlist row or a change request — never a sentence the agent promises to follow.
 
 ## Graduation (Phase 1b paper → Phase 2 live) — all required, after ≥4 weeks
+The user owns this section; the agent never changes it.
 1. ≥15 trading days in which all four daily routines committed `OK` or `SKIPPED`
 2. Core bought on Day 1 and ≥1 later core rebalance filled
 3. ≥4 satellite entries filled, ≥2 closed, each with a verified trailing stop placed in the same session
@@ -99,9 +113,11 @@ core_target_base: 0.75        # core target = clamp(base - satellite%, min, max)
 core_target_min: 0.55
 core_target_max: 0.80
 core_band: 0.05               # rebalance only outside target +/- band
-core_riskoff_target: 0.30
+core_riskoff_target: 0.5
+core_fill_idle: 1             # 1 = the core also takes cash no satellite slot can use
 cash_min: 0.05
-deploy_floor: 0.70            # EOD health metric
+deploy_floor: 0.70            # EOD health metric (risk-on)
+deploy_floor_riskoff: 0.45    # EOD health metric (risk-off)
 regime_confirm_days: 3
 sat_max_positions: 3
 sat_max_positions_riskoff: 2
@@ -129,11 +145,13 @@ pdt_max_daytrades: 1
 ks1_daily_dd: 0.03
 ks2_weekly_dd: 0.07
 ks3_total_dd: 0.15
+ks3_core_target: 0.30         # a KS-3 halt sells the core down to this
 ks4_position_max: 0.20
 ks9_equity_low: 0.5
 ks9_equity_high: 1.5
 ks11_loss_streak: 3
 ks11_cooldown_days: 5
+ks11_min_loss: 0.02              # a satellite loss smaller than this is a scratch, not a loser
 sector_loss_streak: 2
 sector_cooldown_days: 10
 ```

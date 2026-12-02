@@ -1,7 +1,7 @@
 # Events — the ONLY timing blocks
 
 On these dates no NEW satellite entries are placed (gate G10). Nothing else is ever a timing block (see TRADING-STRATEGY.md). Core orders and exits are never blocked.
-Owner: the user. Update quarterly from the official calendars; the agent may not edit this file but must flag in the Friday review when fewer than 8 weeks of dates remain.
+Update from the official calendars. When fewer than 8 weeks of dates remain, the Friday review adds the next ones with `python3 scripts/rules.py event add <DATE> <FOMC|CPI|NFP> --source "<url>"`. The agent only ever adds FOMC/CPI/NFP dates; removing a date or adding another kind of event is the user's.
 
 - FOMC: decision day (2nd day of the meeting) — federalreserve.gov/monetarypolicy/fomccalendars.htm. 2027 dates are tentative until confirmed at the preceding meeting.
 - CPI: bls.gov/schedule/news_release/cpi.htm

@@ -58,5 +58,6 @@ It commits `memory/` and pushes to **main** (alerting the user itself if the pus
 ## Honesty
 - A failed tool call is reported as failed, with the error text.
 - If you break or stretch a rule, say so first — in the record and in the notification.
-- Never edit TRADING-STRATEGY.md, KILL-SWITCHES.md, WATCHLIST.md, EVENTS.md, PROJECT-CONTEXT.md, STATE.*, routines/ or scripts/. Suggestions go into the Friday review.
+- **Rules change only through `python3 scripts/rules.py`, and only in the weekly routine.** Never hand-edit TRADING-STRATEGY.md, KILL-SWITCHES.md, WATCHLIST.md, EVENTS.md, RULES.json or RULES-CHANGELOG.md; never touch PROJECT-CONTEXT.md, STATE.*, routines/ or scripts/. If `rules.py` prints `REFUSED`, that is final. Outside the weekly routine a rule idea goes into LESSONS.md as a suggestion.
+- `KS-12 rules` FAIL (params outside the hard limits) → no buys; WARN (params edited outside rules.py) → say so in the record and the notification.
 - The only timing blocks are the FOMC/CPI/NFP days in EVENTS.md (`EVENT_TODAY`). Never invent another.

@@ -201,7 +201,13 @@ class H(BaseHTTPRequestHandler):
         b = bars_for(sym)
         px = price(sym)
         t = iso(now() - dt.timedelta(minutes=1))
-        return {"latestTrade": {"p": px, "t": t}, "latestQuote": {"bp": round(px * 0.9995, 2), "ap": round(px * 1.0005, 2), "t": t},
+        lo, hi = 0.9995, 1.0005
+        wide = os.environ.get("MOCK_WIDE_FILE", "")   # symbols listed in this file get an IEX-style 6% quote spread
+        if wide and os.path.exists(wide):
+            with open(wide, encoding="utf-8") as f:
+                if sym in f.read().split():
+                    lo, hi = 0.97, 1.03
+        return {"latestTrade": {"p": px, "t": t}, "latestQuote": {"bp": round(px * lo, 2), "ap": round(px * hi, 2), "t": t},
                 "dailyBar": b[-1], "prevDailyBar": b[-2], "minuteBar": b[-1]}
 
     # ------------------------------------------------------------ news + crypto (news sleeve)

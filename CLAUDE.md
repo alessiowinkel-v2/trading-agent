@@ -7,7 +7,7 @@ A news-signal research sleeve runs beside the routines (GitHub Actions scanner, 
 
 ## Where things are
 - Running a routine: `routines/COMMON.md`, then your routine file in `routines/`. Follow the STEPs exactly.
-- Rules: `memory/TRADING-STRATEGY.md` (with the `params` block the scripts read) and `memory/KILL-SWITCHES.md`.
+- Rules: `memory/TRADING-STRATEGY.md` (with the `params` block the scripts read) and `memory/KILL-SWITCHES.md`. Rule changes: `scripts/rules.py` (hard limits live there), `scripts/backtest.py` (evidence), `memory/RULES-CHANGELOG.md`.
 - Universe and calendar: `memory/WATCHLIST.md`, `memory/EVENTS.md` (the only timing blocks).
 - State: `memory/STATE.md`; logs `memory/RESEARCH-LOG.md`, `TRADE-LOG.md`, `WEEKLY-REVIEW.md`, `LESSONS.md`. Phase 1 archive: `memory/archive/phase1-2026/`.
 
@@ -18,7 +18,8 @@ A news-signal research sleeve runs beside the routines (GitHub Actions scanner, 
 - **Every run records and commits** via `scripts/gitpush.sh` (pushes to main, never force). No `.env` in the cloud.
 - **Only FOMC / CPI / NFP days in EVENTS.md block new satellite entries.** Nothing else is a timing block.
 - **Alert the user** on fills, kill switches and failures; if `notify.sh` fails, say so in the commit subject.
-- Never edit the strategy, kill switches, watchlist, events, project context, routines or scripts. Suggest changes in the Friday review.
+- **The agent changes its own rules only through `scripts/rules.py`, in the Friday review** (params inside hard limits, watchlist rows, event dates; evidence + review date; logged in `memory/RULES-CHANGELOG.md`; user is messaged). Never hand-edit the strategy, kill switches, watchlist or events. Routines never touch project context, routines or scripts; safety limits only get stricter; graduation criteria and deployment floors are the user's.
+- User controls: `rules.py revert <ID>`, `memory/RULES-FROZEN.flag` (freezes rule changes), `memory/PAUSED.flag` (stops buys).
 
 ## Alpaca gotchas (the scripts handle these; know them)
 - `qty` and `trail_percent` are strings in order JSON. Whole shares only — fractional orders can't carry GTC trailing stops.
