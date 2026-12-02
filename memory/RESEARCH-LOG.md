@@ -1652,3 +1652,59 @@ CANDIDATE: AMT ref=184.57 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
 EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.5% vs 30.0%). SAT_SLOTS=0 (positions 2/2 at risk-off cap): expect no satellite entries unless a slot frees. Candidates planned: WELL, AMZN, NUE, AMT (3 sectors). Invested ~50% is structural to the risk-off target (see LESSONS 11-27).
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-02 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-02 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-10
+
+### Regime and sectors
+REGIME risk-off | SPY 739.05 vs SMA200 733.89 (+0.7%) | 1 consecutive close above | flip needs 3 consecutive closes on the other side
+Top: 1 XLY (+8.18) · 2 XLC (+8.10) · 3 XLP (+6.30) · 4 XLU · 5 XLV · 6 XLI · 7 XLF · 8 XLRE · 9 XLB · 10 XLE · 11 XLK (-6.22)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 3 consecutive losers, last 2026-11-19, shown PASS by script).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+CORE SPYM: 7 sh = $608.58 (31.5%) | target 30.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+SECTOR_COOLDOWNS=XLV: 2 losers in a row, last 2026-11-19 - 2 trading days left
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 20 | G4 66 | G5 50 | G8 43 | ALL 12
+Top 10: WMT(XLP) +25.87 · PG(XLP) +24.97 · ANET(XLK) +15.45 · ABBV(XLV) +11.94 · AMZN(XLY) +11.66 · XLP +10.88 · KO(XLP) +10.83 · NUE(XLB) +9.88 · XLV +8.30 · AMT(XLRE) +6.09
+
+### Candidates
+Skipped: PG, KO held (G0); WMT, XLP sector XLP at 25% cap; ABBV, XLV sector cooldown (2 days left); AMT screen OK but not researched (3 candidates/3 sectors already).
+
+#### 1. AMZN — Amazon (XLY, rank 1)
+G1 PASS $262.48 ≤ $289.39 | G2 PASS $12821M | G3 PASS 262.48>255.36>246.65 | G4 PASS R5 +2.8% | G5 PASS rank 1 | G8 PASS stop 8.0% ~241.37, target 304.71, qty 1 = 13.6%
+G6 PASS — next report 2027-02-04 (estimated) ≥ 2026-12-10 [barrons.com research-ratings, updated 2026-11-30]
+G7 PASS — Leader of #1 sector in uptrend; Black Friday record $13.1B online sales (11-27), AWS re:Invent 11-30–12-04 with AI chip/Quick launches. Risk: Bernstein AWS usage ~16% below Q3 (11-25).
+News feed: 0 signals (48h).
+CANDIDATE: AMZN ref=262.48 stop_pct=8.0 sector=XLY g6=PASS g7=PASS
+
+#### 2. NUE — Nucor (XLB, rank 9)
+G1 PASS | G2 PASS $401M | G3 PASS 268.83>254.21>231.62 | G4 PASS R5 +8.3% | G5 PASS RS63 +9.7% override | G8 PASS stop 7.0% ~250.01, target 306.47, qty 1 = 13.9%
+G6 PASS — next report 2027-01-25 (estimated) ≥ 2026-12-10 [textpopcorn.com/stocks/nue, as of 2026-12-01]
+G7 PASS — Steel prices at four-year high on data-center demand and 50% tariffs; Q3 beat on higher prices/shipments, upward estimate revisions, UBS/BofA Buy (11-25). Risk: Asian imports; R5 +8.3% near upper band.
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=268.83 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 3. ANET — Arista Networks (XLK, rank 11)
+G1 PASS | G2 PASS $1756M | G3 PASS 195.71>189.63>169.69 | G4 PASS R5 +9.8% | G5 PASS RS63 +6.4% override | G8 PASS stop 10.0% ~176.14, target 234.85, qty 1 = 10.1%
+G6 PASS — next report 2027-02-11 (estimated) ≥ 2026-12-10 [brv.finance/stocks/ANET/earnings]
+G7 PASS — AI-networking demand story, Etherlink expansion, Zacks Rank #1 (11-27), +6.5% on 11-27, presented at UBS conf 12-01. Risk: insider sales ($2.2M 11-30), unconfirmed secondary rumor (11-25), weakest sector.
+News feed: 0 signals (48h).
+CANDIDATE: ANET ref=195.71 stop_pct=10.0 sector=XLK g6=PASS g7=PASS
+
+### Yesterday's candidates (2026-12-01 plan)
+- WELL: not filled: no slots (2/2); G11 spread
+- AMZN: not filled: no slots (2/2)
+- NUE: not filled: no slots (2/2); G11 spread
+- AMT: not filled: no slots (2/2); G11 spread
+
+### Decision
+EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.5% vs 30.0%). SAT_SLOTS=0 (2/2 at risk-off cap): no satellite entries expected unless a slot frees. Candidates planned: AMZN, NUE, ANET (3 sectors). Invested ~50% structural to risk-off target (LESSONS 11-27). Regime watch: 1 close above SMA200; 2 more flips to risk-on.
+
+Health: run 07:22 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
