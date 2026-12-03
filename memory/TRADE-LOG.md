@@ -931,3 +931,18 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.6% vs 50.0% risk-off)
 Gap/thesis: KO, PG stops live, no satellite below stop; change_today KO +0.10%, PG +0.03%; newsfeed 0 signals (6h)
 Exits: none | Retries: ABBV, AMZN, AMT re-checked, all SKIP (G9 no slots 2/2); dropped for today
 Health: run 13:09 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-03 - EOD Snapshot (Day 26, Thursday)
+**Portfolio:** $1,930.73 | **Cash:** $608.60 (31.5%) | **Invested:** 68.5% (risk-off floor 45%, days below: 0) | **Day P&L:** $1.98 (+0.10%) | **Phase P&L:** $-69.27 (-3.46%) | **SPY today:** +0.04% | **SPY phase:** -3.96% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 89.42 | 87.04 | +0.1% | $-26.17 (-2.7%) | 49.6% | - |
+| KO | satellite | 2 | 94.53 | 94.85 | +0.3% | $0.65 (+0.3%) | 9.8% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 174.99 | +0.4% | $11.71 (+7.2%) | 9.1% | trailing_stop 7%/hwm 175.37 (440e2534) |
+
+**Fills today:** none
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Quiet day, no fills; bot +0.10% vs SPY +0.04%. Phase -3.46% vs SPY -3.96%. Tomorrow 2026-12-04 is NFP (blocks new satellite entries).
+Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
