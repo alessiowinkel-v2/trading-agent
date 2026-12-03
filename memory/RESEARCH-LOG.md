@@ -1708,3 +1708,59 @@ CANDIDATE: ANET ref=195.71 stop_pct=10.0 sector=XLK g6=PASS g7=PASS
 EVENT_TODAY=none (no timing block). Regime risk-off, core HOLD in band (31.5% vs 30.0%). SAT_SLOTS=0 (2/2 at risk-off cap): no satellite entries expected unless a slot frees. Candidates planned: AMZN, NUE, ANET (3 sectors). Invested ~50% structural to risk-off target (LESSONS 11-27). Regime watch: 1 close above SMA200; 2 more flips to risk-on.
 
 Health: run 07:22 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-03 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-03 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-11
+
+### Regime and sectors
+REGIME risk-off | SPY 738.86 vs SMA200 734.17 (+0.6%) | 2 consecutive closes above | flip needs 3 consecutive closes on the other side
+Top: 1 XLC (+6.92) · 2 XLY (+6.78) · 3 XLP (+6.65) · 4 XLU · 5 XLV · 6 XLRE · 7 XLI · 8 XLF · 9 XLB · 10 XLE · 11 XLK (-5.63)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 2 consecutive losers of 2%+, last 2026-11-19).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 738.86 vs SMA200 734.17; 2 consecutive closes above)
+CORE SPYM: 11 sh = $946.22 (49.3%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+SECTOR_COOLDOWNS=none
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 23 | G4 64 | G5 50 | G8 43 | ALL 12
+Top 10: PG(XLP) +25.68 · WMT(XLP) +23.28 · ABBV(XLV) +13.21 · XLP +11.96 · KO(XLP) +10.85 · AMZN(XLY) +10.68 · XLV +10.41 · AMT(XLRE) +8.65 · WELL(XLRE) +8.41 · EOG(XLE) +5.90
+
+### Yesterday's candidates (2026-12-02 plan)
+- AMZN: not filled: no slots (2/2) (G9)
+- NUE: not filled: no slots (2/2); G9, G11
+- ANET: not filled: no slots (2/2); G11 spread 5.19%
+
+### Candidates
+Skipped: PG, KO held (G0); WMT, XLP at sector cap (2 positions); XLP same sector; WELL screen OK, not researched (same sector as AMT, 3 candidates already).
+
+#### 1. ABBV — AbbVie (XLV, rank 5)
+G1 PASS $286.20 ≤ $287.63 | G2 PASS $1691M | G3 PASS 286.20>282.85>244.73 | G4 PASS R5 -4.7% | G5 PASS rank 5 | G8 PASS stop 7.0% ~266.17, target 326.27, qty 1 = 14.9%
+G6 PASS — next report 2027-02-03 (estimated) ≥ 2026-12-11 [Perplexity, source updated 2026-12-02]
+G7 PASS — Skyrizi/Rinvoq growth (~23%/24% in Q3) now past Humira's peak; raised guidance; bretisilocin to Phase III (12-02); RINVOQ vitiligo/alopecia decisions and Skyrizi Crohn's SC induction ahead. Risk: Humira erosion, sector (XLV) cooldown history.
+News feed: 0 signals (48h).
+CANDIDATE: ABBV ref=286.20 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 2. AMZN — Amazon (XLY, rank 2)
+G1 PASS $262.47 ≤ $287.63 | G2 PASS $13093M | G3 PASS 262.47>255.51>246.95 | G4 PASS R5 +4.0% | G5 PASS rank 2 | G8 PASS stop 7.9% ~241.81, target 303.80, qty 1 = 13.7%
+G6 PASS — next report 2027-02-04 (estimated) ≥ 2026-12-11 [Perplexity, sources updated 2026-12-02]
+G7 PASS — Leader of #2 sector in uptrend; AWS re:Invent (11-30–12-04), faster AI chip report (12-01), strong holiday sales data. Risk: heavy AI capex, labor pressure, unconfirmed $7.5B Decart report.
+News feed: 0 signals (48h).
+CANDIDATE: AMZN ref=262.47 stop_pct=7.9 sector=XLY g6=PASS g7=PASS
+
+#### 3. AMT — American Tower (XLRE, rank 6)
+G1 PASS $182.89 | G2 PASS $471M | G3 PASS 182.89>180.67>178.23 | G4 PASS R5 +0.0% | G5 PASS rank 6 | G8 PASS stop 7.0% ~170.09, target 208.49, qty 1 = 9.5%
+G6 PASS — next report 2027-02-23 (estimated) ≥ 2026-12-11 [Perplexity, source updated 2026-12-02]
+G7 PASS — Trend within #6 sector; proposed DISH/EchoStar settlement ($525M cash by 12-31), 2027 organic growth acceleration expected, UBS conf 12-08. Risk: DISH churn, leverage/financing, weak 63d absolute trend (RS63 +9.2% is relative).
+News feed: 0 signals (48h).
+CANDIDATE: AMT ref=182.89 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+### Decision
+EVENT_TODAY=none (no timing block). Regime risk-off (2/3 closes above SMA200; one more flips to risk-on, which would lift the satellite cap to 3 and raise the core target). Core HOLD in band (49.3% vs 50.0%). SAT_SLOTS=0 (2/2 at risk-off cap): no satellite entries unless a slot frees. Candidates planned: ABBV (XLV), AMZN (XLY), AMT (XLRE). NFP 12-04 blocks new satellites tomorrow.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
