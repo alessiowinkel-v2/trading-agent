@@ -925,3 +925,9 @@ Core: CORE_ACTION=HOLD (in band, SPYM 11 sh = 49.5% vs target 50.0% risk-off)
 | AMT | 182.89 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
 New positions: none. Maintenance: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+### 2026-12-03 — Midday (run 13:07 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.6% vs 50.0% risk-off)
+Gap/thesis: KO, PG stops live, no satellite below stop; change_today KO +0.10%, PG +0.03%; newsfeed 0 signals (6h)
+Exits: none | Retries: ABBV, AMZN, AMT re-checked, all SKIP (G9 no slots 2/2); dropped for today
+Health: run 13:09 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
