@@ -913,3 +913,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Core topped up to 11 SPYM (49.6% vs 50% risk-off target); no satellite entries (slots 2/2). Bot +0.09% vs SPY -0.03% on the day, phase -3.60% vs SPY -4.00%. Tomorrow (12-03): no blocking event; NFP 12-04.
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-03 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (in band, SPYM 11 sh = 49.5% vs target 50.0% risk-off)
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ABBV | 286.20 | PASS | FAIL (qty 0, limit 289.48 > budget $288.71) | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| AMZN | 262.47 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+| AMT | 182.89 | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS | SKIP | - | - | - |
+New positions: none. Maintenance: none.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
