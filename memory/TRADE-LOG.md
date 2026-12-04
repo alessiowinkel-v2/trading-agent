@@ -965,3 +965,18 @@ Core: CORE_ACTION=DONE_TODAY (core-2026-12-04 filled)
 Gap check: KO, PG stops live, no price below stop; no satellite down ≥4% (KO +0.51%, PG +0.66%); newsfeed 0 signals.
 Exits: none | Retries: none (EVENT_TODAY=NFP blocks new satellites; XLY/WELL stand for next session)
 Health: run 13:07 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-04 - EOD Snapshot (Day 27, Friday)
+**Portfolio:** $1,917.24 | **Cash:** $436.46 (22.8%) | **Invested:** 77.2% (risk-on floor 70%, days below: 0) | **Day P&L:** $-13.21 (-0.68%) | **Phase P&L:** $-82.76 (-4.14%) | **SPY today:** -1.50% | **SPY phase:** -5.40% | **Regime:** risk-on
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 13 | 88.90 | 85.68 | -1.5% | $-41.91 (-3.6%) | 58.1% | - |
+| KO | satellite | 2 | 94.53 | 95.53 | +0.7% | $2.01 (+1.1%) | 10.0% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 175.88 | +0.4% | $12.60 (+7.7%) | 9.2% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** buy 2 SPYM @ 86.07 (core-2026-12-04)
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Core topped up 2 SPYM; NFP blocked new satellites. Day -0.68% vs SPY -1.50% (beat); phase -4.14% vs SPY -5.40%. Next: Mon 12-07 no blocking event (XLY/WELL stand); FOMC 12-09, CPI 12-10.
+Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
