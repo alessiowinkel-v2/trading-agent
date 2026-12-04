@@ -946,3 +946,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Quiet day, no fills; bot +0.10% vs SPY +0.04%. Phase -3.46% vs SPY -3.96%. Tomorrow 2026-12-04 is NFP (blocks new satellite entries).
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-04 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=NFP | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=1 | failing: none
+Core: CORE_ACTION=BUY 2 SPYM limit 86.16 → order 460ed294-08ce-4e84-82e3-e1192775233c (core-2026-12-04) filled, 2 @ 86.07
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ABBV | 285.60 | PASS | FAIL (qty 0; G1 price 288.69 > cap 288.67) | PASS | FAIL (NFP) | PASS | SKIP | - | - | - |
+| XLY | 120.77 | PASS | PASS | PASS | FAIL (NFP) | PASS | SKIP | - | - | - |
+| WELL | 250.74 | PASS | PASS | PASS | FAIL (NFP) | PASS | SKIP | - | - | - |
+New positions: none (NFP blocks new satellites; candidates XLY/WELL stand for next session; ABBV now over price cap).
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
