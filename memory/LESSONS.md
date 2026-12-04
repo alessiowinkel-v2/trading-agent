@@ -99,3 +99,8 @@ Currently empty. Add a ticker with a reason only after repeated bad decisions on
 **Context**: 11-23 CORE_ACTION cut SPYM from 12 to 7 sh (sold 5 @ 85.01) after 3 closes below SMA200; SPY gained +4.71% that day and +5.58% for the week, bot +2.98%.
 **Insight**: A short confirmation window sells after the drop and can miss the bounce; one week is thin evidence, and the cut also limited exposure on 11-24/25.
 **Suggested rule change**: Review regime_confirm_days (3) against a longer window once more flips are on record.
+
+## 2026-12-04 — A regime whipsaw costs twice; the free slot arrives on the wrong day
+**Context**: Core sold 5 SPYM @ 85.01 on 11-23 (risk-off), then bought back 4 @ 87.16 (12-02, after A002 lifted the target) and 2 @ 86.07 (12-04, flip to risk-on after 3 closes above SMA200). The first free satellite slot (12-04) fell on NFP, so XLY/WELL (all gates but G10) waited. Week -0.50% vs SPY -0.03%.
+**Insight**: One flip cycle is one data point, not a pattern; the exit price was lower than both re-entry prices but the cut also avoided part of the 11-24/25 drawdown. Judge confirm days only after more flips.
+**Suggested rule change**: none (regime_confirm_days needs ≥3 flips or a backtest; check `backtest.py regime --confirm` before A002's 12-30 review).

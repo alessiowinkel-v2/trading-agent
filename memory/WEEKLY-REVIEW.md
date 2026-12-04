@@ -501,3 +501,98 @@ Didn't:
 11. ❌ Day-1 mechanics test not evidenced in memory/.
 
 Reviewed: (the user adds "Reviewed: YYYY-MM-DD" here)
+
+---
+
+## Week ending 2026-12-04
+
+### Stats
+| Metric | Value |
+|---|---|
+| Start (close 2026-11-27) | $1,925.16 |
+| End | $1,915.44 |
+| Week return | -0.50% |
+| SPY week | -0.03% |
+| Bot vs SPY (week) | -0.47% |
+| Phase return / SPY phase | -4.23% / -5.40% |
+| Max intraweek DD (daily closes) | -0.50% |
+| Max DD since start | -6.61% |
+| Entries this week | 0 (cap 3) |
+| Closed round trips | 0 (W:0 / L:0) |
+| Profit factor | n/a |
+| Avg invested at EOD | 63.0% |
+| EODs below their regime floor (risk-on 70% / risk-off 45%) | 0 of 5 |
+
+KS report 12-04 18:08 ET: all 13 switches PASS, ORDERS_ALLOWED=yes, SAT_SLOTS=1 (positions 2/3), regime risk-on (SPY 739.18 vs SMA200 734.43; 3 closes above), CORE_ACTION=DONE_TODAY.
+
+### Cadence
+| Day | pre-market | market-open | midday | eod |
+|---|---|---|---|---|
+| 2026-11-30 | OK | OK | OK | OK |
+| 2026-12-01 | OK | OK | OK | OK |
+| 2026-12-02 | OK | OK | OK | OK |
+| 2026-12-03 | OK | OK | OK | OK |
+| 2026-12-04 | OK | OK | OK | OK |
+
+### Execution
+- Planned orders: 2 | with an outcome line: 2 | filled: 2 | stops verified same session: n/a (0 satellite fills)
+- Core BUY 4 SPYM, 12-02 midday (core-2026-12-02), filled 4 @ 87.16 (target 50% after A002).
+- Core BUY 2 SPYM limit 86.16, 12-04 open (core-2026-12-04), filled 2 @ 86.07 (regime flipped to risk-on).
+- KO and PG held with live 7% trailing stops all week (KS-10 PASS). No closed trades.
+- Skip reasons: 11-30 to 12-03 G9 (no slots 2/2) plus G11 spreads and ABBV G8/G1; 12-04 G10 (NFP, in EVENTS.md).
+
+### Pipeline
+- Research days with ≥2 candidates or every rejection's gate listed: 5/5 (market-open tables 11-30 WELL/XLF/NUE/AMT, 12-01 WELL/AMZN/NUE/AMT, 12-02 AMZN/NUE/ANET, 12-03 ABBV/AMZN/AMT, 12-04 ABBV/XLY/WELL; every skip cites its gate).
+- Timing blocks cited outside EVENTS.md: 0 (must be 0). Only 12-04 NFP.
+
+### News sleeve
+GATE: NOT MET — only 5.3 of 6 weeks scanned; scanner uptime 68% < 95%; no bucket passes (n>=40, mean>0, median>0, t>=2.0, both halves>0, bull).
+- weeks scanned 5.3 (need 6) | signals scored at d3: 892 (need 150) | scanner uptime 28d: 68% (need 95%)
+- raw headlines 5364 | signals 5359 (bull 512, bear 380, none 3956, duplicate 128, unscorable 383) | open 15, scored 877 | classify-v1
+- Tradeable buckets: none
+
+### Grade: B
+Caps applied: none. Slots were 2/2 until 12-04; on 12-04 a slot was free and XLY/WELL passed, but NFP is an EVENTS.md block day, so no "PASS candidate on an eligible day" cap. No planned order without an outcome, no unprotected satellite, cadence 20/20 OK, 0 EODs below floor, DRIFT none.
+Clean, fully verifiable week (every run committed, both core orders logged and filled, stops live), but 0 satellite entries and a -0.47pp week vs SPY keep it from an A.
+
+### What worked (≤3) / What didn't (≤3)
+Worked:
+- 20/20 cadence cells OK, first fully clean grid in the phase.
+- A002/A003 (12-02) lifted invested to 68.4% in risk-off (floor 45%) and the 12-04 flip to risk-on took it to 77.2% (floor 70%): 0 of 5 EODs below floor.
+- Phase -4.23% vs SPY -5.40% (+1.17pp); max DD -6.61% (limit 8%); 12-04 day -0.68% vs SPY -1.50%.
+Didn't:
+- Week -0.50% vs SPY -0.03%: avg invested 63.0%, 50% cash on 11-30/12-01.
+- Core was sold at 85.01 (11-23) and bought back at 87.16 (12-02) and 86.07 (12-04): the regime cut cost a whipsaw.
+- 0 satellite entries again: slots 2/2 through 12-03, NFP on the first free-slot day.
+
+### Lessons (also appended to LESSONS.md)
+- 2026-12-04 — A regime whipsaw costs twice; the free slot arrives on the wrong day
+
+### Rule changes (only via `scripts/rules.py`)
+- Status: HARD_LIMITS=ok | DRIFT=none | BUDGET param changes 0/2 this week, watchlist 0/5 in 30 days | REVIEWS_DUE=none
+- Reviews decided: none due (A002, A003, A004 all review 2026-12-30)
+- New: none (normal week; core_riskoff_target / core_fill_idle / ks11_min_loss are in cooldown until 12-14; regime_confirm_days has only one flip on record, below the 3-occurrence bar)
+- Refused: none
+- UNDER_REVIEW: A002 core_riskoff_target 0.3 -> 0.5 (review 2026-12-30); A003 core_fill_idle 0 -> 1 (review 2026-12-30); A004 ks11_min_loss 0 -> 0.02 (review 2026-12-30)
+- Events runway: last EVENTS.md date 2027-12-10, well over 8 weeks; no additions.
+
+### Change requests for the user
+- Scheduler: no missed runs this week (grid 20/20); the earlier three misses (11-09, 11-18, 11-27) still need a scheduler-history check if not yet done.
+- Review window for A002 (kept 12-30): the 12-02 change was in force for 2 risk-off days then the regime flipped to risk-on, so it is likely "untested" at review.
+- Sign-off: no `Reviewed:` line exists under any weekly review (graduation item 10).
+- News scanner uptime 68% (need 95%) is below the gate for the 5th straight review; check the Actions schedule.
+
+### Graduation checklist (TRADING-STRATEGY.md)
+1. ✅ ≥15 trading days all four routines OK/SKIPPED (11-30 to 12-04 adds 5; earlier misses 11-09, 11-18, 11-27 excluded).
+2. ✅ Core bought 10-28; later core BUYs filled 12-02 (4 @ 87.16) and 12-04 (2 @ 86.07).
+3. ✅ 5 satellite entries filled (XLE, PG, KO, ABBV, JNJ), 3 closed (XLE, ABBV, JNJ), each with a same-session stop.
+4. ❌ Below the floor on ~5 EODs of ~27 so far (~81% compliant vs 90% needed); this week 0 of 5 below.
+5. 🟡 5/5 research days compliant this week; every planned order has an outcome; the 11-18 gap from an earlier week still stands.
+6. ✅ Zero timing blocks outside the closed list.
+7. 🟡 Max DD -6.61% (≤8%); SPY's phase drawdown was worse (-10.37% on 11-20 per earlier review).
+8. ✅ Phase -4.23% vs SPY -5.40% (+1.17pp).
+9. ✅ ks.py in every EOD record; no uncaught breach.
+10. ❌ No `Reviewed:` line under any weekly review yet.
+11. ❌ Day-1 mechanics test not evidenced in memory/.
+
+Reviewed: (the user adds "Reviewed: YYYY-MM-DD" here)
