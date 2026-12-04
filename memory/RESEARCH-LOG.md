@@ -1764,3 +1764,58 @@ CANDIDATE: AMT ref=182.89 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
 EVENT_TODAY=none (no timing block). Regime risk-off (2/3 closes above SMA200; one more flips to risk-on, which would lift the satellite cap to 3 and raise the core target). Core HOLD in band (49.3% vs 50.0%). SAT_SLOTS=0 (2/2 at risk-off cap): no satellite entries unless a slot frees. Candidates planned: ABBV (XLV), AMZN (XLY), AMT (XLRE). NFP 12-04 blocks new satellites tomorrow.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-04 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-04 07:07 | EVENT_TODAY=NFP | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-14
+
+### Regime and sectors
+REGIME risk-on | SPY 739.18 vs SMA200 734.43 (+0.6%) | 3 consecutive closes above (flipped from risk-off)
+Top: 1 XLP (+8.53) · 2 XLY (+6.52) · 3 XLU (+6.50) · 4 XLV (+5.47) · 5 XLC · 6 XLRE · 7 XLI · 8 XLB · 9 XLF · 10 XLE · 11 XLK (-4.54)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 2 consecutive losers of 2%+, last 2026-11-19).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=1 (positions 2/3, today 0/2, week 0/3)
+CORE SPYM: 11 sh = $952.38 (49.3%) | target 60.9% (risk-on) | band +/-5pp
+CORE_ACTION=BUY 2 SPYM limit 87.08 ($174.16)
+SECTOR_COOLDOWNS=none
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 22 | G4 64 | G5 49 | G8 42 | ALL 10
+Top 10: PG(XLP) +28.65 · WMT(XLP) +22.13 · ABBV(XLV) +15.09 · XLP +14.50 · KO(XLP) +12.23 · WELL(XLRE) +11.38 · XLY +10.57 · XLV +10.34 · AMZN(XLY) +6.97 · AMT(XLRE) +6.20
+
+### Yesterday's candidates (2026-12-03 plan)
+- ABBV: not filled: no slots 2/2 (G9); also G8 qty 0 at open
+- AMZN: not filled: no slots 2/2 (G9)
+- AMT: not filled: no slots 2/2 (G9)
+
+### Candidates
+Skipped: PG, KO held (G0); WMT, XLP — XLP sector at cap (2 positions). AMZN/AMT screen OK, not shortlisted (ABBV, XLY, WELL already give 3 sectors).
+
+#### 1. ABBV — AbbVie (XLV, rank 4)
+G1 PASS $285.60 ≤ $289.53 | G2 PASS $1622M | G3 PASS 285.60>283.26>245.01 | G4 PASS R5 -3.0% | G5 PASS rank 4, RS63 +14.2% | G8 PASS stop 7.0% ~265.61, target 325.58, qty 1 = 14.8%
+G6 PASS — next report 2027-02-03 (estimated) ≥ 2026-12-14 [Perplexity, sources updated 2026-12-02/04]
+G7 PASS — Skyrizi/Rinvoq growth past Humira; RINVOQ vitiligo FDA approval (11-29), pipeline catalysts (Piper Sandler 12-02). Risk: Humira erosion; XLV volatility.
+News feed: 0 signals (48h).
+CANDIDATE: ABBV ref=285.60 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 2. XLY — Consumer Discretionary SPDR (XLY, rank 2)
+G1 PASS $120.77 | G2 PASS $1085M | G3 PASS 120.77>115.45>115.44 | G4 PASS R5 +2.8% | G5 PASS rank 2, RS63 +8.1% | G8 PASS stop 7.0% ~112.32, target 137.68, qty 2 = 12.5%
+G6 PASS — ETF, no single-issuer earnings (n/a)
+G7 PASS — #2 sector in uptrend, reclaimed SMA50; holiday spending (Adobe: Thanksgiving online +10.4% y/y), BofA staples→discretionary rotation (11-27). Risk: SMA50≈SMA200 (thin trend margin); Black Friday foot traffic -2.9%.
+News feed: 0 signals (48h).
+CANDIDATE: XLY ref=120.77 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+
+#### 3. WELL — Welltower (XLRE, rank 6)
+G1 PASS $250.74 | G2 PASS $755M | G3 PASS 250.74>237.54>224.47 | G4 PASS R5 +1.9% | G5 PASS rank 6, RS63 +8.4% | G8 PASS stop 7.0% ~233.19, target 285.84, qty 1 = 13.0%
+G6 PASS — next report 2027-02-09 (estimated) ≥ 2026-12-14 [Perplexity]
+G7 PASS — Trend leader in #6 sector, 10.2% above SMA200 with price at -1.7% of 52w high; Barclays PT raised to $273 (12-01, Hold). Risk: rate sensitivity; no fresh company catalyst found.
+News feed: 0 signals (48h).
+CANDIDATE: WELL ref=250.74 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+### Decision
+EVENT_TODAY=NFP → market-open opens NO new satellites today (candidates stand for the next session). Regime flipped to risk-on: core target 60.9%, CORE_ACTION=BUY 2 SPYM (core orders are never blocked). SAT_SLOTS=1 once entries reopen. Candidates planned: ABBV (XLV), XLY (XLY), WELL (XLRE).
+
+Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
