@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T07:12:03Z",
+ "asof": "2026-12-04T07:13:18Z",
  "buckets": [
   {
    "asset": "stock",
@@ -487,14 +487,14 @@
      "t": -1.03
     },
     "d5": {
-     "first_half_mean": -0.01431,
-     "mean": -0.01085,
-     "median": -0.01369,
-     "n": 21,
-     "pos_rate": 0.429,
-     "sd": 0.0743,
-     "second_half_mean": -0.0077,
-     "t": -0.67
+     "first_half_mean": -0.01938,
+     "mean": -0.01227,
+     "median": -0.02359,
+     "n": 22,
+     "pos_rate": 0.409,
+     "sd": 0.07281,
+     "second_half_mean": -0.00516,
+     "t": -0.79
     },
     "h1": {
      "first_half_mean": -0.002,
@@ -538,14 +538,14 @@
      "t": -0.78
     },
     "d5": {
-     "first_half_mean": -0.02291,
-     "mean": -0.01132,
-     "median": -0.00352,
-     "n": 51,
-     "pos_rate": 0.431,
-     "sd": 0.066,
-     "second_half_mean": -0.00018,
-     "t": -1.23
+     "first_half_mean": -0.02029,
+     "mean": -0.00645,
+     "median": -0.00329,
+     "n": 54,
+     "pos_rate": 0.444,
+     "sd": 0.07439,
+     "second_half_mean": 0.00738,
+     "t": -0.64
     },
     "h1": {
      "first_half_mean": -0.00088,
@@ -742,14 +742,14 @@
      "t": 0.25
     },
     "d5": {
-     "first_half_mean": 0.0104,
-     "mean": 0.00102,
-     "median": 0.006,
-     "n": 120,
-     "pos_rate": 0.542,
-     "sd": 0.07142,
-     "second_half_mean": -0.00837,
-     "t": 0.16
+     "first_half_mean": 0.01095,
+     "mean": 0.00225,
+     "median": 0.00741,
+     "n": 122,
+     "pos_rate": 0.549,
+     "sd": 0.07162,
+     "second_half_mean": -0.00645,
+     "t": 0.35
     },
     "h1": {
      "first_half_mean": 0.00028,
@@ -987,14 +987,14 @@
      "t": 0.88
     },
     "d5": {
-     "first_half_mean": 0.00517,
-     "mean": 0.01384,
-     "median": -0.00144,
-     "n": 13,
-     "pos_rate": 0.462,
-     "sd": 0.05563,
-     "second_half_mean": 0.02126,
-     "t": 0.9
+     "first_half_mean": 0.01904,
+     "mean": 0.01642,
+     "median": 0.00434,
+     "n": 14,
+     "pos_rate": 0.5,
+     "sd": 0.05431,
+     "second_half_mean": 0.01379,
+     "t": 1.13
     },
     "h1": {
      "first_half_mean": 0.00255,
@@ -1079,14 +1079,14 @@
      "t": 2.43
     },
     "d5": {
-     "first_half_mean": 0.04266,
-     "mean": 0.04315,
+     "first_half_mean": 0.04406,
+     "mean": 0.03998,
      "median": 0.0352,
-     "n": 47,
-     "pos_rate": 0.681,
-     "sd": 0.07709,
-     "second_half_mean": 0.04363,
-     "t": 3.84
+     "n": 49,
+     "pos_rate": 0.673,
+     "sd": 0.07872,
+     "second_half_mean": 0.03606,
+     "t": 3.56
     },
     "h1": {
      "first_half_mean": -0.00054,
@@ -1652,23 +1652,23 @@
     },
     "d3": {
      "first_half_mean": -0.02301,
-     "mean": -0.01651,
-     "median": -0.04144,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.04862,
-     "second_half_mean": -0.01002,
-     "t": -0.83
+     "mean": -0.01502,
+     "median": -0.03742,
+     "n": 7,
+     "pos_rate": 0.286,
+     "sd": 0.04456,
+     "second_half_mean": -0.00902,
+     "t": -0.89
     },
     "d5": {
-     "first_half_mean": -0.06904,
-     "mean": -0.0148,
-     "median": -0.01025,
-     "n": 5,
-     "pos_rate": 0.4,
-     "sd": 0.05532,
-     "second_half_mean": 0.02135,
-     "t": -0.6
+     "first_half_mean": -0.04086,
+     "mean": -0.00749,
+     "median": 0.00262,
+     "n": 6,
+     "pos_rate": 0.5,
+     "sd": 0.05262,
+     "second_half_mean": 0.02588,
+     "t": -0.35
     },
     "h1": {
      "first_half_mean": 0.00803,
@@ -2787,21 +2787,21 @@
      "first_half_mean": -0.00983,
      "mean": -0.00237,
      "median": 0.00229,
-     "n": 476,
-     "pos_rate": 0.508,
-     "sd": 0.05951,
-     "second_half_mean": 0.0051,
+     "n": 477,
+     "pos_rate": 0.507,
+     "sd": 0.05945,
+     "second_half_mean": 0.00505,
      "t": -0.87
     },
     "d5": {
-     "first_half_mean": -0.00078,
-     "mean": 0.00065,
-     "median": 0.00623,
-     "n": 464,
-     "pos_rate": 0.539,
-     "sd": 0.06846,
-     "second_half_mean": 0.00207,
-     "t": 0.2
+     "first_half_mean": -0.0008,
+     "mean": 0.00142,
+     "median": 0.00651,
+     "n": 471,
+     "pos_rate": 0.541,
+     "sd": 0.0693,
+     "second_half_mean": 0.00363,
+     "t": 0.45
     },
     "h1": {
      "first_half_mean": 0.00078,
@@ -2896,14 +2896,14 @@
      "t": 3.4
     },
     "d5": {
-     "first_half_mean": 0.00916,
-     "mean": 0.01538,
+     "first_half_mean": 0.00887,
+     "mean": 0.01516,
      "median": 0.01813,
-     "n": 291,
-     "pos_rate": 0.546,
-     "sd": 0.07548,
-     "second_half_mean": 0.02156,
-     "t": 3.48
+     "n": 294,
+     "pos_rate": 0.548,
+     "sd": 0.07551,
+     "second_half_mean": 0.02145,
+     "t": 3.44
     },
     "h1": {
      "first_half_mean": -0.00299,
@@ -3184,22 +3184,22 @@
     "d3": {
      "first_half_mean": -0.00962,
      "mean": -0.00222,
-     "median": 0.00252,
-     "n": 484,
-     "pos_rate": 0.51,
-     "sd": 0.05917,
-     "second_half_mean": 0.00518,
-     "t": -0.82
+     "median": 0.00229,
+     "n": 485,
+     "pos_rate": 0.509,
+     "sd": 0.05911,
+     "second_half_mean": 0.00514,
+     "t": -0.83
     },
     "d5": {
-     "first_half_mean": -0.00235,
-     "mean": 0.00027,
-     "median": 0.00595,
-     "n": 472,
-     "pos_rate": 0.536,
-     "sd": 0.0688,
-     "second_half_mean": 0.0029,
-     "t": 0.09
+     "first_half_mean": -0.00145,
+     "mean": 0.00104,
+     "median": 0.00625,
+     "n": 479,
+     "pos_rate": 0.539,
+     "sd": 0.06962,
+     "second_half_mean": 0.00352,
+     "t": 0.33
     },
     "h1": {
      "first_half_mean": 0.00078,
@@ -3294,14 +3294,14 @@
      "t": 3.4
     },
     "d5": {
-     "first_half_mean": 0.00902,
-     "mean": 0.01545,
+     "first_half_mean": 0.00887,
+     "mean": 0.01523,
      "median": 0.01813,
-     "n": 292,
-     "pos_rate": 0.548,
-     "sd": 0.07535,
-     "second_half_mean": 0.02188,
-     "t": 3.5
+     "n": 295,
+     "pos_rate": 0.549,
+     "sd": 0.07539,
+     "second_half_mean": 0.02154,
+     "t": 3.47
     },
     "h1": {
      "first_half_mean": -0.00444,
@@ -3477,11 +3477,11 @@
   "bull": 512,
   "duplicate": 128,
   "none": 3956,
-  "open": 25,
-  "raw": 5290,
-  "scored": 867,
-  "signals": 5278,
-  "unscorable": 302
+  "open": 15,
+  "raw": 5364,
+  "scored": 877,
+  "signals": 5359,
+  "unscorable": 383
  },
  "crypto_15m": [
   {
@@ -3830,14 +3830,14 @@
    "weeks_min": 6
   },
   "reasons": [
-   "only 5.2 of 6 weeks scanned",
+   "only 5.3 of 6 weeks scanned",
    "scanner uptime 68% < 95%",
    "no bucket passes (n>=40, mean>0, median>0, t>=2.0, both halves>0, bull)"
   ],
-  "scored_d3": 891,
+  "scored_d3": 892,
   "tradeable": [],
-  "uptime_28d": 0.677,
-  "weeks": 5.2
+  "uptime_28d": 0.684,
+  "weeks": 5.3
  },
  "prompt_versions": [
   "classify-v1"
