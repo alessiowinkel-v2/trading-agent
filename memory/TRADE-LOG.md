@@ -958,3 +958,10 @@ Core: CORE_ACTION=BUY 2 SPYM limit 86.16 → order 460ed294-08ce-4e84-82e3-e1192
 | WELL | 250.74 | PASS | PASS | PASS | FAIL (NFP) | PASS | SKIP | - | - | - |
 New positions: none (NFP blocks new satellites; candidates XLY/WELL stand for next session; ABBV now over price cap).
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-04 — Midday (run 13:07 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=1 | failing: none | Maintenance: none
+Core: CORE_ACTION=DONE_TODAY (core-2026-12-04 filled)
+Gap check: KO, PG stops live, no price below stop; no satellite down ≥4% (KO +0.51%, PG +0.66%); newsfeed 0 signals.
+Exits: none | Retries: none (EVENT_TODAY=NFP blocks new satellites; XLY/WELL stand for next session)
+Health: run 13:07 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
