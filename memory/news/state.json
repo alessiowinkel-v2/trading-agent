@@ -369,11 +369,11 @@
  },
  "cursor_updated_at": "2026-12-06T02:02:48Z",
  "gate_met": false,
- "last_commit_utc": "2026-12-06T04:15:41Z",
+ "last_commit_utc": "2026-12-06T06:15:42Z",
  "last_error": "",
  "last_new": 0,
- "last_ok_utc": "2026-12-06T04:15:41Z",
- "last_run_utc": "2026-12-06T04:15:41Z",
+ "last_ok_utc": "2026-12-06T06:15:41Z",
+ "last_run_utc": "2026-12-06T06:15:41Z",
  "last_score_attempt_utc": "2026-12-05T07:14:34Z",
  "last_score_utc": "2026-12-05T07:14:34Z",
  "more_pending": false,
@@ -419,7 +419,8 @@
   "2026-12-02": 90,
   "2026-12-03": 86,
   "2026-12-04": 86,
-  "2026-12-05": 74
+  "2026-12-05": 76,
+  "2026-12-06": 6
  },
  "totals": {
   "classified": 4848,
