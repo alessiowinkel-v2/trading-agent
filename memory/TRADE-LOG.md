@@ -992,3 +992,8 @@ Core: CORE_ACTION=HOLD (in band; SPYM 13 sh = 57.8%, target 60.6%)
 | XLY | 119.95 | PASS | FAIL (qty 0) | FAIL (no slots) | PASS | PASS | SKIP | - | - | - |
 New positions: WELL 1 sh @ 257.25, trailing stop 7.0% (e408b62d-d7c3-4fef-980e-6e4bf24324b4, status new), target $289.69, thesis: trend leader in #6 sector XLRE, RS63 +13.1%, near 52w high; Barclays PT raised to $273.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+### 2026-12-07 — Midday (run 13:08 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Exits: none (no satellite below stop; none down ≥4% today; newsfeed 0 signals KO/PG/WELL) | Retries: none (core HOLD; WELL filled at open)
+Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
