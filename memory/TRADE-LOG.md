@@ -997,3 +997,19 @@ Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=
 KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
 Exits: none (no satellite below stop; none down ≥4% today; newsfeed 0 signals KO/PG/WELL) | Retries: none (core HOLD; WELL filled at open)
 Health: run 13:08 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-07 - EOD Snapshot (Day 28, Monday)
+**Portfolio:** $1,906.03 | **Cash:** $179.20 (9.4%) | **Invested:** 90.6% (risk-on floor 70%, days below: 0) | **Day P&L:** $-11.97 (-0.62%) | **Phase P&L:** $-93.97 (-4.70%) | **SPY today:** -0.95% | **SPY phase:** -6.30% | **Regime:** risk-on
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 13 | 88.90 | 84.83 | -1.0% | $-52.94 (-4.6%) | 57.9% | - |
+| WELL | satellite | 1 | 257.25 | 254.49 | +0.1% | $-2.76 (-1.1%) | 13.4% | trailing_stop 7%/hwm 257.04 (e408b62d) |
+| KO | satellite | 2 | 94.53 | 96.38 | +0.7% | $3.71 (+2.0%) | 10.1% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 176.77 | +0.5% | $13.49 (+8.3%) | 9.3% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** buy 1 WELL @ 257.25 (sat-2026-12-07-WELL)
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** WELL filled at open with 7% stop; core HOLD (57.9% vs 62.3% target, in band). Bot -0.62% vs SPY -0.95% on the day; phase -4.70% vs SPY -6.30%. Tomorrow 12-08: no blocking event (FOMC is 12-09, CPI 12-10); slots 0.
+Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
