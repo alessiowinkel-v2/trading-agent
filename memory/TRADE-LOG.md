@@ -980,3 +980,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Core topped up 2 SPYM; NFP blocked new satellites. Day -0.68% vs SPY -1.50% (beat); phase -4.14% vs SPY -5.40%. Next: Mon 12-07 no blocking event (XLY/WELL stand); FOMC 12-09, CPI 12-10.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-07 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=1 | failing: none
+Core: CORE_ACTION=HOLD (in band; SPYM 13 sh = 57.8%, target 60.6%)
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| WELL | 254.11 | PASS | PASS | PASS | PASS | PASS (+1.2%) | BUY | d3cc8b69-ff55-49cb-ac3e-e0b622e9a4d4 | 1 @ 257.25 | e408b62d-d7c3-4fef-980e-6e4bf24324b4 (new) |
+| XLV | 185.38 | PASS | FAIL (qty 0) | FAIL (no slots) | PASS | PASS | SKIP | - | - | - |
+| XLY | 119.95 | PASS | FAIL (qty 0) | FAIL (no slots) | PASS | PASS | SKIP | - | - | - |
+New positions: WELL 1 sh @ 257.25, trailing stop 7.0% (e408b62d-d7c3-4fef-980e-6e4bf24324b4, status new), target $289.69, thesis: trend leader in #6 sector XLRE, RS63 +13.1%, near 52w high; Barclays PT raised to $273.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
