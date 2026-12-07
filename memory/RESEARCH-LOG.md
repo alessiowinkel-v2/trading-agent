@@ -1819,3 +1819,61 @@ CANDIDATE: WELL ref=250.74 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
 EVENT_TODAY=NFP → market-open opens NO new satellites today (candidates stand for the next session). Regime flipped to risk-on: core target 60.9%, CORE_ACTION=BUY 2 SPYM (core orders are never blocked). SAT_SLOTS=1 once entries reopen. Candidates planned: ABBV (XLV), XLY (XLY), WELL (XLRE).
 
 Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-07 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-07 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-15
+
+### Regime and sectors
+REGIME risk-on | SPY 728.08 vs SMA200 734.65 (-0.9%) | 1 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+10.38) · 2 XLV (+8.19) · 3 XLU (+7.72) · 4 XLY (+6.48) · 5 XLC · 6 XLRE · 7 XLI · 8 XLB · 9 XLE · 10 XLF · 11 XLK (-6.25)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 2 consecutive losers of 2%+, last 2026-11-19).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=1 (positions 2/3, today 0/2, week 0/3)
+REGIME risk-on (SPY 728.08 vs SMA200 734.65; 1 consecutive closes below)
+CORE SPYM: 13 sh = $1,113.06 (58.0%) | target 60.7% | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+Note: regime watch — SPY closed below SMA200 on 12-04 (1 of 3 closes needed for risk-off).
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 23 | G4 67 | G5 53 | G8 43 | ALL 10
+Top 10: PG(XLP) +30.65 · WMT(XLP) +25.37 · XLP +17.87 · WELL(XLRE) +16.82 · KO(XLP) +16.64 · XLV +14.99 · ANET(XLK) +14.09 · AMT(XLRE) +12.96 · XLY +11.41 · JNJ(XLV) +4.02
+
+### Yesterday's candidates (2026-12-04 plan)
+- ABBV: dropped: G1/G8 (price 288.69 > cap 288.67 at open; now outside top-10); NFP block
+- XLY: not filled: NFP day (G10); stands
+- WELL: not filled: NFP day (G10); stands
+
+### Candidates
+Skipped: PG, KO held (G0); WMT, XLP — XLP sector at cap (2 positions). JNJ not shortlisted (ranks below; XLV covered by XLV ETF).
+
+#### 1. WELL — Welltower (XLRE, rank 6)
+G1 PASS $254.11 ≤ $287.93 | G2 PASS $725M | G3 PASS 254.11>237.95>224.70 | G4 PASS R5 +1.8% | G5 PASS rank 6, RS63 +13.1% | G8 PASS stop 7.0% ~236.32, target 289.69, qty 1 = 13.2%
+G6 PASS — next report 2027-02-09 (estimated) ≥ 2026-12-15 [Perplexity: marketscreener calendar, 12-07]
+G7 PASS — Trend leader in #6 sector, 13.1% RS63, within 0.4% of 52w high; Barclays PT raised to $273 on higher FFO estimates (12-01). Risk: rate sensitivity; no fresh company-specific event.
+News feed: 0 signals (48h).
+CANDIDATE: WELL ref=254.11 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+#### 2. XLV — Health Care Select SPDR (XLV, rank 2)
+G1 PASS $185.38 | G2 PASS $2222M | G3 PASS 185.38>179.10>162.05 | G4 PASS R5 +0.6% | G5 PASS rank 2, RS63 +13.6% | G8 PASS stop 7.0% ~172.40, target 211.33, qty 1 = 9.7%
+G6 PASS — ETF, no single-issuer earnings (n/a)
+G7 PASS — #2 sector in a confirmed uptrend (RS63 +13.6%), defensive leadership while XLK is rank 11. Risk: R21 -2.3% pullback; sector rotation back to tech.
+News feed: 0 signals (48h).
+CANDIDATE: XLV ref=185.38 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 3. XLY — Consumer Discretionary SPDR (XLY, rank 4)
+G1 PASS $119.95 | G2 PASS $1003M | G3 PASS 119.95>115.64>115.46 | G4 PASS R5 -0.0% | G5 PASS rank 4, RS63 +9.9% | G8 PASS stop 7.0% ~111.55, target 136.74, qty 2 = 12.5%
+G6 PASS — ETF, n/a
+G7 PASS — #4 sector, RS63 +9.9%; holiday spending and staples→discretionary rotation carried from 12-04 research. Risk: SMA50≈SMA200 (thin trend margin); SPY near SMA200.
+News feed: 0 signals (48h).
+CANDIDATE: XLY ref=119.95 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+
+Also screen OK, not carried (G6 PASS both; only 1 slot): AMT (XLRE, same sector as WELL; earnings 2027-02-25 est.), ANET (XLK rank 11 via RS63 override, R5 +12.2%, 10% stop, Form 144 insider sale 12-03). Neither written as CANDIDATE.
+
+### Decision
+EVENT_TODAY=none → market-open may open 1 satellite (SAT_SLOTS=1). Priority by rank: WELL, XLV, XLY (3 sectors). Core HOLD. FOMC 12-09, CPI 12-10 will block entries on those days.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
