@@ -1033,3 +1033,19 @@ Gap/thesis check: KO, PG, WELL all above stops, stops live; none down ≥4% (wor
 Core: CORE_ACTION=HOLD (SPYM 13 sh = 58.0% vs target 62.3%, in band).
 Exits: none | Retries: none (XLV, NUE, XLY dropped for today: no slots 3/3)
 Health: run 13:07 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-08 - EOD Snapshot (Day 29, Tuesday)
+**Portfolio:** $1,911.30 | **Cash:** $179.19 (9.4%) | **Invested:** 90.6% (risk-on floor 70%, days below: 0) | **Day P&L:** $4.47 (+0.23%) | **Phase P&L:** $-88.70 (-4.44%) | **SPY today:** +0.45% | **SPY phase:** -5.89% | **Regime:** risk-on
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 13 | 88.90 | 85.13 | +0.3% | $-49.04 (-4.2%) | 57.9% | - |
+| WELL | satellite | 1 | 257.25 | 254.40 | -0.0% | $-2.85 (-1.1%) | 13.3% | trailing_stop 7%/hwm 257.04 (e408b62d) |
+| KO | satellite | 2 | 94.53 | 96.96 | +0.6% | $4.87 (+2.6%) | 10.1% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 177.08 | +0.2% | $13.80 (+8.5%) | 9.3% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** none
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Quiet day, no fills; bot +0.23% vs SPY +0.45%, still ahead of SPY over the phase (-4.44% vs -5.89%). Core HOLD in band, no orphans. Tomorrow 12-09 is FOMC: new satellite entries blocked (and no slots, 3/3).
+Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
