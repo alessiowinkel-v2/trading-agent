@@ -1013,3 +1013,16 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** WELL filled at open with 7% stop; core HOLD (57.9% vs 62.3% target, in band). Bot -0.62% vs SPY -0.95% on the day; phase -4.70% vs SPY -6.30%. Tomorrow 12-08: no blocking event (FOMC is 12-09, CPI 12-10); slots 0.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-08 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 13 sh = 57.9% vs target 62.3%, band +/-5pp) → no order
+Maintenance: none
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| XLV | 185.34 | PASS | FAIL (qty 0) | FAIL (no slots 3/3) | PASS | PASS (+0.1%) | SKIP | - | - | - |
+| NUE | 266.56 | PASS | FAIL (qty 0) | FAIL (no slots 3/3) | PASS | PASS (-0.8%) | SKIP | - | - | - |
+| XLY | 117.33 | PASS | FAIL (qty 0) | FAIL (no slots 3/3) | PASS | PASS (-0.4%) | SKIP | - | - | - |
+New positions: none.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
