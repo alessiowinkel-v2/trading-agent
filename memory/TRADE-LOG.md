@@ -1026,3 +1026,10 @@ Maintenance: none
 | XLY | 117.33 | PASS | FAIL (qty 0) | FAIL (no slots 3/3) | PASS | PASS (-0.4%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-08 — Midday (run 13:07 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Gap/thesis check: KO, PG, WELL all above stops, stops live; none down ≥4% (worst WELL -0.13%); newsfeed 0 signals (6h).
+Core: CORE_ACTION=HOLD (SPYM 13 sh = 58.0% vs target 62.3%, in band).
+Exits: none | Retries: none (XLV, NUE, XLY dropped for today: no slots 3/3)
+Health: run 13:07 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
