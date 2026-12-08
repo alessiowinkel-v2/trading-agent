@@ -1877,3 +1877,60 @@ Also screen OK, not carried (G6 PASS both; only 1 slot): AMT (XLRE, same sector 
 EVENT_TODAY=none → market-open may open 1 satellite (SAT_SLOTS=1). Priority by rank: WELL, XLV, XLY (3 sectors). Core HOLD. FOMC 12-09, CPI 12-10 will block entries on those days.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-08 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-08 07:08 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-16
+
+### Regime and sectors
+REGIME risk-on | SPY 721.14 vs SMA200 734.81 (-1.9%) | 2 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+9.41) · 2 XLV (+9.30) · 3 XLC (+5.68) · 4 XLU (+5.54) · 5 XLY (+5.07) · 6 XLRE (+3.94) · 7 XLI · 8 XLB · 9 XLE · 10 XLF · 11 XLK (-6.01)
+
+### Kill switches and core
+All 12 switches PASS (KS-11 note: 2 consecutive losers of 2%+, last 2026-11-19).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 3/3, today 0/2, week 1/3)
+REGIME risk-on (SPY 721.14 vs SMA200 734.81; 2 consecutive closes below)
+CORE SPYM: 13 sh = $1,108.44 (58.0%) | target 62.4% | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+Note: regime watch — a 3rd close below SMA200 (today's) flips risk-off: core target 50%, satellites cap 2.
+
+### Screen
+Screened 68 (0 no data) | pass G1 43 | G2 68 | G3 22 | G4 67 | G5 52 | G8 42 | ALL 9
+Top 10: WMT(XLP) +24.43 · XLV +17.67 · XLP +17.35 · KO(XLP) +16.01 · WELL(XLRE) +15.77 · NUE(XLB) +14.87 · AMT(XLRE) +12.79 · XLY +9.46 · JNJ(XLV) +5.40
+
+### Yesterday's candidates (2026-12-07 plan)
+- WELL: FILLED 1 @ 257.25, stop 7% set
+- XLV: not filled: no slot (qty 0 / slots full)
+- XLY: not filled: no slot (qty 0 / slots full)
+
+### Candidates
+Skipped: WMT, XLP, KO — XLP at sector cap / held (G0). WELL held. JNJ below XLV ETF in rank, same sector. AMT: SCREEN_OK but same sector as WELL; not carried (G6 not checked).
+SAT_SLOTS=0 today: no entries possible; pipeline only.
+
+#### 1. XLV — Health Care Select SPDR (XLV, rank 2)
+G1 PASS $185.34 ≤ $286.51 | G2 PASS $2189M | G3 PASS 185.34>179.39>162.20 | G4 PASS R5 +1.1% | G5 PASS rank 2, RS63 +16.7% | G8 PASS stop 7.0% ~172.37, target 211.29, qty 1 = 9.7%
+G6 PASS — ETF, n/a
+G7 PASS — #2 sector in a confirmed uptrend (RS63 +16.7%); strongest S&P sector on 12-04 (+1.6%) while the market fell. Risk: CMS proposed rule overhang, rotation back to tech.
+News feed: 0 signals (48h).
+CANDIDATE: XLV ref=185.34 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 2. NUE — Nucor (XLB, rank 8)
+G1 PASS $266.56 ≤ $286.51 | G2 PASS $351M | G3 PASS 266.56>255.70>233.29 | G4 PASS R5 +3.0% | G5 PASS rank 8 fails, RS63 +9.8% override | G8 PASS stop 7.0% ~247.90, target 303.88, qty 1 = 14.0%
+G6 PASS — next report 2027-01-25 (estimated) ≥ 2026-12-16 [Perplexity: agatewire.com, updated 12-08]
+G7 PASS — Capacity expansion (Berkeley galvanizing line, Gallatin/Brandenburg commissioned) with data-center/infrastructure demand; UBS Buy, Wells Fargo PT $308 (12-04). Risk: 12-02 profit-taking after a sharp run-up, cyclical steel pricing.
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=266.56 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 3. XLY — Consumer Discretionary SPDR (XLY, rank 5)
+G1 PASS $117.33 | G2 PASS $993M | G3 PASS 117.33>115.77>115.46 | G4 PASS R5 -2.5% | G5 PASS rank 5, RS63 +8.8% | G8 PASS stop 7.0% ~109.12, target 133.76, qty 2 = 12.3%
+G6 PASS — ETF, n/a
+G7 PASS — #5 sector, RS63 +8.8%; record holiday shopping (219.7M, 12-06), Amazon/Tesla catalysts. Risk: SMA50≈SMA200 (thin margin), high yields, narrow breadth.
+News feed: 0 signals (48h).
+CANDIDATE: XLY ref=117.33 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+
+### Decision
+EVENT_TODAY=none but SAT_SLOTS=0 (3/3 positions): market-open opens no satellites; core HOLD (58.0% vs 62.4%, in band). Watch for risk-off flip on a 3rd close below SMA200. FOMC 12-09, CPI 12-10 block entries.
+
+Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
