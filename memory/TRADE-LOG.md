@@ -1067,3 +1067,19 @@ KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | fa
 Core: DONE_TODAY (SPYM 11 sh = 49.1%, target 50.0% risk-off)
 Exits: none (KO/PG/WELL above stops, all stop orders live; none down ≥4%; newsfeed 0 signals) | Retries: XLV/NUE/XLY dropped for today (no slots 3/2, FOMC) | Orders: none
 Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-09 - EOD Snapshot (Day 30, Wednesday)
+**Portfolio:** $1,910.36 | **Cash:** $350.35 (18.3%) | **Invested:** 81.7% (risk-off floor 45%, days below: 0) | **Day P&L:** $-2.66 (-0.14%) | **Phase P&L:** $-89.64 (-4.48%) | **SPY today:** +0.05% | **SPY phase:** -5.84% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 88.90 | 85.37 | +0.1% | $-38.87 (-4.0%) | 49.2% | - |
+| WELL | satellite | 1 | 257.25 | 252.41 | -0.8% | $-4.84 (-1.9%) | 13.2% | trailing_stop 7%/hwm 257.04 (e408b62d) |
+| KO | satellite | 2 | 94.53 | 96.00 | -1.1% | $2.95 (+1.6%) | 10.1% | trailing_stop 7%/hwm 100.56 (47621c1f) |
+| PG | satellite | 1 | 163.28 | 176.53 | -0.3% | $13.25 (+8.1%) | 9.2% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** sell 2 SPYM @ 85.58 (core-2026-12-09)
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** FOMC day; core trimmed to risk-off target (49.2% vs 50%), no satellite entries (FOMC, no slots). Day -0.14% vs SPY +0.05%; phase -4.48% vs SPY -5.84%. Tomorrow 12-10 is CPI (blocks new satellite entries).
+Health: run 16:40 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
