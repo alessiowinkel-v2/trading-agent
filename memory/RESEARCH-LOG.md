@@ -1934,3 +1934,60 @@ CANDIDATE: XLY ref=117.33 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
 EVENT_TODAY=none but SAT_SLOTS=0 (3/3 positions): market-open opens no satellites; core HOLD (58.0% vs 62.4%, in band). Watch for risk-off flip on a 3rd close below SMA200. FOMC 12-09, CPI 12-10 block entries.
 
 Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-09 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-09 07:07 | EVENT_TODAY=FOMC | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-17
+
+### Regime and sectors
+REGIME risk-off | SPY 724.36 vs SMA200 735.02 (-1.5%) | 3 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+9.67) · 2 XLV (+8.88) · 3 XLC (+6.99) · 4 XLY (+5.18) · 5 XLU (+4.83) · 6 XLRE (+4.08) · 7 XLI · 8 XLB · 9 XLE · 10 XLF · 11 XLK (-5.87)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 3/2, today 0/2, week 1/3)
+REGIME risk-off (SPY 724.36 vs SMA200 735.02; 3 consecutive closes below)
+CORE SPYM: 13 sh = $1,101.79 (57.7%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=SELL 2 SPYM limit 85.11 ($170.22) -> bash scripts/alpaca.sh order '{"symbol":"SPYM","qty":"2","side":"sell","type":"limit","limit_price":"85.11","time_in_force":"day","client_order_id":"core-2026-12-09"}'
+MAINTENANCE=none
+(Nothing executed here; market-open recomputes. Core orders are not blocked on FOMC.)
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 23 | G4 68 | G5 50 | G8 43 | ALL 13
+Top 10: PG(XLP) +33.41 · WMT(XLP) +25.40 · PLTR(XLK) +22.01 · XLP +17.54 · KO(XLP) +17.30 · XLV +16.93 · WELL(XLRE) +15.49 · ANET(XLK) +12.77 · NUE(XLB) +11.84 · AMT(XLRE) +11.65
+
+### Yesterday's candidates (2026-12-08 plan)
+- XLV: not filled: no slot (3/3)
+- NUE: not filled: no slot (3/3)
+- XLY: not filled: no slot (3/3)
+
+### Candidates
+Skipped: PG, KO, WELL held (G0). WMT: SCREEN_OK but XLP already holds 2 positions (sector cap). AMT: same sector as WELL. ANET/PLTR (XLK, rank 11): not carried, G6 not checked (pipeline filled by others). PLTR passed screen (stop 9.9%).
+SAT_SLOTS=0 and FOMC today: no entries possible; pipeline only.
+
+#### 1. XLV — Health Care Select SPDR (rank 2)
+G1 PASS $185.10 ≤ $286.43 | G2 PASS $2189M | G3 PASS 185.10>179.67>162.33 | G4 PASS R5 +2.4% | G5 PASS rank 2, RS63 +16.1% | G8 PASS stop 7.0% ~172.14, target 211.01, qty 1 = 9.7%
+G6 PASS — ETF, n/a
+G7 PASS — #2 sector in a confirmed uptrend (RS63 +16.1%), defensive leadership while tech lags. Risk: policy overhang, rotation back to tech.
+News feed: 0 signals (48h).
+CANDIDATE: XLV ref=185.10 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 2. NUE — Nucor (XLB, rank 8)
+G1 PASS $263.76 ≤ $286.43 | G2 PASS $351M | G3 PASS 263.76>256.08>233.71 | G4 PASS R5 -1.9% | G5 PASS rank 8 fails, RS63 +7.3% override | G8 PASS stop 7.0% ~245.30, target 300.69, qty 1 = 13.8%
+G6 PASS — next report 2027-01-25 (estimated, not confirmed) ≥ 2026-12-17 [Perplexity: agatewire.com, signaledge.tech, updated 12-08/09]
+G7 PASS — Capacity ramp (new mills/lines), falling capex lifting free cash flow, tariff protection and data-center/infrastructure steel demand; Jefferies Buy, preferred steel name (12-03). Risk: 12-02 profit-taking after a run-up, cyclical steel pricing.
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=263.76 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 3. XLY — Consumer Discretionary SPDR (rank 4)
+G1 PASS $117.19 | G2 PASS $986M | G3 PASS 117.19>115.94>115.47 | G4 PASS R5 -3.5% | G5 PASS rank 4, RS63 +9.2% | G8 PASS stop 7.0% ~108.99, target 133.60, qty 2 = 12.3%
+G6 PASS — ETF, n/a
+G7 PASS — #4 sector, RS63 +9.2%; holiday shopping season strength. Risk: SMA50≈SMA200 (thin margin), narrow breadth.
+News feed: 0 signals (48h).
+CANDIDATE: XLY ref=117.19 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+
+### Decision
+REGIME FLIPPED risk-off (3rd close below SMA200). Core target 50%: CORE_ACTION=SELL 2 SPYM for market-open to execute (not blocked by FOMC). Satellites cap 2 but 3 held — no new entries (SAT_SLOTS=0); no forced exit of existing satellites (stops live). FOMC 12-09 also blocks new satellites. Candidates XLV, NUE, XLY logged for pipeline continuity.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
