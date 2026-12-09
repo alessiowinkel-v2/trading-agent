@@ -1061,3 +1061,9 @@ Core: CORE_ACTION=SELL 2 SPYM limit 85.48 → order f791820d-4c6d-4990-8631-b8c8
 | XLY | 117.19 | PASS | FAIL (qty 0) | FAIL (no slots 3/2) | FAIL (FOMC) | PASS | SKIP | - | - | - |
 New positions: none. Maintenance: none.
 Health: run 10:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-09 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: DONE_TODAY (SPYM 11 sh = 49.1%, target 50.0% risk-off)
+Exits: none (KO/PG/WELL above stops, all stop orders live; none down ≥4%; newsfeed 0 signals) | Retries: XLV/NUE/XLY dropped for today (no slots 3/2, FOMC) | Orders: none
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
