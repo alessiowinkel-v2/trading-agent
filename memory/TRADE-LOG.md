@@ -1049,3 +1049,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Quiet day, no fills; bot +0.23% vs SPY +0.45%, still ahead of SPY over the phase (-4.44% vs -5.89%). Core HOLD in band, no orphans. Tomorrow 12-09 is FOMC: new satellite entries blocked (and no slots, 3/3).
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-09 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=FOMC | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=SELL 2 SPYM limit 85.48 → order f791820d-4c6d-4990-8631-b8c884deb189 (core-2026-12-09) filled, 2 @ 85.58 (risk-off, target 50%, was 58.1%)
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| XLV | 185.10 | PASS | FAIL (qty 0) | FAIL (no slots 3/2) | FAIL (FOMC) | PASS | SKIP | - | - | - |
+| NUE | 263.76 | PASS | FAIL (qty 0) | FAIL (no slots 3/2) | FAIL (FOMC) | PASS | SKIP | - | - | - |
+| XLY | 117.19 | PASS | FAIL (qty 0) | FAIL (no slots 3/2) | FAIL (FOMC) | PASS | SKIP | - | - | - |
+New positions: none. Maintenance: none.
+Health: run 10:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
