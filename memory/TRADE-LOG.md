@@ -1083,3 +1083,16 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** FOMC day; core trimmed to risk-off target (49.2% vs 50%), no satellite entries (FOMC, no slots). Day -0.14% vs SPY +0.05%; phase -4.48% vs SPY -5.84%. Tomorrow 12-10 is CPI (blocks new satellite entries).
 Health: run 16:40 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-10 — Market-Open Decision (run 10:12 ET)
+Preflight: exit 0 | EVENT_TODAY=CPI | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $930.93, 49.0% vs target 50.0% risk-off, in band) | MAINTENANCE=none
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| XLV | 183.81 | PASS | PASS | FAIL (no slots 3/2) | FAIL (CPI) | PASS | SKIP | - | - | - |
+| NUE | 266.22 | PASS | FAIL (qty 0) | FAIL (no slots 3/2) | FAIL (CPI) | PASS | SKIP | - | - | - |
+| AMT | 190.65 | PASS | PASS | FAIL (no slots 3/2) | FAIL (CPI) | PASS | SKIP | - | - | - |
+| XLY | 116.71 | PASS | PASS | FAIL (no slots 3/2) | FAIL (CPI) | PASS | SKIP | - | - | - |
+New positions: none.
+Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
