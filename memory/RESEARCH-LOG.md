@@ -1991,3 +1991,65 @@ CANDIDATE: XLY ref=117.19 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
 REGIME FLIPPED risk-off (3rd close below SMA200). Core target 50%: CORE_ACTION=SELL 2 SPYM for market-open to execute (not blocked by FOMC). Satellites cap 2 but 3 held — no new entries (SAT_SLOTS=0); no forced exit of existing satellites (stops live). FOMC 12-09 also blocks new satellites. Candidates XLV, NUE, XLY logged for pipeline continuity.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-10 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-10 07:07 | EVENT_TODAY=CPI | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-18
+
+### Regime and sectors
+REGIME risk-off | SPY 724.75 vs SMA200 735.21 (-1.4%) | 4 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+9.31) · 2 XLV (+8.32) · 3 XLC (+5.82) · 4 XLU (+5.37) · 5 XLRE (+4.88) · 6 XLY (+4.38) · 7 XLB (+3.95) · 8 XLI · 9 XLE · 10 XLF · 11 XLK (-5.46)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 3/2, today 0/2, week 1/3)
+REGIME risk-off (SPY 724.75 vs SMA200 735.21; 4 consecutive closes below)
+CORE SPYM: 11 sh = $932.56 (49.0%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 44 | G2 68 | G3 22 | G4 66 | G5 48 | G8 43 | ALL 12
+Top 10: PG(XLP) +32.13 · WMT(XLP) +25.82 · AMT(XLRE) +16.87 · XLP +16.49 · XLV +15.98 · KO(XLP) +15.64 · WELL(XLRE) +14.33 · NUE(XLB) +13.84 · ANET(XLK) +11.77 · XLY +8.69
+
+### Yesterday's candidates (2026-12-09 plan)
+- XLV: not filled: no slot (3/2), FOMC
+- NUE: not filled: no slot (3/2), FOMC
+- XLY: not filled: no slot (3/2), FOMC
+
+### Candidates
+Skipped: PG, KO, WELL held (G0). WMT: XLP already holds 2 (sector cap). ANET (XLK rank 11): not carried, pipeline filled by others.
+
+#### 1. XLV — Health Care Select SPDR (rank 2)
+G1 PASS $183.81 ≤ $285.47 | G2 PASS $2196M | G3 PASS 183.81>179.93>162.46 | G4 PASS R5 -0.0% | G5 PASS rank 2, RS63 +15.3% | G8 PASS stop 7.0% ~170.94, target 209.54, qty 1 = 9.7%
+G6 PASS — ETF, n/a
+G7 PASS — #2 sector in a confirmed uptrend (RS63 +15.3%), defensive leadership while tech lags. Risk: rotation back to tech.
+News feed: 0 signals (48h).
+CANDIDATE: XLV ref=183.81 stop_pct=7.0 sector=XLV g6=PASS g7=PASS
+
+#### 2. NUE — Nucor (XLB, rank 7)
+G1 PASS $266.22 ≤ $285.47 | G2 PASS $352M | G3 PASS 266.22>256.68>234.17 | G4 PASS R5 +2.9% | G5 PASS rank 7, RS63 +8.6% | G8 PASS stop 7.0% ~247.58, target 303.49, qty 1 = 14.0%
+G6 PASS — next report 2027-02-01 (estimated, not confirmed) ≥ 2026-12-18 [Perplexity: wsj.com, barrons.com]
+G7 PASS — Capacity ramp (West Virginia sheet mill, Berkeley galvanizing line since Oct) shifting capex to cash generation; tariffs and data-center/infrastructure steel demand; Jefferies top steel pick (12-03). Risk: cyclical steel pricing, tariff reversal.
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=266.22 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+#### 3. AMT — American Tower (XLRE, rank 5)
+G1 PASS $190.65 ≤ $285.47 | G2 PASS $432M | G3 PASS 190.65>182.54>178.21 | G4 PASS R5 +4.2% | G5 PASS rank 5, RS63 +14.6% | G8 PASS stop 7.0% ~177.30, target 217.34, qty 1 = 10.0%
+G6 PASS — next report 2027-02-25 (estimated) ≥ 2026-12-18 [Perplexity: wsj.com, marketscreener.com]
+G7 PASS — Tower/CoreSite data-center demand; Barclays Overweight, PT $223 (12-07); steady $1.79 distribution; XLRE rank 5 with RS63 +14.6%. Risk: rate sensitivity, same sector as WELL (slot 2 of 2 in XLRE).
+News feed: 0 signals (48h).
+CANDIDATE: AMT ref=190.65 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+#### 4. XLY — Consumer Discretionary SPDR (rank 6)
+G1 PASS $116.71 | G2 PASS $985M | G3 PASS 116.71>116.09>115.47 | G4 PASS R5 -3.8% | G5 PASS rank 6, RS63 +8.6% | G8 PASS stop 7.0% ~108.54, target 133.05, qty 2 = 12.3%
+G6 PASS — ETF, n/a
+G7 PASS — #6 sector, RS63 +8.6%, holiday-season consumer strength. Risk: SMA50≈SMA200 (thin margin), pullback R21 -3.6%.
+News feed: 0 signals (48h).
+CANDIDATE: XLY ref=116.71 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+
+### Decision
+HOLD justified: CPI today blocks new satellite entries (G10) and SAT_SLOTS=0 (3 held vs cap 2 in risk-off). Core HOLD (49.0% vs target 50%, in band). Candidates XLV, NUE, AMT, XLY logged for pipeline continuity; no orders in this routine.
+
+Health: run 07:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
