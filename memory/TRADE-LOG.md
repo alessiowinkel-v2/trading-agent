@@ -1096,3 +1096,10 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = $930.93, 49.0% vs target 50.0% risk-off, in
 | XLY | 116.71 | PASS | PASS | FAIL (no slots 3/2) | FAIL (CPI) | PASS | SKIP | - | - | - |
 New positions: none.
 Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-10 — Midday (run 13:12 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $915.64, 48.7% vs 50.0% risk-off, in band)
+Stops: KO, PG, WELL all protected (KS-10 PASS). Satellite change_today: KO -2.01%, PG -1.50%, WELL -0.91% (none ≤ -4%); no price below stop level. Newsfeed 6h: 0 signals.
+Exits: none | Retries: none (market-open candidates XLV/NUE/AMT/XLY skipped: no slots 3/2, CPI day; dropped for today)
+Health: run 13:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
