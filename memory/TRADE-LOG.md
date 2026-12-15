@@ -1126,3 +1126,18 @@ Observed: KO stop (stop-2026-10-30-KO) filled 2 sh @ 93.365 (avg 94.53, about -1
 Exits: none by me | Retries: none. No CANDIDATE lines today: preflight shows MISSING_COMMITS pre-market and market-open 2026-12-15, so no plan or record exists for today. Flagged to user. SAT_SLOTS=0 anyway.
 News feed (6h): 0 signals for PG, WELL. No satellite down ≥4% today.
 Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-15 - EOD Snapshot (Day 34, Tuesday)
+**Portfolio:** $1,850.23 | **Cash:** $537.04 (29.0%) | **Invested:** 71.0% (risk-off floor 45%, days below: 0) | **Day P&L:** $-12.83 (-0.69%) | **Phase P&L:** $-149.77 (-7.49%) | **SPY today:** -1.27% | **SPY phase:** -10.54% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 88.58 | 80.81 | -1.2% | $-85.44 (-8.8%) | 48.0% | - |
+| WELL | satellite | 1 | 257.25 | 251.50 | -0.9% | $-5.75 (-2.2%) | 13.6% | trailing_stop 7%/hwm 258.29 (e408b62d) |
+| PG | satellite | 1 | 163.28 | 172.80 | +0.0% | $9.52 (+5.8%) | 9.3% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** none printed by ks.py (note: midday record shows KO stop filled 2 sh @ 93.365 today; KO no longer held)
+KS failing: none
+MISSING_COMMITS: pre-market 2026-12-15, market-open 2026-12-15
+**Notes:** KO stopped out (~-1.2%) today; pre-market and market-open runs never committed, so no plan existed today. Bot -0.69% vs SPY -1.27% (phase -7.49% vs -10.54%); 29% cash, 2/2 slots filled earlier, now 0 free slot shown. Tomorrow 12-16: no blocking event in EVENTS.md.
+Health: run 16:40 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
