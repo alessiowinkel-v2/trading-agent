@@ -1119,3 +1119,10 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** CPI day, no fills; satellites held with stops, core in band. Bot -1.83% vs SPY -2.93% (phase -6.26% vs -8.60%). Tomorrow 12-11: no blocking event in EVENTS.md.
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-15 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 (positions 2/2) | failing: none | Maintenance: none
+Observed: KO stop (stop-2026-10-30-KO) filled 2 sh @ 93.365 (avg 94.53, about -1.2%); KO no longer held. PG (stop 165.7632) and WELL (stop 240.2097) hold stops, status new. Core SPYM 11 sh, 48.2% vs 50% target, HOLD.
+Exits: none by me | Retries: none. No CANDIDATE lines today: preflight shows MISSING_COMMITS pre-market and market-open 2026-12-15, so no plan or record exists for today. Flagged to user. SAT_SLOTS=0 anyway.
+News feed (6h): 0 signals for PG, WELL. No satellite down ≥4% today.
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
