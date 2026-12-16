@@ -2053,3 +2053,56 @@ CANDIDATE: XLY ref=116.71 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
 HOLD justified: CPI today blocks new satellite entries (G10) and SAT_SLOTS=0 (3 held vs cap 2 in risk-off). Core HOLD (49.0% vs target 50%, in band). Candidates XLV, NUE, AMT, XLY logged for pipeline continuity; no orders in this routine.
 
 Health: run 07:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-16 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-16 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-24
+
+### Regime and sectors
+REGIME risk-off | SPY 688.57 vs SMA200 735.40 (-6.4%) | 8 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLP (+9.04) · 2 XLRE (+8.55) · 3 XLV (+7.69) · 4 XLY (+7.65) · 5 XLU (+6.95) · 6 XLC (+6.18) · 7 XLI (+3.04) · 8 XLB · 9 XLF · 10 XLE · 11 XLK (-5.34)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 688.57 vs SMA200 735.40; 8 consecutive closes below)
+CORE SPYM: 11 sh = $892.54 (48.2%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 44 | G2 liquidity 68 | G3 trend 10 | G4 not-chasing 68 | G5 sector 48 | G8 size 43 | ALL 6
+Table (only 6 passers): PG(XLP) +30.53 · CMG(XLY) +25.78 · WELL(XLRE) +21.66 · AMT(XLRE) +21.60 · RTX(XLI) +14.75 · ANET(XLK) +7.75
+
+### Yesterday's candidates
+- 2026-12-15: no plan existed (pre-market and market-open never committed). Nothing to grade. KO stopped out midday (~-1.2%).
+
+### Candidates
+Skipped: PG, WELL held (G0). ANET: XLK rank 11 (G5 passes only via RS63 +5.1%, weakest score; not needed, 3 candidates in 3 sectors).
+
+#### 1. CMG — Chipotle (XLY, rank 4)
+G1 PASS $37.10 ≤ $277.97 | G2 PASS $588M | G3 PASS 37.10>34.20>33.78 | G4 PASS R5 -2.8% | G5 PASS rank 4, RS63 +18.8% | G8 PASS stop 7.5% ~34.31, target 42.68, qty 7 = 14.0%
+G6 PASS — next report 2027-02-02 (confirmed, announced 2026-12-10) ≥ 2026-12-24 [newsroom.chipotle.com]
+G7 PASS — Traffic recovery: JPM PT $42 and Q4 comp forecast raised to 3% (12-09), Mizuho/Jefferies PT raises (12-10), +$1.3B buyback (12-14). Driver: 2027 traffic/menu momentum. Risk: valuation after a +6% jump, SMA50≈SMA200 margin thin.
+News feed: 0 signals (48h).
+CANDIDATE: CMG ref=37.10 stop_pct=7.5 sector=XLY g6=PASS g7=PASS
+
+#### 2. AMT — American Tower (XLRE, rank 2)
+G1 PASS $191.53 | G2 PASS $482M | G3 PASS 191.53>184.72>178.26 | G4 PASS R5 +2.6% | G5 PASS rank 2, RS63 +17.3% | G8 PASS stop 7.0% ~178.12, target 218.34, qty 1 = 10.3%
+G6 PASS — next report 2027-02-23 (estimated) ≥ 2026-12-24 [wsj.com, marketscreener.com]
+G7 PASS — CEO: 2026 is the trough, DISH churn fades in 2027; CoreSite data-center demand; Jefferies PT $217, MS PT $225 (12-11). Risk: rates/debt; WELL already holds one XLRE slot (slot 2 of 2).
+News feed: 0 signals (48h).
+CANDIDATE: AMT ref=191.53 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+
+#### 3. RTX — RTX Corp (XLI, rank 7)
+G1 PASS $199.65 | G2 PASS $822M | G3 PASS 199.65>196.07>195.24 | G4 PASS R5 -1.9% | G5 PASS rank 7, RS63 +10.1% | G8 PASS stop 7.0% ~185.67, target 227.60, qty 1 = 10.8%
+G6 PASS — next report 2027-01-26 (estimated) ≥ 2026-12-24 [wsj.com]
+G7 PASS — Defense backlog: F135 $637.6M mod and $2.5B sustainment (12-09), €2.4B Patriot sale (12-10), $2.42B MAPS deal (12-15), 2027 top pick at $235 PT. Risk: sector rank 7 is the cutoff; SMA50≈SMA200.
+News feed: 0 signals (48h).
+CANDIDATE: RTX ref=199.65 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+
+### Decision
+HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), no event block today. Core HOLD (48.2% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG/AMT/RTX in this order. No orders in this routine.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
