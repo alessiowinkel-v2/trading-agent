@@ -1153,3 +1153,10 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = 48.2% vs 50.0% target, in band) | MAINTENAN
 | RTX | 199.65 | PASS | PASS | FAIL (no slots, 2/2) | PASS | PASS | SKIP | - | - | - |
 New positions: none. Slots full (PG, WELL held with stops); candidates stay queued for when a slot frees.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-16 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = 48.1% vs 50.0% target, in band)
+Satellites: PG +1.49% today, WELL +0.55% today, both stops live; no gap exits, none down ≥4%; newsfeed 6h: 0 signals.
+Exits: none | Retries: none (no fills planned at open; CMG/AMT/RTX SKIP on G9, slots 2/2)
+Health: run 13:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
