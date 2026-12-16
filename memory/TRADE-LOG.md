@@ -1141,3 +1141,15 @@ KS failing: none
 MISSING_COMMITS: pre-market 2026-12-15, market-open 2026-12-15
 **Notes:** KO stopped out (~-1.2%) today; pre-market and market-open runs never committed, so no plan existed today. Bot -0.69% vs SPY -1.27% (phase -7.49% vs -10.54%); 29% cash, 2/2 slots filled earlier, now 0 free slot shown. Tomorrow 12-16: no blocking event in EVENTS.md.
 Health: run 16:40 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-16 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = 48.2% vs 50.0% target, in band) | MAINTENANCE=none
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CMG | 37.10 | PASS | PASS | FAIL (no slots, 2/2) | PASS | PASS | SKIP | - | - | - |
+| AMT | 191.53 | PASS | PASS | FAIL (no slots, 2/2) | PASS | PASS | SKIP | - | - | - |
+| RTX | 199.65 | PASS | PASS | FAIL (no slots, 2/2) | PASS | PASS | SKIP | - | - | - |
+New positions: none. Slots full (PG, WELL held with stops); candidates stay queued for when a slot frees.
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
