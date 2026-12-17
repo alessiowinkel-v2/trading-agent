@@ -2106,3 +2106,58 @@ CANDIDATE: RTX ref=199.65 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
 HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), no event block today. Core HOLD (48.2% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG/AMT/RTX in this order. No orders in this routine.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-17 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-17 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2026-12-28
+
+### Regime and sectors
+REGIME risk-off | SPY 696.15 vs SMA200 735.48 (-5.3%) | 9 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLRE (+7.72) · 2 XLP (+7.21) · 3 XLC (+6.66) · 4 XLV (+6.48) · 5 XLY (+6.15) · 6 XLU (+5.19) · 7 XLI (+3.01) · 8 XLB · 9 XLF · 10 XLE · 11 XLK (-3.56)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 696.15 vs SMA200 735.48; 9 consecutive closes below)
+CORE SPYM: 11 sh = $909.04 (48.6%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 45 | G2 liquidity 68 | G3 trend 10 | G4 not-chasing 67 | G5 sector 48 | G8 size 44 | ALL 6
+Table (only 6 passers): PG(XLP) +28.70 · PLTR(XLK) +22.52 · WELL(XLRE) +22.41 · ANET(XLK) +18.54 · CMG(XLY) +16.82 · RTX(XLI) +13.70
+
+### Yesterday's candidates
+- CMG: not filled: G9 no slots (2/2)
+- AMT: not filled: G9 no slots (2/2); today dropped: G4 FAIL (close 195.61 vs SMA20+2xATR 193.87)
+- RTX: not filled: G9 no slots (2/2)
+
+### Candidates
+Skipped: PG, WELL held (G0). AMT: G4 FAIL. ANET: same sector as PLTR (XLK), lower rank, not needed (3 candidates in 3 sectors).
+
+#### 1. CMG — Chipotle (XLY, rank 5)
+G1 PASS $35.46 ≤ $280.48 | G2 PASS $594M | G3 PASS 35.46>34.30>33.78 | G4 PASS R5 -13.1% | G5 PASS rank 5, RS63 +14.5% | G8 PASS stop 8.1% ~32.59, target 41.20, qty 7 = 13.3%
+G6 PASS — next report 2027-02-02 (confirmed, announced 2026-12-10) ≥ 2026-12-28 [morningstar/pr-newswire]
+G7 PASS — Traffic recovery: JPM PT $36→$42, Mizuho $35→$43, Jefferies $32→$38 (12-10), UBS 2027 growth initiatives (12-11), +$1.3B buyback (12-11). Driver: 2027 traffic/menu momentum. Risk: R5 -13.1% pullback after the analyst-driven jump; SMA50 close to SMA200.
+News feed: 0 signals (48h).
+CANDIDATE: CMG ref=35.46 stop_pct=8.1 sector=XLY g6=PASS g7=PASS
+
+#### 2. RTX — RTX Corp (XLI, rank 7)
+G1 PASS $196.61 | G2 PASS $814M | G3 PASS 196.61>196.33>195.19 | G4 PASS R5 -4.4% | G5 PASS rank 7, RS63 +10.3% | G8 PASS stop 7.0% ~182.85, target 224.14, qty 1 = 10.5%
+G6 PASS — next report 2027-01-26 (estimated, not confirmed) ≥ 2026-12-28 [wsj.com, morfit.com]
+G7 PASS — Defense backlog: €2.42B Patriot GEM-T award (NSPA), Netherlands picks Collins MAPS Gen II (12-10..15), LTAMDS radar capacity expansion (12-10), RBC 2027 top pick $235 PT. Risk: sector rank 7 is the cutoff; SMA50≈SMA200 margin thin.
+News feed: 0 signals (48h).
+CANDIDATE: RTX ref=196.61 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+
+#### 3. PLTR — Palantir (XLK, rank 11)
+G1 PASS $182.96 | G2 PASS $3410M | G3 PASS 182.96>180.43>157.39 | G4 PASS R5 -2.9% | G5 PASS rank 11 but RS63 +12.5% (override >5%) | G8 PASS stop 8.6% ~167.27, target 214.34, qty 1 = 9.8%
+G6 PASS — next report 2027-02-01 (estimated, not confirmed) ≥ 2026-12-28 [tickerprofile.com, aladdinreport.com]
+G7 PASS — Driver: commercial AIP expansion (Thinking Machines Lab partnership 12-10) plus defense/government demand (Ukraine Mission Defense Partners funding talks, unconfirmed). Risk: valuation, higher-rate pressure, Mizuho PT cut $245→$230 (12-16); weakest sector (XLK rank 11).
+News feed: 0 signals (48h).
+CANDIDATE: PLTR ref=182.96 stop_pct=8.6 sector=XLK g6=PASS g7=PASS
+
+### Decision
+HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), no event block today (EVENT_TODAY=none). Core HOLD (48.6% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, RTX, PLTR in that order. No orders in this routine.
+
+Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
