@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22T18:10:38Z",
+ "asof": "2026-12-22T21:37:57Z",
  "eod": {
   "2026-10-27": {
    "equity": 2000.0,
@@ -1507,6 +1507,47 @@
    "regime": "risk-off",
    "sat_pct": 0.2288,
    "spy_close": 696.15
+  },
+  "2026-12-22": {
+   "cash": 537.04,
+   "equity": 1912.55,
+   "invested": 0.7192,
+   "ks_fail": [],
+   "positions": [
+    {
+     "avg": 163.28,
+     "last": 173.94,
+     "pct": 0.0909,
+     "plpc": 0.06529,
+     "qty": 1.0,
+     "role": "satellite",
+     "stop": "7%",
+     "sym": "PG"
+    },
+    {
+     "avg": 88.575455,
+     "last": 85.72,
+     "pct": 0.493,
+     "plpc": -0.03224,
+     "qty": 11.0,
+     "role": "core",
+     "stop": "-",
+     "sym": "SPYM"
+    },
+    {
+     "avg": 257.25,
+     "last": 258.65,
+     "pct": 0.1352,
+     "plpc": 0.00544,
+     "qty": 1.0,
+     "role": "satellite",
+     "stop": "7%",
+     "sym": "WELL"
+    }
+   ],
+   "regime": "risk-off",
+   "sat_pct": 0.2262,
+   "spy_close": 728.7
   }
  },
  "filled": {
