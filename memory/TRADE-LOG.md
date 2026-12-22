@@ -1175,3 +1175,10 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** No trades; core HOLD in band, both satellites stopped. Bot +0.72% vs SPY +1.10% on the day; phase -6.91% vs SPY -9.55%. Tomorrow: no blocking event in EVENTS.md; slots still 2/2.
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-22 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 49.2% vs 50.0% target, in band) | regime risk-off (12 closes below SMA200)
+Satellites: PG +0.86% today, WELL +1.35% today, both stopped (trailing 7%); none down ≥4%; newsfeed 0 signals (6h).
+Exits: none | Retries: none (no CANDIDATE lines for today — preflight MISSING_COMMITS shows pre-market and market-open 2026-12-22 have no commit; slots 0/2 free anyway).
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
