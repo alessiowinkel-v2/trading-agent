@@ -1210,3 +1210,9 @@ Maintenance: none
 | NUE | 269.43 | PASS | PASS | PASS | FAIL (no slots 2/2; sat 37.0% > 35%) | PASS | PASS (+1.5%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-23 — Midday (run 13:12 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.3% vs 50.0% target, in band)
+Exits: none (PG 1 sh +0.74% today, WELL 1 sh +1.11% today; both stops live; no gap, none down ≥4%; newsfeed 0 signals) | Retries: none (no CANDIDATE filled-pending; CMG/RTX/NUE SKIP at open, G9 no slots 2/2, dropped for today)
+Health: run 13:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
