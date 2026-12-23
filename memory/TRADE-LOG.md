@@ -1216,3 +1216,18 @@ KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | fa
 Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.3% vs 50.0% target, in band)
 Exits: none (PG 1 sh +0.74% today, WELL 1 sh +1.11% today; both stops live; no gap, none down ≥4%; newsfeed 0 signals) | Retries: none (no CANDIDATE filled-pending; CMG/RTX/NUE SKIP at open, G9 no slots 2/2, dropped for today)
 Health: run 13:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
+
+### 2026-12-23 - EOD Snapshot (Day 40, Wednesday)
+**Portfolio:** $1,926.23 | **Cash:** $537.04 (27.9%) | **Invested:** 72.1% (risk-off floor 45%, days below: 0) | **Day P&L:** $13.57 (+0.71%) | **Phase P&L:** $-73.77 (-3.69%) | **SPY today:** +0.79% | **SPY phase:** -4.58% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 88.58 | 86.46 | +0.9% | $-23.27 (-2.4%) | 49.4% | - |
+| WELL | satellite | 1 | 257.25 | 263.00 | +1.7% | $5.75 (+2.2%) | 13.7% | trailing_stop 7%/hwm 263.005 (e408b62d) |
+| PG | satellite | 1 | 163.28 | 175.13 | +0.7% | $11.85 (+7.3%) | 9.1% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** none
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Quiet day, no fills; core HOLD in band, both stops live. Day +0.71% vs SPY +0.79%; phase -3.69% vs SPY -4.58%. Tomorrow 12-24 is an early close (13:00 ET); no blocking event in EVENTS.md.
+Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
