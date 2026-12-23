@@ -2161,3 +2161,57 @@ CANDIDATE: PLTR ref=182.96 stop_pct=8.6 sector=XLK g6=PASS g7=PASS
 HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), no event block today (EVENT_TODAY=none). Core HOLD (48.6% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, RTX, PLTR in that order. No orders in this routine.
 
 Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-23 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-23 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2027-01-04
+
+### Regime and sectors
+REGIME risk-off | SPY 728.70 vs SMA200 736.43 (-1.0%) | 13 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLC (+9.46) · 2 XLY (+5.58) · 3 XLRE (+4.69) · 4 XLU (+4.40) · 5 XLV (+2.98) · 6 XLI (+1.87) · 7 XLP (+1.70) · 8 XLF · 9 XLE · 10 XLB · 11 XLK (-2.83)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 728.70 vs SMA200 736.43; 13 consecutive closes below)
+CORE SPYM: 11 sh = $944.55 (49.3%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 44 | G2 liquidity 68 | G3 trend 15 | G4 not-chasing 59 | G5 sector 53 | G8 size 42 | ALL 6
+Table: PG(XLP) +21.64 · WELL(XLRE) +18.60 · NUE(XLB) +17.58 · CMG(XLY) +16.58 · RTX(XLI) +14.28 · XLY(XLY) +11.49
+Near misses (one gate): ANET G4; PLTR G4; NFLX G3; TMUS G3; AMZN G4; TJX G3; JNJ G3; UNP G3; CVX G3; COP G3; WMT G3; KO G3
+
+### Yesterday's candidates
+- None: the 2026-12-22 pre-market and market-open never committed (MISSING_COMMITS in the 12-22 EOD), so there were no CANDIDATE lines. Latest earlier candidates CMG/RTX/PLTR (12-17): not filled: G9 no slots (2/2). PLTR dropped today: G4.
+
+### Candidates
+Skipped: PG, WELL held (G0). XLY ETF: same sector as CMG, not needed. PLTR, ANET, AMZN: G4 FAIL.
+
+#### 1. CMG — Chipotle (XLY, rank 2)
+G1 PASS $36.81 ≤ $287.21 | G2 PASS $642M | G3 PASS 36.81>34.65>33.77 | G4 PASS R5 -0.8% | G5 PASS rank 2, RS63 +17.6% | G8 PASS stop 8.5% ~33.68, target 43.06, qty 7 = 13.5%
+G6 PASS — next report 2027-02-02 (confirmed) ≥ 2027-01-04 [analystradar.com, morfit.com]
+G7 PASS — Driver: buyback +$1.3B (12-16), nationwide AI "Cook to Needs" rollout, leader of the #2 sector (RS63 +17.6%). Risk: nonstick-grill/PFAS controversy, $83M Foster Food Group claim, possible Starbucks-transaction uncertainty.
+News feed: 0 signals (48h).
+CANDIDATE: CMG ref=36.81 stop_pct=8.5 sector=XLY g6=PASS g7=PASS
+
+#### 2. RTX — RTX Corp (XLI, rank 6)
+G1 PASS $206.84 | G2 PASS $826M | G3 PASS 206.84>197.80>195.09 | G4 PASS R5 +3.6% | G5 PASS rank 6, RS63 +12.7% | G8 PASS stop 7.0% ~192.36, target 235.80, qty 1 = 10.8%
+G6 PASS — next report 2027-01-26 (estimated, not confirmed) ≥ 2027-01-04 [tickerprofile.com]
+G7 PASS — Driver: defense backlog — $1.9B Germany Patriot fire-unit contract (12-17), Tomahawk production ramp under $22.9B contract (12-18), $134M Patriot radar support (12-18). Risk: rank-6 sector, SMA50 within ~1.4% of SMA200 margin.
+News feed: 0 signals (48h).
+CANDIDATE: RTX ref=206.84 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+
+#### 3. NUE — Nucor (XLB, rank 10)
+G1 PASS $269.43 | G2 PASS $407M | G3 PASS 269.43>258.32>237.75 | G4 PASS R5 +11.8% | G5 PASS rank 10 but RS63 +14.2% (override >5%) | G8 PASS stop 7.0% ~250.57, target 307.15, qty 1 = 14.1%
+G6 PASS — next report 2027-01-27 (confirmed, company-announced 12-17) ≥ 2027-01-04 [investors.nucor.com]
+G7 PASS — Driver: Q4 EPS guide $6.70–6.80 above $6.65 consensus (12-17), 2027 nonresidential demand (data centers, energy, infrastructure), dividend raised to $0.58. Risk: R5 +11.8% near chase limit; weak sector rank 10; CEO transition 2027-05-01.
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=269.43 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+### Decision
+HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), EVENT_TODAY=none. Core HOLD (49.3% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, RTX, NUE in that order. No orders in this routine.
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
