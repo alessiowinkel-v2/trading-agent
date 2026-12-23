@@ -1197,3 +1197,16 @@ KS failing: none
 MISSING_COMMITS: pre-market 2026-12-22 market-open 2026-12-22
 **Notes:** No trades; core HOLD in band, both satellites stopped. Bot +0.01% vs SPY -0.38% on the day; phase -4.37% vs SPY -5.32%. Pre-market and market-open routines never committed today. Tomorrow: no blocking event in EVENTS.md.
 Health: run 16:40 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-23 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (in band; SPYM 11 sh = 49.3% vs 50.0% target, risk-off)
+Maintenance: none
+| Candidate | Ref | PLAN | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| CMG | 36.81 | PASS | PASS | PASS | FAIL (no slots 2/2; sat 36.1% > 35%) | PASS | PASS (-0.2%) | SKIP | - | - | - |
+| RTX | 206.84 | PASS | PASS | PASS | FAIL (no slots 2/2) | PASS | PASS (+0.6%) | SKIP | - | - | - |
+| NUE | 269.43 | PASS | PASS | PASS | FAIL (no slots 2/2; sat 37.0% > 35%) | PASS | PASS (+1.5%) | SKIP | - | - | - |
+New positions: none.
+Health: run 10:14 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
