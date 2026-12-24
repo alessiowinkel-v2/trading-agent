@@ -1245,3 +1245,6 @@ Maintenance: none
 | NUE | 274.08 | PASS | PASS (qty 1) | FAIL (no slots 2/2; sat 37.0% > 35%) | PASS | PASS (-0.0%) | SKIP | - | - | - |
 New positions: none (PG and WELL stops still open; no slot free).
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-24 — Midday: SKIPPED (market closed at run time; early close 13:00 ET)
+Health: run 13:10 ET | preflight=31 | mode=PAPER | ks=n/a | notify=ok | perplexity=n/a
