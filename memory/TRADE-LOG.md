@@ -1231,3 +1231,17 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Quiet day, no fills; core HOLD in band, both stops live. Day +0.71% vs SPY +0.79%; phase -3.69% vs SPY -4.58%. Tomorrow 12-24 is an early close (13:00 ET); no blocking event in EVENTS.md.
 Health: run 16:38 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-24 — Market-Open Decision (run 10:13 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no | early close 13:00 ET (not a block)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (in band; SPYM 11 sh = $957.05, 49.5% vs target 50.0%, risk-off)
+Maintenance: none
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CMG | 37.04 | PASS | PASS (qty 7) | FAIL (no slots 2/2; sat 36.3% > 35%) | PASS | PASS (+1.0%) | SKIP | - | - | - |
+| RTX | 209.39 | PASS | PASS (qty 1) | FAIL (no slots 2/2) | PASS | PASS (+0.6%) | SKIP | - | - | - |
+| SO | 93.43 | PASS | PASS (qty 3) | FAIL (no slots 2/2; sat 37.4% > 35%) | PASS | PASS (+1.0%) | SKIP | - | - | - |
+| NUE | 274.08 | PASS | PASS (qty 1) | FAIL (no slots 2/2; sat 37.0% > 35%) | PASS | PASS (-0.0%) | SKIP | - | - | - |
+New positions: none (PG and WELL stops still open; no slot free).
+Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
