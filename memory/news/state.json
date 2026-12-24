@@ -56,17 +56,10 @@
   "2026-12-20": 0,
   "2026-12-21": 0,
   "2026-12-22": 0,
-  "2026-12-23": 0
+  "2026-12-23": 0,
+  "2026-12-24": 0
  },
  "classifier_usage": {
-  "2026-11-08": {
-   "calls": 26,
-   "cost_usd": 0.1321,
-   "input_tokens": 46331,
-   "model": "claude-sonnet-5-5",
-   "output_tokens": 3952,
-   "unscorable": 0
-  },
   "2026-11-09": {
    "calls": 45,
    "cost_usd": 0.5029,
@@ -426,28 +419,41 @@
    "model": "claude-sonnet-5-5",
    "output_tokens": 0,
    "unscorable": 46
+  },
+  "2026-12-24": {
+   "calls": 1,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "model": "claude-sonnet-5-5",
+   "output_tokens": 0,
+   "unscorable": 1
   }
  },
  "classify_attempts": {
-  "150812441": 2,
-  "150815306": 1,
-  "150815307": 1,
-  "150815309": 1,
-  "150815310": 1
+  "150815306": 2,
+  "150815307": 2,
+  "150815309": 2,
+  "150815310": 2,
+  "150860410": 1,
+  "150860413": 1,
+  "150860416": 1,
+  "150860417": 1,
+  "150860419": 1,
+  "150860423": 1
  },
- "cursor_updated_at": "2026-12-24T03:01:41Z",
+ "cursor_updated_at": "2026-12-24T11:31:58Z",
  "gate_met": false,
  "last_alert_utc": "2026-12-12T19:24:44Z",
- "last_commit_utc": "2026-12-24T09:32:15Z",
+ "last_commit_utc": "2026-12-24T11:32:34Z",
  "last_error": "",
- "last_new": 0,
- "last_ok_utc": "2026-12-24T09:32:15Z",
- "last_run_utc": "2026-12-24T09:32:15Z",
+ "last_new": 6,
+ "last_ok_utc": "2026-12-24T11:32:33Z",
+ "last_run_utc": "2026-12-24T11:32:33Z",
  "last_score_attempt_utc": "2026-12-24T07:02:15Z",
  "last_score_utc": "2026-12-24T07:02:15Z",
  "more_pending": false,
  "notes": [],
- "pending_after_run": 5,
+ "pending_after_run": 10,
  "runs": {
   "2026-11-09": 67,
   "2026-11-10": 75,
@@ -494,11 +500,11 @@
   "2026-12-21": 90,
   "2026-12-22": 92,
   "2026-12-23": 90,
-  "2026-12-24": 20
+  "2026-12-24": 24
  },
  "totals": {
   "classified": 4848,
-  "raw": 6471,
+  "raw": 6477,
   "signals": 892
  }
 }
