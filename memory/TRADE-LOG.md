@@ -1248,3 +1248,18 @@ Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=
 
 ### 2026-12-24 — Midday: SKIPPED (market closed at run time; early close 13:00 ET)
 Health: run 13:10 ET | preflight=31 | mode=PAPER | ks=n/a | notify=ok | perplexity=n/a
+
+### 2026-12-24 - EOD Snapshot (Day 41, Thursday)
+**Portfolio:** $1,937.34 | **Cash:** $537.04 (27.7%) | **Invested:** 72.3% (risk-off floor 45%, days below: 0) | **Day P&L:** $11.74 (+0.61%) | **Phase P&L:** $-62.66 (-3.13%) | **SPY today:** +0.79% | **SPY phase:** -3.82% | **Regime:** risk-off
+
+| Ticker | Role | Shares | Entry | Last | Day chg | Unrealized | % of equity | Stop |
+|---|---|---|---|---|---|---|---|---|
+| SPYM | core | 11 | 88.58 | 87.00 | +0.7% | $-17.33 (-1.8%) | 49.4% | - |
+| WELL | satellite | 1 | 257.25 | 266.81 | +1.5% | $9.56 (+3.7%) | 13.8% | trailing_stop 7%/hwm 266.83 (e408b62d) |
+| PG | satellite | 1 | 163.28 | 176.49 | +0.8% | $13.21 (+8.1%) | 9.1% | trailing_stop 7%/hwm 178.24 (440e2534) |
+
+**Fills today:** none
+KS failing: none
+MISSING_COMMITS: none
+**Notes:** Quiet early-close day, no fills; equity +0.61% vs SPY +0.79%. Phase -3.13% vs SPY -3.82%. Regime risk-off (14 closes below SMA200); no slots free. Tomorrow 12-25 is a market holiday; next session 12-28, no blocking event in EVENTS.md.
+Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
