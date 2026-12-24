@@ -2215,3 +2215,64 @@ CANDIDATE: NUE ref=269.43 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
 HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), EVENT_TODAY=none. Core HOLD (49.3% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, RTX, NUE in that order. No orders in this routine.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-24 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-24 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | PREFLIGHT_EXIT=0 | EARNINGS_OK_FROM=2027-01-05 | EARLY_CLOSE=yes (13:00 ET)
+
+### Regime and sectors
+REGIME risk-off | SPY 734.44 vs SMA200 736.72 (-0.3%) | 14 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top: 1 XLC (+8.73) · 2 XLRE (+6.91) · 3 XLU (+6.40) · 4 XLY (+5.57) · 5 XLV (+4.30) · 6 XLP (+4.26) · 7 XLI (+3.09) · 8 XLF · 9 XLE · 10 XLB · 11 XLK (-4.51)
+
+### Kill switches and core
+All 12 switches PASS.
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 734.44 vs SMA200 736.72; 14 consecutive closes below)
+CORE SPYM: 11 sh = $953.04 (49.4%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 45 | G2 liquidity 68 | G3 trend 18 | G4 not-chasing 57 | G5 sector 53 | G8 size 43 | ALL 6
+Top: PG(XLP) +25.27 · CMG(XLY) +20.23 · NUE(XLB) +19.19 · RTX(XLI) +18.20 · SO(XLU) +16.31 · XLY(XLY) +11.37
+Near misses (one gate): ANET G4; PLTR G4; GOOGL G3; TMUS G3; AMZN G4; TJX G3; JNJ G3; UNP G3; CVX G3; COP G3; WMT G3; KO G3
+
+### Yesterday's candidates
+- CMG, RTX, NUE (12-23 market-open): not filled: G9 no slots (2/2). Re-screened today, all still pass.
+
+### Candidates
+Skipped: PG (held, G0). XLY ETF: same sector as CMG (XLY ETF would be a second XLY name; not needed). PLTR, ANET, AMZN: G4 FAIL. GOOGL, TMUS, TJX, JNJ, UNP, CVX, COP, WMT, KO: G3 FAIL.
+
+#### 1. CMG — Chipotle (XLY, rank 4)
+G1 PASS $37.04 ≤ $289.46 | G2 PASS $634M | G3 PASS 37.04>34.78>33.78 | G4 PASS R5 +4.5% | G5 PASS rank 4, RS63 +20.0% | G8 PASS stop 8.2% ~34.01, target 43.10, qty 7 = 13.4%
+G6 PASS — next report 2027-02-02 (confirmed) ≥ 2027-01-05 [analystradar.com]
+G7 PASS — Driver: leader of a top-4 sector (RS63 +20.0%), expanded buyback, nationwide "Cook to Needs" AI rollout (12-18). Risk: PTFE grill/PFAS backlash (12-17..12-23), analyst target cuts (RBC 12-18).
+News feed: 0 signals (48h).
+CANDIDATE: CMG ref=37.04 stop_pct=8.2 sector=XLY g6=PASS g7=PASS
+
+#### 2. RTX — RTX Corp (XLI, rank 7)
+G1 PASS $209.39 | G2 PASS $809M | G3 PASS 209.39>198.33>195.10 | G4 PASS R5 +6.5% | G5 PASS rank 7, RS63 +15.3% | G8 PASS stop 7.0% ~194.73, target 238.70, qty 1 = 10.9%
+G6 PASS — next report 2027-01-26 (estimated, not confirmed) ≥ 2027-01-05 [tickerprofile.com]
+G7 PASS — Driver: defense backlog — $1.9B Germany Patriot contract (12-17), Tomahawk ramp under $22.9B contract (12-18), $692M Army modification (12-22). Risk: sector rank 7 is the cutoff; DZ Bank target trim (12-23).
+News feed: 0 signals (48h).
+CANDIDATE: RTX ref=209.39 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+
+#### 3. SO — Southern Co (XLU, rank 3)
+G1 PASS $93.43 | G2 PASS $581M | G3 PASS 93.43>93.11>92.68 | G4 PASS R5 +3.0% | G5 PASS rank 3, RS63 +17.0% | G8 PASS stop 7.0% ~86.89, target 106.51, qty 3 = 14.5%
+G6 PASS — next report 2027-02-18 (estimated, not confirmed) ≥ 2027-01-05 [tipranks.com]
+G7 PASS — Driver: leader of the #3 sector; data-center load growth (21 GW signed large-load contracts, +59% data-center usage). Risk: G3 margin thin (SMA50 93.11 vs SMA200 92.68); Mizuho/Morgan Stanley target cuts (12-18); FERC transmission complaint.
+News feed: 0 signals (48h).
+CANDIDATE: SO ref=93.43 stop_pct=7.0 sector=XLU g6=PASS g7=PASS
+
+#### 4. NUE — Nucor (XLB, rank 10)
+G1 PASS $274.08 | G2 PASS $403M | G3 PASS 274.08>258.73>238.27 | G4 PASS R5 +12.5% (max 15%) | G5 PASS rank 10, RS63 +14.8% (override) | G8 PASS stop 7.0% ~254.89, target 312.45, qty 1 = 14.2%
+G6 PASS — next report 2027-01-27 (confirmed, company-announced 12-17) ≥ 2027-01-05 [morningstar.com PR]
+G7 PASS — Driver: Q4 EPS guide $6.70–6.80 above prior quarter $5.80 (12-17), higher steel-mill earnings; Goldman/Wells target raises. Risk: R5 +12.5% near chase limit; insider sale ~$2M (12-22).
+News feed: 0 signals (48h).
+CANDIDATE: NUE ref=274.08 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+
+### Decision
+HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), EVENT_TODAY=none. Core HOLD (49.4% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, NUE, RTX, SO in that order. Early close 13:00 ET (not a block). No orders in this routine.
+
+Health: run 07:22 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
