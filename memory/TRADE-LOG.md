@@ -1263,3 +1263,7 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Quiet early-close day, no fills; equity +0.61% vs SPY +0.79%. Phase -3.13% vs SPY -3.82%. Regime risk-off (14 closes below SMA200); no slots free. Tomorrow 12-25 is a market holiday; next session 12-28, no blocking event in EVENTS.md.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-25 — market-open: SKIPPED (market closed)
+- Preflight exit 30: not a trading day (Christmas). Next open 2026-12-28 09:30 ET.
+Health: run 10:12 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
