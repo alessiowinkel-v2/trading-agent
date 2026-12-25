@@ -2276,3 +2276,6 @@ CANDIDATE: NUE ref=274.08 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
 HOLD justified: SAT_SLOTS=0 (2/2 positions in risk-off), EVENT_TODAY=none. Core HOLD (49.4% vs 50% target, in band). If a slot frees (PG/WELL stop), market-open may use CMG, NUE, RTX, SO in that order. Early close 13:00 ET (not a block). No orders in this routine.
 
 Health: run 07:22 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+### 2026-12-25 — pre-market: SKIPPED (market closed)
+Health: run 07:09 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
