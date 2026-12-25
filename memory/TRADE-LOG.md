@@ -1270,3 +1270,6 @@ Health: run 10:12 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplex
 ### 2026-12-25 — midday: SKIPPED (market closed)
 - Preflight exit 30: not a trading day (Christmas). Next open 2026-12-28 09:30 ET.
 Health: run 13:10 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
+
+### 2026-12-25 — eod: SKIPPED (market closed)
+Health: run 16:37 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
