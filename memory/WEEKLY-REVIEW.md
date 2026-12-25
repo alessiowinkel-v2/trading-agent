@@ -596,3 +596,68 @@ Didn't:
 11. ❌ Day-1 mechanics test not evidenced in memory/.
 
 Reviewed: (the user adds "Reviewed: YYYY-MM-DD" here)
+
+## Week ending 2026-12-25
+
+### Stats
+Week of 2026-12-21 (from `ks.py --week`): start $1,905.84 (close 12-18) → end $1,938.11 | week +1.69% | SPY week unavailable (latest SPY bar is 2026-12-24) | bot vs SPY n/a | phase -3.09% / SPY phase unavailable | max intraweek DD +0.00% | max DD since start -7.72% | entries 0 (cap 3) | closed round trips 0 | avg invested 72.1% | EODs below regime floor 0 of 3.
+KS: all 12 PASS. Regime risk-off (SPY 740.23 vs SMA200 737.04, 1 close above). Core SPYM 49.4% vs 50% target, HOLD.
+
+### Cadence
+| Day | pre-market | market-open | midday | eod |
+|---|---|---|---|---|
+| 2026-12-21 | MISSING | MISSING | MISSING | MISSING |
+| 2026-12-22 | MISSING | MISSING | OK | OK |
+| 2026-12-23 | OK | OK | OK | OK |
+| 2026-12-24 | OK | OK | SKIPPED | OK |
+| 2026-12-25 | SKIPPED | SKIPPED | SKIPPED | SKIPPED |
+
+### Execution
+- Planned orders: 0 | with an outcome line: n/a | filled: 0 | stops verified: n/a (no satellite fills; PG and WELL stops live every EOD)
+- Closed trades: none.
+
+### Pipeline
+- Research days with ≥2 candidates from ≥2 sectors: 2 of 2 research days on record (12-23: CMG/RTX/NUE, 12-24: CMG/RTX/SO/NUE). 12-21 and 12-22 have no research record (cadence gap).
+- Timing blocks cited outside EVENTS.md: 0. Every skip was G9 no slots (2/2 positions in risk-off).
+
+### News sleeve
+GATE: NOT MET — scanner uptime 85% < 95%; no bucket passes. Weeks scanned 8.3 (need 6), signals scored at d3 892 (need 150), uptime 28d 85% (need 95%).
+Tradeable buckets: none.
+
+### Grade: C
+Caps applied: cadence cells MISSING (6 of 20 this week, all of Monday 12-21) → at most C. No other cap. No PASS candidate had a free slot, so no entry cap.
+Process on the days that ran was clean (every skip has a gate, no orders without outcome, stops live), but a whole Monday and two Tuesday routines never ran or never committed.
+
+### What worked / What didn't
+- Worked: both stops stayed live; every research and market-open record on 12-23/24 lists gate numbers; zero invented blocks.
+- Didn't: 12-21 produced no record at all; 12-22 pre-market and market-open also missing (the third such miss in this phase); SPY week figure was unavailable at run time.
+
+### Lessons
+- Appended to LESSONS.md (missed-run pattern).
+
+### Rule changes (only via `scripts/rules.py`)
+- Status: HARD_LIMITS=ok | DRIFT=none | BUDGET param changes 0/2 this week, watchlist 0/5 | REVIEWS_DUE=none
+- Reviews decided: none due (A002/A003/A004 are due 2026-12-30, next Friday's review will decide them)
+- New: none. No problem met the ≥3-occurrence evidence bar for a param change. The cadence misses are a scheduler issue, not a param.
+- Refused: none
+- Events runway: last date 2027-12-10, well over 8 weeks out, nothing to add.
+- UNDER_REVIEW=A002 core_riskoff_target 0.3 -> 0.5 (review 2026-12-30); A003 core_fill_idle 0 -> 1 (review 2026-12-30); A004 ks11_min_loss 0 -> 0.02 (review 2026-12-30)
+
+### Change requests for the user
+- Scheduler: 12-21 (all four routines), 12-22 pre-market and market-open never committed. Earlier misses: 11-09 midday, 11-18 market-open, 12-15 pre-market and market-open. Please check scheduler history; a re-fire for missed runs may be needed.
+- Decision note for 12-30 reviews: SPY re-crossed above SMA200 on 12-24 (1 close above); a flip to risk-on needs 3 closes. Not a rule change.
+
+### Graduation checklist
+1. 🟡 ≥15 trading days with all four routines OK/SKIPPED: multiple MISSING cells on 11-09, 11-18, 12-15, 12-21, 12-22 reset the run; this week only 12-23 and 12-24 are clean.
+2. ✅ Core bought day 1 and later rebalances filled (11-23 sell, 12-02/12-04 buys per LESSONS).
+3. 🟡 ≥4 satellite entries, ≥2 closed with stops: closed trades on record include XLE, ABBV, JNJ, KO; full entry count not recounted this week, 0 entries 12-21..12-24.
+4. 🟡 Invested ≥70% on ≥90% of EODs: 3 of 3 EODs this week above the regime floor; risk-off floor is 45%, but the 70% floor in risk-off is a known conflict (LESSONS 11-27).
+5. ❌ Candidate coverage and outcome lines on ≥90% of research days: 12-15, 12-21 and 12-22 had no research record.
+6. ✅ Zero timing blocks cited outside the closed list this week.
+7. ❌ Max DD ≤8% holds (-7.72%), but SPY max DD comparison unavailable this run; unverified.
+8. 🟡 Phase -3.09% vs SPY phase unavailable (last EOD: -3.13% vs SPY -3.82%, within range).
+9. ✅ ks.py output in EOD records this week; no uncaught breach.
+10. ❌ No `Reviewed:` line yet; this is the first review.
+11. 🟡 Day-1 mechanics test: not re-verified this week (STRESS_TEST.md is the user's).
+
+Reviewed:
