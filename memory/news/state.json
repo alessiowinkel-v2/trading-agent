@@ -57,17 +57,10 @@
   "2026-12-21": 0,
   "2026-12-22": 0,
   "2026-12-23": 0,
-  "2026-12-24": 0
+  "2026-12-24": 0,
+  "2026-12-25": 0
  },
  "classifier_usage": {
-  "2026-11-09": {
-   "calls": 45,
-   "cost_usd": 0.5029,
-   "input_tokens": 116862,
-   "model": "claude-sonnet-5-5",
-   "output_tokens": 26903,
-   "unscorable": 0
-  },
   "2026-11-10": {
    "calls": 57,
    "cost_usd": 0.5488,
@@ -427,22 +420,30 @@
    "model": "claude-sonnet-5-5",
    "output_tokens": 0,
    "unscorable": 32
+  },
+  "2026-12-25": {
+   "calls": 1,
+   "cost_usd": 0.0,
+   "input_tokens": 0,
+   "model": "claude-sonnet-5-5",
+   "output_tokens": 0,
+   "unscorable": 2
   }
  },
  "classify_attempts": {
-  "151159410": 2,
-  "151159411": 2,
-  "151162973": 1,
-  "151162976": 1
+  "151162973": 2,
+  "151162976": 2,
+  "151196822": 1,
+  "151196823": 1
  },
- "cursor_updated_at": "2026-12-25T03:01:52Z",
+ "cursor_updated_at": "2026-12-25T11:31:25Z",
  "gate_met": false,
  "last_alert_utc": "2026-12-12T19:24:44Z",
- "last_commit_utc": "2026-12-25T09:34:01Z",
+ "last_commit_utc": "2026-12-25T11:34:03Z",
  "last_error": "",
- "last_new": 0,
- "last_ok_utc": "2026-12-25T09:34:01Z",
- "last_run_utc": "2026-12-25T09:34:01Z",
+ "last_new": 2,
+ "last_ok_utc": "2026-12-25T11:34:01Z",
+ "last_run_utc": "2026-12-25T11:34:01Z",
  "last_score_attempt_utc": "2026-12-25T07:03:41Z",
  "last_score_utc": "2026-12-25T07:03:41Z",
  "more_pending": false,
@@ -494,11 +495,11 @@
   "2026-12-22": 92,
   "2026-12-23": 90,
   "2026-12-24": 82,
-  "2026-12-25": 19
+  "2026-12-25": 27
  },
  "totals": {
   "classified": 4848,
-  "raw": 6502,
+  "raw": 6504,
   "signals": 892
  }
 }
