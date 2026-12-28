@@ -2279,3 +2279,60 @@ Health: run 07:22 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=
 
 ### 2026-12-25 — pre-market: SKIPPED (market closed)
 Health: run 07:09 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
+
+## 2026-12-28 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-28 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none
+
+### Regime and sectors
+REGIME risk-off | SPY 740.23 vs SMA200 737.04 (+0.4%) | 1 consecutive closes above | flip needs 3 consecutive closes on the other side
+Top sectors (bars through 2026-12-24): 1 XLC +9.27 | 2 XLRE +6.84 | 3 XLU +6.15 | 4 XLY +4.89 | 5 XLP +3.20 | 6 XLV | 7 XLI | 11 XLK -3.46
+
+### Kill switches and core
+All 13 switches PASS (ks=0 failing).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 740.23 vs SMA200 737.04; 1 consecutive closes above)
+CORE SPYM: 11 sh = $951.83 (49.3%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 43 | G2 liquidity 68 | G3 trend 18 | G4 not-chasing 52 | G5 sector 53 | G8 size 41 | ALL 7
+| # | Ticker | Sector (rank) | Close | R5 | R21 | R63 | RS63 | vs 52wH | Stop | Qty | Score |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | PG | XLP (5) | 176.49 | +2.7% | +2.3% | +20.7% | +24.7% | -1.0% | 7.0% | 1 | +24.40 |
+| 2 | CMG | XLY (4) | 37.17 | +7.5% | +0.3% | +18.6% | +22.7% | -10.3% | 8.0% | 7 | +21.34 |
+| 3 | NUE | XLB (10) | 275.76 | +8.7% | +11.2% | +11.5% | +15.6% | -4.2% | 7.0% | 1 | +19.67 |
+| 4 | RTX | XLI (7) | 211.38 | +7.5% | +8.2% | +11.6% | +15.6% | -6.8% | 7.0% | 1 | +18.26 |
+| 5 | SO | XLU (3) | 94.38 | +2.9% | +0.3% | +13.9% | +17.9% | -5.2% | 7.0% | 3 | +16.56 |
+| 6 | WMT | XLP (5) | 124.71 | +3.8% | -5.7% | +15.5% | +19.5% | -7.7% | 7.0% | 2 | +15.16 |
+| 7 | XLY | XLY (4) | 119.01 | +3.2% | +1.1% | +7.6% | +11.7% | -4.8% | 7.0% | 2 | +10.73 |
+Near misses (one gate): ANET G4; PLTR G4; TMUS G3; AMZN G4; TJX G3; JNJ G3; CVX G3; COP G3; KO G3; PM G3; NEE G3; AMT G4
+
+### Yesterday's candidates
+- None (12-25 holiday, no candidates; last session record SKIPPED).
+
+### Candidates (≥2, from ≥2 sectors)
+Note: SAT_SLOTS=0 (2/2 positions held: PG XLP, WELL; risk-off cap 2) — market-open cannot buy today unless a slot frees. PG is already held (G0), skipped as candidate.
+G1–G5, G8 PASS for CMG, NUE, RTX, SO, WMT (screen.py candidate tables, SCREEN_OK lines below). G6/G7 checked for CMG and SO (two sectors); NUE/RTX/WMT not checked further (pipeline minimum met).
+
+#### 1. CMG — Chipotle Mexican Grill (XLY, rank 4)
+SCREEN_OK: CMG ref=37.17 stop_pct=8.0 sector=XLY (qty 7 = $260.19, 13.5%; target 43.09)
+| G6 | PASS | next earnings 2027-02-02 (confirmed) vs EARNINGS_OK_FROM 2027-01-06 — source [2] analystradar.com |
+| G7 | PASS | Driver: 63-day RS +22.7% in a top-4 sector, 2.1% Q3 comps after three positive traffic quarters, $1.3B added buyback authorization (12-11), AI "Cook to Needs" rollout. Risk: grill/PFAS controversy (12-21) and removal of nonstick plates at ~2,000 stores — cost/operational noise. |
+Newsfeed 48h: 0 signals.
+
+#### 2. SO — Southern Company (XLU, rank 3)
+SCREEN_OK: SO ref=94.38 stop_pct=7.0 sector=XLU (qty 3 = $283.14, 14.7%; target 107.59)
+| G6 | PASS | next earnings 2027-02-18 (estimated, not confirmed) vs EARNINGS_OK_FROM 2027-01-06; last report <45d ago not needed — source [1] tipranks |
+| G7 | PASS | Driver: leader of a top-3 sector (RS63 +17.9%) with Southeast data-center load growth and large capex plan; 25 straight dividend increases. Risk: ~half of 21 GW Georgia data-center contracts still unapproved (12-22), PSC approval risk. |
+Newsfeed 48h: 0 signals.
+
+CANDIDATE: CMG ref=37.17 stop_pct=8.0 sector=XLY g6=PASS g7=PASS
+CANDIDATE: SO ref=94.38 stop_pct=7.0 sector=XLU g6=PASS g7=PASS
+
+### Decision
+Core HOLD (SPYM 49.3% vs 50% target, in band). No satellite slot free (2/2 in risk-off) — candidates CMG, SO are on file but market-open cannot enter unless a slot opens. EVENT_TODAY=none (no timing block).
+
+Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
