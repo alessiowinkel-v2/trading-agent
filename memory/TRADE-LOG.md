@@ -1273,3 +1273,14 @@ Health: run 13:10 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplex
 
 ### 2026-12-25 — eod: SKIPPED (market closed)
 Health: run 16:37 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
+
+### 2026-12-28 — Market-Open Decision (run 10:12 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $953.75, 49.3% vs 50.0% target, in band) | Maintenance: none
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CMG | 37.17 | PASS | PASS (7 sh, limit 37.22) | FAIL (no slots 2/2; sats 36.4% > 35%) | PASS | PASS | SKIP | - | - | - |
+| SO | 94.38 | PASS | PASS (3 sh, limit 94.72) | FAIL (no slots 2/2; sats 37.6% > 35%) | PASS | PASS | SKIP | - | - | - |
+New positions: none.
+Health: run 10:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
