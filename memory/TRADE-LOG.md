@@ -1284,3 +1284,10 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = $953.75, 49.3% vs 50.0% target, in band) | 
 | SO | 94.38 | PASS | PASS (3 sh, limit 94.72) | FAIL (no slots 2/2; sats 37.6% > 35%) | PASS | PASS | SKIP | - | - | - |
 New positions: none.
 Health: run 10:12 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-28 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $953.81, 49.3% vs 50.0% target)
+Gap/thesis check: PG -0.25%, WELL +0.02% today, both stops active (KS-10 PASS); newsfeed 6h: 0 signals for PG,WELL.
+Exits: none | Retries: none (CMG, SO skipped at open: no slots 2/2; still SAT_SLOTS=0)
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
