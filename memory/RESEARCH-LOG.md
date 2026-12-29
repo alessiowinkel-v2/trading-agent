@@ -2336,3 +2336,68 @@ CANDIDATE: SO ref=94.38 stop_pct=7.0 sector=XLU g6=PASS g7=PASS
 Core HOLD (SPYM 49.3% vs 50% target, in band). No satellite slot free (2/2 in risk-off) — candidates CMG, SO are on file but market-open cannot enter unless a slot opens. EVENT_TODAY=none (no timing block).
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-29 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-29 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | EARNINGS_OK_FROM=2027-01-07
+
+### Regime and sectors
+REGIME risk-off | SPY 738.58 vs SMA200 737.40 (+0.2%) | 2 consecutive closes above | flip needs 3 consecutive closes on the other side (a third close above on 12-29 would flip to risk-on)
+Top sectors (bars through 2026-12-28): 1 XLC +8.37 | 2 XLRE +6.37 | 3 XLU +5.84 | 4 XLY +5.04 | 5 XLP +2.87 | 6 XLI | 7 XLV | 11 XLK -3.04
+
+### Kill switches and core
+All 13 switches PASS (ks=0 failing).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 738.58 vs SMA200 737.40; 2 consecutive closes above)
+CORE SPYM: 11 sh = $954.58 (49.4%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 43 | G2 liquidity 68 | G3 trend 20 | G4 not-chasing 54 | G5 sector 53 | G8 size 41 | ALL 6
+| # | Ticker | Sector (rank) | Close | R5 | R21 | R63 | RS63 | vs 52wH | Stop | Qty | Score |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | PG | XLP (5) | 175.35 | +0.6% | +1.2% | +17.7% | +21.2% | -1.6% | 7.0% | 1 | +20.28 |
+| 2 | RTX | XLI (6) | 210.25 | +4.2% | +7.2% | +12.0% | +15.6% | -7.3% | 7.0% | 1 | +17.63 |
+| 3 | CMG | XLY (4) | 36.84 | +3.1% | -1.5% | +15.7% | +19.2% | -11.1% | 7.8% | 7 | +16.92 |
+| 4 | SO | XLU (3) | 94.43 | +2.9% | -0.6% | +14.7% | +18.2% | -5.2% | 7.0% | 3 | +16.37 |
+| 5 | XLRE | XLRE (2) | 45.18 | +2.0% | +3.0% | +9.3% | +12.8% | -2.7% | 7.0% | 6 | +12.77 |
+| 6 | XLY | XLY (4) | 118.51 | +0.7% | +0.9% | +8.7% | +12.3% | -5.2% | 7.0% | 2 | +11.16 |
+Near misses (one gate): ANET G4; PLTR G4; NFLX G3; TMUS G3; AMZN G4; TJX G3; JNJ G3; CVX G3; COP G3; WMT G3; KO G3; PM G3
+
+### Yesterday's candidates
+- CMG: not filled: SAT_SLOTS=0 (G9: positions 2/2, sats 36.4% > 35%).
+- SO: not filled: SAT_SLOTS=0 (G9: positions 2/2, sats 37.6% > 35%).
+
+### Candidates
+Note: SAT_SLOTS=0 (2/2: PG, WELL; risk-off cap 2) — market-open cannot buy unless a slot frees. PG held (G0). Screen passers: RTX, CMG, SO, XLRE all G1–G5, G8 PASS (screen.py candidate); XLY not shortlisted (same sector as CMG).
+
+#### RTX — RTX Corp (XLI, rank 6)
+SCREEN_OK: RTX ref=210.25 stop_pct=7.0 sector=XLI (qty 1 = $210.25, 10.9%; target 239.69)
+| G6 | PASS | next earnings 2027-01-26 (estimated, not confirmed) vs EARNINGS_OK_FROM 2027-01-07 — source [1] merlintrader.com |
+| G7 | PASS | Driver: RS63 +15.6% in XLI, record backlog (~$268B per coverage), missile/Tomahawk production contracts (12-22/12-24). Risk: JPM cut 2027 EPS 4.3% (12-22) on GTF engine-maintenance execution. |
+Newsfeed 48h: 0 signals.
+
+#### CMG — Chipotle (XLY, rank 4)
+SCREEN_OK: CMG ref=36.84 stop_pct=7.8 sector=XLY (qty 7 = $257.88, 13.3%; target 42.62)
+| G6 | PASS | next earnings 2027-02-02 (confirmed, checked 12-28) vs 2027-01-07 — analystradar.com |
+| G7 | PASS | Driver: RS63 +19.2% in top-4 sector, positive traffic trend, $1.3B buyback authorization (12-11). Risk: PFAS/grill controversy (12-21). |
+Newsfeed 48h: 0 signals.
+
+#### SO — Southern Company (XLU, rank 3)
+SCREEN_OK: SO ref=94.43 stop_pct=7.0 sector=XLU (qty 3 = $283.29, 14.7%; target 107.65)
+| G6 | PASS | next earnings 2027-02-18 (estimated, checked 12-28) vs 2027-01-07 — tipranks |
+| G7 | PASS | Driver: leader of top-3 sector (RS63 +18.2%), data-center load growth and capex plan, 25 straight dividend raises. Risk: ~half of Georgia data-center contracts unapproved (PSC). |
+Newsfeed 48h: 0 signals.
+
+XLRE (XLRE, rank 2): screen passes; G6/G7 not checked (pipeline minimum met with 3 candidates / 3 sectors).
+
+CANDIDATE: RTX ref=210.25 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+CANDIDATE: CMG ref=36.84 stop_pct=7.8 sector=XLY g6=PASS g7=PASS
+CANDIDATE: SO ref=94.43 stop_pct=7.0 sector=XLU g6=PASS g7=PASS
+
+### Decision
+Core HOLD (49.4% vs 50% target). No free satellite slot (2/2) — candidates on file for if a slot opens. Regime flip to risk-on possible today if SPY closes above SMA200 (3rd close) → cap rises to 3. EVENT_TODAY=none (no timing block).
+
+Health: run 07:15 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
