@@ -1319,3 +1319,10 @@ Maintenance: none
 | SO | 94.43 | PASS | PASS | FAIL (no slots; sats 37.4% > 35%) | PASS | PASS (-0.6%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-29 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 (positions 2/2) | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $952.33, 49.4% vs 50.0%, in band) | regime risk-off
+Gap/thesis: PG, WELL stops in place, prices above stops; newsfeed 6h: 0 signals; no satellite down ≥4% (PG -0.35%, WELL -0.38%).
+Exits: none | Retries: RTX, CMG, SO still SKIP (SAT_SLOTS=0, positions 2/2); dropped for today.
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
