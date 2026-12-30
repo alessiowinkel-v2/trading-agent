@@ -1341,3 +1341,15 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** No fills; core HOLD in band, both satellites stopped, slots full (2/2). Day -0.29% vs SPY -0.31%; phase -3.61% vs SPY -4.34%. Tomorrow 12-30: no blocking event (next is NFP 2027-01-08); A002 review date per lessons.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-30 — Market-Open Decision (run 10:12 ET)
+Preflight: exit 0 | EVENT_TODAY=none | PAUSED=no
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $952.27, 49.4% vs target 50.0% risk-off, in band) — no order
+| Candidate | Ref | G0 | G8 | G9 | G10 | G11 | Action | Buy order | Fill | Stop order |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CMG | 37.26 | PASS | PASS | FAIL (positions 2/2; sats 36.4% > 35%) | PASS | PASS (+0.6%) | SKIP | - | - | - |
+| SO | 94.09 | PASS | PASS | FAIL (positions 2/2; sats 37.4% > 35%) | PASS | PASS (-0.3%) | SKIP | - | - | - |
+| RTX | 208.96 | PASS | PASS | FAIL (positions 2/2) | PASS | PASS (+0.2%) | SKIP | - | - | - |
+New positions: none. Maintenance: none.
+Health: run 10:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
