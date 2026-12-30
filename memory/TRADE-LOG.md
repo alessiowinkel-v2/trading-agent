@@ -1353,3 +1353,10 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = $952.27, 49.4% vs target 50.0% risk-off, in
 | RTX | 208.96 | PASS | PASS | FAIL (positions 2/2) | PASS | PASS (+0.2%) | SKIP | - | - | - |
 New positions: none. Maintenance: none.
 Health: run 10:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-30 — Midday (run 13:12 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=no SAT_ENTRIES_ALLOWED=no SAT_SLOTS=0 | failing: KS-7 stale data (SPYM last trade 17 min old > 15; quote-age only, all other switches PASS) | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = $944.96, 49.2% vs 50.0% risk-off, in band)
+Gap/thesis: PG 174.10 (-0.69%), WELL 262.92 (-0.06%), both stops live; no satellite ≤ -4%; newsfeed 6h: 0 signals. No perplexity check needed.
+Exits: none | Retries: none (CMG/SO/RTX dropped for today: SAT_SLOTS=0, BUYS_ALLOWED=no)
+Health: run 13:12 ET | preflight=0 | mode=PAPER | ks=1 | notify=n/a | perplexity=n/a
