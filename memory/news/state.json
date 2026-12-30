@@ -443,11 +443,11 @@
  "cursor_updated_at": "2026-12-30T03:01:53Z",
  "gate_met": false,
  "last_alert_utc": "2026-12-12T19:24:44Z",
- "last_commit_utc": "2026-12-30T05:13:05Z",
+ "last_commit_utc": "2026-12-30T07:28:05Z",
  "last_error": "",
  "last_new": 0,
- "last_ok_utc": "2026-12-30T07:13:04Z",
- "last_run_utc": "2026-12-30T07:13:04Z",
+ "last_ok_utc": "2026-12-30T07:28:04Z",
+ "last_run_utc": "2026-12-30T07:28:04Z",
  "last_score_attempt_utc": "2026-12-30T07:13:04Z",
  "last_score_utc": "2026-12-30T07:13:04Z",
  "more_pending": false,
@@ -499,7 +499,7 @@
   "2026-12-27": 83,
   "2026-12-28": 92,
   "2026-12-29": 90,
-  "2026-12-30": 9
+  "2026-12-30": 10
  },
  "totals": {
   "classified": 4848,
