@@ -428,37 +428,36 @@
    "unscorable": 28
   },
   "2026-12-31": {
-   "calls": 3,
+   "calls": 4,
    "cost_usd": 0.0,
    "input_tokens": 0,
    "model": "claude-sonnet-5-5",
    "output_tokens": 0,
-   "unscorable": 15
+   "unscorable": 18
   }
  },
  "classify_attempts": {
-  "152491619": 2,
-  "152491620": 2,
-  "152491627": 2,
-  "152498834": 1,
-  "152498836": 1,
-  "152498844": 1,
-  "152499112": 1,
-  "152499113": 1
+  "152498834": 2,
+  "152498836": 2,
+  "152498844": 2,
+  "152499112": 2,
+  "152499113": 2,
+  "152528864": 1,
+  "152529374": 1
  },
- "cursor_updated_at": "2026-12-31T13:02:21Z",
+ "cursor_updated_at": "2026-12-31T14:32:08Z",
  "gate_met": false,
  "last_alert_utc": "2026-12-12T19:24:44Z",
- "last_commit_utc": "2026-12-31T13:15:41Z",
+ "last_commit_utc": "2026-12-31T14:45:41Z",
  "last_error": "",
- "last_new": 5,
- "last_ok_utc": "2026-12-31T13:15:40Z",
- "last_run_utc": "2026-12-31T13:15:40Z",
+ "last_new": 2,
+ "last_ok_utc": "2026-12-31T14:45:40Z",
+ "last_run_utc": "2026-12-31T14:45:40Z",
  "last_score_attempt_utc": "2026-12-31T07:00:17Z",
  "last_score_utc": "2026-12-31T07:00:17Z",
  "more_pending": false,
  "notes": [],
- "pending_after_run": 8,
+ "pending_after_run": 7,
  "runs": {
   "2026-11-16": 63,
   "2026-11-17": 47,
@@ -505,11 +504,11 @@
   "2026-12-28": 92,
   "2026-12-29": 90,
   "2026-12-30": 89,
-  "2026-12-31": 26
+  "2026-12-31": 32
  },
  "totals": {
   "classified": 4848,
-  "raw": 6613,
+  "raw": 6615,
   "signals": 892
  }
 }
