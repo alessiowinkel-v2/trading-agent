@@ -1388,3 +1388,9 @@ Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.2% vs 50.0% target risk-off, in band) | 
 | RTX | 209.30 | PASS | PASS | FAIL (positions 2/2) | PASS | PASS (-0.4%) | SKIP | - | - | - |
 New positions: none.
 Health: run 10:13 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2026-12-31 — Midday (run 13:10 ET)
+KS: ORDERS_ALLOWED=yes BUYS_ALLOWED=yes SAT_ENTRIES_ALLOWED=yes SAT_SLOTS=0 | failing: none | Maintenance: none
+Core: CORE_ACTION=HOLD (SPYM 11 sh = 49.0% vs 50.0% target risk-off, in band)
+Exits: none (PG -0.92%, WELL -1.18% today; both stops active; newsfeed 6h: 0 signals) | Retries: AMT, NUE, CMG, RTX not retried: SAT_SLOTS=0 (positions 2/2), dropped for today
+Health: run 13:10 ET | preflight=0 | mode=PAPER | ks=0 | notify=n/a | perplexity=n/a
