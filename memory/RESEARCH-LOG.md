@@ -2469,3 +2469,80 @@ CANDIDATE: RTX ref=208.96 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
 Core HOLD (49.5% vs 50% target, in band). No free satellite slot (2/2) — candidates on file if a slot frees (a stop-out of PG/WELL). Regime still risk-off (cap 2). EVENT_TODAY=none (no timing block). Perplexity ok.
 
 Health: run 07:20 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+## 2026-12-31 — Pre-market Research
+
+### Preflight
+NOW_ET=2026-12-31 07:09 | EVENT_TODAY=none | PAUSED=no | MISSING_COMMITS=none | EARNINGS_OK_FROM=2027-01-11
+
+### Regime and sectors
+REGIME risk-off | SPY 729.61 vs SMA200 738.07 (-1.1%) | 2 consecutive closes below | flip needs 3 consecutive closes on the other side
+Top sectors (bars through 2026-12-30): 1 XLRE +7.21 | 2 XLC +6.38 | 3 XLU +6.26 | 4 XLY +5.37 | 5 XLP +5.34 | 6 XLV +5.33 | 7 XLE +3.70 | 8 XLF | 9 XLI | 10 XLB | 11 XLK -4.35
+
+### Kill switches and core
+All 13 switches PASS (ks=0 failing).
+ORDERS_ALLOWED=yes | BUYS_ALLOWED=yes | SAT_ENTRIES_ALLOWED=yes | SAT_SLOTS=0 (positions 2/2, today 0/2, week 0/3)
+REGIME risk-off (SPY 729.61 vs SMA200 738.07; 2 consecutive closes below)
+CORE SPYM: 11 sh = $941.05 (49.2%) | target 50.0% (risk-off) | band +/-5pp
+CORE_ACTION=HOLD (in band)
+MAINTENANCE=none
+
+### Screen
+Screened 68 (0 no data) | pass G1 price 44 | G2 liquidity 68 | G3 trend 18 | G4 not-chasing 66 | G5 sector 53 | G8 size 43 | ALL 10
+| # | Ticker | Sector (rank) | Close | R5 | R21 | R63 | RS63 | vs 52wH | Stop | Qty | Score |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | AMT | XLRE (1) | 196.76 | -1.9% | +6.6% | +20.2% | +24.5% | -4.2% | 7.0% | 1 | +28.06 |
+| 2 | NUE | XLB (10) | 278.15 | +3.2% | +7.4% | +19.0% | +23.3% | -3.3% | 7.0% | 1 | +27.27 |
+| 3 | PG | XLP (5) | 173.85 | -0.1% | +0.5% | +19.7% | +24.0% | -2.5% | 7.0% | 1 | +24.48 |
+| 4 | WELL | XLRE (1) | 261.72 | +1.2% | +6.7% | +13.7% | +18.0% | -2.2% | 7.0% | 1 | +21.56 |
+| 5 | CMG | XLY (4) | 37.25 | +1.2% | +0.1% | +16.6% | +20.9% | -10.1% | 7.0% | 7 | +21.18 |
+| 6 | RTX | XLI (9) | 209.30 | +1.2% | +5.2% | +12.7% | +17.1% | -7.8% | 7.0% | 1 | +19.88 |
+| 7 | AMZN | XLY (4) | 271.84 | -0.4% | +5.1% | +9.1% | +13.4% | -5.3% | 7.0% | 1 | +16.19 |
+| 8 | COP | XLE (7) | 138.39 | +2.3% | -0.1% | +10.6% | +14.9% | -10.3% | 7.0% | 2 | +15.10 |
+| 9 | XLRE | XLRE (1) | 44.29 | +0.1% | +1.4% | +8.3% | +12.6% | -4.7% | 7.0% | 6 | +13.50 |
+| 10 | XLY | XLY (4) | 117.68 | -0.3% | -2.2% | +8.1% | +12.5% | -5.9% | 7.0% | 2 | +11.59 |
+Near misses (one gate): ANET G4; PLTR G4; GOOGL G3; NFLX G3; TMUS G3; TJX G3; JNJ G3; XOM G3; CVX G3; SLB G3; WMT G3; KO G3
+
+### Yesterday's candidates
+- CMG: not filled: SAT_SLOTS=0 (G9: positions 2/2; sats 36.4% > 35%).
+- SO: not filled: SAT_SLOTS=0 (G9: positions 2/2; sats 37.4% > 35%); dropped from today's screen (G3 now fails, not in top 10).
+- RTX: not filled: SAT_SLOTS=0 (G9: positions 2/2).
+
+### Candidates
+Note: SAT_SLOTS=0 (2/2: PG, WELL; risk-off cap 2). PG, WELL held (G0). Market-open cannot buy unless a slot frees. `screen.py candidate AMT NUE CMG RTX`: all G1–G5, G8 PASS. 4 candidates, 4 sectors (XLRE, XLB, XLY, XLI). AMZN/COP/XLRE/XLY not taken further (pipeline minimum met; XLRE and AMZN share sector with WELL / CMG).
+
+#### 1. AMT — American Tower (XLRE, rank 1)
+SCREEN_OK: AMT ref=196.76 stop_pct=7.0 sector=XLRE (qty 1 = $196.76, 10.3%; target 224.31)
+| G6 | PASS | next earnings 2027-02-23, estimated (marketscreener) vs EARNINGS_OK_FROM 2027-01-11 |
+| G7 | PASS | Driver: leader of #1 sector (RS63 +24.5%), 3rd raise of 2026 outlook on data-center demand, ~$525M DISH settlement cash due by 12-31 (12-25). Risk: 10-day win streak/new 52-wk high — pullback risk; XLRE concentration with held WELL (sector cap 2). |
+Newsfeed 48h: 0 signals.
+
+#### 2. NUE — Nucor (XLB, rank 10)
+SCREEN_OK: NUE ref=278.15 stop_pct=7.0 sector=XLB (qty 1 = $278.15, 14.5%; target 317.09)
+| G5 | PASS | via RS63 override (+23.3% > +5%); sector rank 10 > 7 |
+| G6 | PASS | next earnings 2027-01-27, confirmed (company announcement, updated 2026-12-28) vs 2027-01-11 |
+| G7 | PASS | Driver: RS63 +23.3%, Goldman preferred steel pick (12-25) on volume growth and mill ramp-ups. Risk: CEO Form 144 ~$4.2M sale (12-24, routine pre-succession); entry relies on RS override. |
+Newsfeed 48h: 0 signals.
+
+#### 3. CMG — Chipotle (XLY, rank 4)
+SCREEN_OK: CMG ref=37.25 stop_pct=7.0 sector=XLY (qty 7 = $260.75, 13.6%; target 42.47)
+| G6 | PASS | next earnings 2027-02-02, confirmed (company-announced 2026-12-10) vs 2027-01-11 — slowbull.net |
+| G7 | PASS | Driver: RS63 +20.9% in top-4 sector, $1.3B buyback added 12-11 (~$2.2B capacity), record openings. Risk: grill-coating backlash (shares -10.7% that week, recovered). |
+Newsfeed 48h: 0 signals.
+
+#### 4. RTX — RTX Corp (XLI, rank 9)
+SCREEN_OK: RTX ref=209.30 stop_pct=7.0 sector=XLI (qty 1 = $209.30, 10.9%; target 238.60)
+| G5 | PASS | via RS63 override (+17.1% > +5%); sector rank 9 > 7 |
+| G6 | PASS | next earnings 2027-01-26, estimated, not confirmed (marketbeat, analystradar) vs 2027-01-11 |
+| G7 | PASS | Driver: RS63 +17.1%, ~$340B backlog, Navy jammer $548.5M / Patriot Germany $1.9B awards (12-24/28), Citi Buy (12-29). Risk: engine-maintenance execution; sector rank 9 so entry relies on RS override. |
+Newsfeed 48h: 0 signals.
+
+CANDIDATE: AMT ref=196.76 stop_pct=7.0 sector=XLRE g6=PASS g7=PASS
+CANDIDATE: NUE ref=278.15 stop_pct=7.0 sector=XLB g6=PASS g7=PASS
+CANDIDATE: CMG ref=37.25 stop_pct=7.0 sector=XLY g6=PASS g7=PASS
+CANDIDATE: RTX ref=209.30 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
+
+### Decision
+Core HOLD (49.2% vs 50% target, in band). No free satellite slot (2/2) — candidates on file if a slot frees (stop-out of PG/WELL). Regime risk-off (2 closes below SMA200; cap 2). EVENT_TODAY=none (no timing block). Perplexity ok.
+
+Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
