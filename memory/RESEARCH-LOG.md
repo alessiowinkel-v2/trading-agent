@@ -2546,3 +2546,7 @@ CANDIDATE: RTX ref=209.30 stop_pct=7.0 sector=XLI g6=PASS g7=PASS
 Core HOLD (49.2% vs 50% target, in band). No free satellite slot (2/2) — candidates on file if a slot frees (stop-out of PG/WELL). Regime risk-off (2 closes below SMA200; cap 2). EVENT_TODAY=none (no timing block). Perplexity ok.
 
 Health: run 07:25 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=ok
+
+### 2027-01-01 — pre-market: SKIPPED (market closed)
+- New Year's Day; next open 2027-01-04.
+Health: run 07:09 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
