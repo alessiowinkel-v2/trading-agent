@@ -1,6 +1,200 @@
 {
- "asof": "2026-12-31T07:00:17Z",
+ "asof": "2027-01-01T07:01:35Z",
  "buckets": [
+  {
+   "asset": "stock",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.01594,
+     "mean": 0.00897,
+     "median": 0.00446,
+     "n": 42,
+     "pos_rate": 0.524,
+     "sd": 0.03383,
+     "second_half_mean": 0.00201,
+     "t": 1.72
+    },
+    "d3": {
+     "first_half_mean": 0.02714,
+     "mean": 0.02169,
+     "median": 0.01428,
+     "n": 42,
+     "pos_rate": 0.571,
+     "sd": 0.05987,
+     "second_half_mean": 0.01624,
+     "t": 2.35
+    },
+    "d5": {
+     "first_half_mean": 0.05097,
+     "mean": 0.03838,
+     "median": 0.0352,
+     "n": 42,
+     "pos_rate": 0.667,
+     "sd": 0.07942,
+     "second_half_mean": 0.02579,
+     "t": 3.13
+    },
+    "h1": {
+     "first_half_mean": -0.00234,
+     "mean": 0.00096,
+     "median": -0.00179,
+     "n": 13,
+     "pos_rate": 0.385,
+     "sd": 0.01337,
+     "second_half_mean": 0.00379,
+     "t": 0.26
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "index",
+   "category": "macro",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00697,
+     "mean": 0.00201,
+     "median": 0.00074,
+     "n": 15,
+     "pos_rate": 0.533,
+     "sd": 0.01358,
+     "second_half_mean": -0.00234,
+     "t": 0.57
+    },
+    "d3": {
+     "first_half_mean": 0.0073,
+     "mean": -0.00093,
+     "median": 0.01035,
+     "n": 15,
+     "pos_rate": 0.6,
+     "sd": 0.02771,
+     "second_half_mean": -0.00812,
+     "t": -0.13
+    },
+    "d5": {
+     "first_half_mean": 0.01189,
+     "mean": -0.0165,
+     "median": -0.01183,
+     "n": 15,
+     "pos_rate": 0.4,
+     "sd": 0.04088,
+     "second_half_mean": -0.04134,
+     "t": -1.56
+    },
+    "h1": {
+     "first_half_mean": -0.00413,
+     "mean": -0.00243,
+     "median": -0.0015,
+     "n": 7,
+     "pos_rate": 0.143,
+     "sd": 0.00313,
+     "second_half_mean": -0.00116,
+     "t": -2.06
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "earnings",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00685,
+     "mean": -0.00787,
+     "median": -0.00736,
+     "n": 10,
+     "pos_rate": 0.0,
+     "sd": 0.00506,
+     "second_half_mean": -0.0089,
+     "t": -4.92
+    },
+    "d3": {
+     "first_half_mean": -0.02705,
+     "mean": -0.01837,
+     "median": -0.01587,
+     "n": 10,
+     "pos_rate": 0.3,
+     "sd": 0.04024,
+     "second_half_mean": -0.00968,
+     "t": -1.44
+    },
+    "d5": {
+     "first_half_mean": -0.00892,
+     "mean": -0.00341,
+     "median": -0.00093,
+     "n": 10,
+     "pos_rate": 0.5,
+     "sd": 0.02835,
+     "second_half_mean": 0.00209,
+     "t": -0.38
+    },
+    "h1": {
+     "first_half_mean": -0.00167,
+     "mean": 0.00928,
+     "median": 0.00928,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.01548,
+     "second_half_mean": 0.02022,
+     "t": 0.85
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "rumor",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00029,
+     "mean": 0.00993,
+     "median": 0.01125,
+     "n": 4,
+     "pos_rate": 0.75,
+     "sd": 0.01589,
+     "second_half_mean": 0.02015,
+     "t": 1.25
+    },
+    "d3": {
+     "first_half_mean": -0.06597,
+     "mean": -0.02153,
+     "median": -0.02606,
+     "n": 4,
+     "pos_rate": 0.5,
+     "sd": 0.05384,
+     "second_half_mean": 0.02291,
+     "t": -0.8
+    },
+    "d5": {
+     "first_half_mean": -0.06948,
+     "mean": -0.04668,
+     "median": -0.06553,
+     "n": 4,
+     "pos_rate": 0.25,
+     "sd": 0.05047,
+     "second_half_mean": -0.02387,
+     "t": -1.85
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
   {
    "asset": "stock",
    "category": "other",
@@ -8,95 +202,95 @@
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.00325,
-     "mean": -0.00027,
-     "median": 0.01474,
-     "n": 13,
-     "pos_rate": 0.615,
-     "sd": 0.03238,
-     "second_half_mean": -0.00329,
-     "t": -0.03
+     "first_half_mean": -0.01872,
+     "mean": -0.00974,
+     "median": -0.00597,
+     "n": 52,
+     "pos_rate": 0.404,
+     "sd": 0.03421,
+     "second_half_mean": -0.00076,
+     "t": -2.05
     },
     "d3": {
-     "first_half_mean": -0.00031,
-     "mean": 0.00406,
-     "median": 0.00333,
-     "n": 13,
-     "pos_rate": 0.615,
-     "sd": 0.0517,
-     "second_half_mean": 0.00781,
-     "t": 0.28
+     "first_half_mean": -0.04479,
+     "mean": -0.02435,
+     "median": -0.01487,
+     "n": 52,
+     "pos_rate": 0.385,
+     "sd": 0.04945,
+     "second_half_mean": -0.00391,
+     "t": -3.55
     },
     "d5": {
-     "first_half_mean": 0.00768,
-     "mean": 0.00834,
-     "median": 0.01115,
-     "n": 13,
-     "pos_rate": 0.615,
-     "sd": 0.04641,
-     "second_half_mean": 0.0089,
-     "t": 0.65
+     "first_half_mean": -0.03146,
+     "mean": -0.02018,
+     "median": -0.01585,
+     "n": 52,
+     "pos_rate": 0.404,
+     "sd": 0.05487,
+     "second_half_mean": -0.00889,
+     "t": -2.65
     },
     "h1": {
-     "first_half_mean": -0.00787,
-     "mean": 0.00432,
-     "median": -0.00515,
-     "n": 4,
-     "pos_rate": 0.25,
-     "sd": 0.02111,
-     "second_half_mean": 0.01652,
-     "t": 0.41
+     "first_half_mean": 0.00311,
+     "mean": 0.00544,
+     "median": -0.00053,
+     "n": 19,
+     "pos_rate": 0.474,
+     "sd": 0.01544,
+     "second_half_mean": 0.00753,
+     "t": 1.54
     }
    },
    "level": "fine",
-   "mag": "m2+",
+   "mag": "m1",
    "tradeable": false
   },
   {
-   "asset": "crypto",
-   "category": "regulatory",
+   "asset": "stock",
+   "category": "analyst",
    "conf": "lo",
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.00178,
-     "mean": -0.02597,
-     "median": -0.03287,
-     "n": 3,
-     "pos_rate": 0.333,
-     "sd": 0.02502,
-     "second_half_mean": -0.03985,
-     "t": -1.8
+     "first_half_mean": -0.00297,
+     "mean": -0.00541,
+     "median": -0.00668,
+     "n": 42,
+     "pos_rate": 0.357,
+     "sd": 0.04179,
+     "second_half_mean": -0.00785,
+     "t": -0.84
     },
     "d3": {
-     "first_half_mean": -0.04342,
-     "mean": -0.06308,
-     "median": -0.04342,
-     "n": 3,
-     "pos_rate": 0.0,
-     "sd": 0.04102,
-     "second_half_mean": -0.07291,
-     "t": -2.66
+     "first_half_mean": 0.0024,
+     "mean": 0.00532,
+     "median": -0.00313,
+     "n": 42,
+     "pos_rate": 0.476,
+     "sd": 0.05785,
+     "second_half_mean": 0.00825,
+     "t": 0.6
     },
     "d5": {
-     "first_half_mean": -0.03215,
-     "mean": -0.06547,
-     "median": -0.04362,
-     "n": 3,
-     "pos_rate": 0.0,
-     "sd": 0.04813,
-     "second_half_mean": -0.08214,
-     "t": -2.36
+     "first_half_mean": 0.01238,
+     "mean": 0.01304,
+     "median": 0.0056,
+     "n": 42,
+     "pos_rate": 0.548,
+     "sd": 0.06472,
+     "second_half_mean": 0.01369,
+     "t": 1.31
     },
     "h1": {
-     "first_half_mean": -0.00591,
-     "mean": -0.00664,
-     "median": -0.00654,
-     "n": 3,
-     "pos_rate": 0.0,
-     "sd": 0.00079,
-     "second_half_mean": -0.00701,
-     "t": -14.49
+     "first_half_mean": 0.00067,
+     "mean": -0.00017,
+     "median": -0.0027,
+     "n": 14,
+     "pos_rate": 0.429,
+     "sd": 0.00863,
+     "second_half_mean": -0.001,
+     "t": -0.07
     }
    },
    "level": "fine",
@@ -110,34 +304,136 @@
    "direction": "bear",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.0141,
-     "mean": 0.00713,
-     "median": 0.00816,
-     "n": 52,
-     "pos_rate": 0.577,
-     "sd": 0.02827,
-     "second_half_mean": 0.00017,
-     "t": 1.82
+     "first_half_mean": 0.00591,
+     "mean": 0.00077,
+     "median": -0.00724,
+     "n": 26,
+     "pos_rate": 0.385,
+     "sd": 0.03355,
+     "second_half_mean": -0.00438,
+     "t": 0.12
     },
     "d3": {
-     "first_half_mean": 0.0212,
-     "mean": 0.02494,
-     "median": 0.03102,
-     "n": 52,
-     "pos_rate": 0.577,
-     "sd": 0.04704,
-     "second_half_mean": 0.02868,
-     "t": 3.82
+     "first_half_mean": 0.00088,
+     "mean": -0.00579,
+     "median": -0.0039,
+     "n": 26,
+     "pos_rate": 0.462,
+     "sd": 0.03618,
+     "second_half_mean": -0.01246,
+     "t": -0.82
     },
     "d5": {
-     "first_half_mean": 0.03781,
-     "mean": 0.03207,
+     "first_half_mean": -0.00762,
+     "mean": -0.01586,
+     "median": -0.01225,
+     "n": 26,
+     "pos_rate": 0.385,
+     "sd": 0.05368,
+     "second_half_mean": -0.02409,
+     "t": -1.51
+    },
+    "h1": {
+     "first_half_mean": 0.00238,
+     "mean": 0.00065,
+     "median": -0.00211,
+     "n": 7,
+     "pos_rate": 0.429,
+     "sd": 0.00662,
+     "second_half_mean": -0.00065,
+     "t": 0.26
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "analyst",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00078,
+     "mean": 0.0059,
+     "median": 0.00495,
+     "n": 36,
+     "pos_rate": 0.556,
+     "sd": 0.03161,
+     "second_half_mean": 0.01259,
+     "t": 1.12
+    },
+    "d3": {
+     "first_half_mean": 0.00333,
+     "mean": -0.00566,
+     "median": -0.00197,
+     "n": 36,
+     "pos_rate": 0.417,
+     "sd": 0.04713,
+     "second_half_mean": -0.01465,
+     "t": -0.72
+    },
+    "d5": {
+     "first_half_mean": 0.01839,
+     "mean": 0.00504,
+     "median": 0.02037,
+     "n": 36,
+     "pos_rate": 0.556,
+     "sd": 0.06334,
+     "second_half_mean": -0.00831,
+     "t": 0.48
+    },
+    "h1": {
+     "first_half_mean": -0.0044,
+     "mean": -0.0006,
+     "median": -0.00033,
+     "n": 10,
+     "pos_rate": 0.5,
+     "sd": 0.00953,
+     "second_half_mean": 0.00319,
+     "t": -0.2
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00852,
+     "mean": 0.00507,
+     "median": 0.00816,
+     "n": 47,
+     "pos_rate": 0.553,
+     "sd": 0.02731,
+     "second_half_mean": 0.00177,
+     "t": 1.27
+    },
+    "d3": {
+     "first_half_mean": 0.02257,
+     "mean": 0.02699,
+     "median": 0.03228,
+     "n": 47,
+     "pos_rate": 0.617,
+     "sd": 0.04826,
+     "second_half_mean": 0.03124,
+     "t": 3.83
+    },
+    "d5": {
+     "first_half_mean": 0.04452,
+     "mean": 0.03486,
      "median": 0.0352,
-     "n": 52,
-     "pos_rate": 0.654,
-     "sd": 0.07301,
-     "second_half_mean": 0.02634,
-     "t": 3.17
+     "n": 47,
+     "pos_rate": 0.702,
+     "sd": 0.07493,
+     "second_half_mean": 0.0256,
+     "t": 3.19
     },
     "h1": {
      "first_half_mean": -0.00879,
@@ -156,1774 +452,49 @@
   },
   {
    "asset": "stock",
-   "category": "other",
+   "category": "product",
    "conf": "lo",
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.0097,
-     "mean": -0.00672,
-     "median": -0.0016,
-     "n": 61,
-     "pos_rate": 0.459,
-     "sd": 0.03328,
-     "second_half_mean": -0.00383,
-     "t": -1.58
-    },
-    "d3": {
-     "first_half_mean": -0.03208,
-     "mean": -0.02126,
-     "median": -0.00759,
-     "n": 61,
-     "pos_rate": 0.426,
-     "sd": 0.05272,
-     "second_half_mean": -0.01079,
-     "t": -3.15
-    },
-    "d5": {
-     "first_half_mean": -0.02214,
-     "mean": -0.01886,
-     "median": -0.01041,
-     "n": 61,
-     "pos_rate": 0.41,
-     "sd": 0.05876,
-     "second_half_mean": -0.01569,
-     "t": -2.51
-    },
-    "h1": {
-     "first_half_mean": -0.00178,
-     "mean": 0.00436,
-     "median": -0.00094,
-     "n": 25,
-     "pos_rate": 0.44,
-     "sd": 0.01381,
-     "second_half_mean": 0.01003,
-     "t": 1.58
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "legal",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -3e-05,
-     "mean": -0.00609,
-     "median": -0.0053,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.01531,
-     "second_half_mean": -0.01215,
-     "t": -0.97
-    },
-    "d3": {
-     "first_half_mean": 0.08108,
-     "mean": 0.0344,
-     "median": 0.01074,
-     "n": 6,
-     "pos_rate": 0.667,
-     "sd": 0.0677,
-     "second_half_mean": -0.01228,
-     "t": 1.24
-    },
-    "d5": {
-     "first_half_mean": 0.04183,
-     "mean": 0.02479,
-     "median": 0.02706,
-     "n": 6,
-     "pos_rate": 0.667,
-     "sd": 0.08321,
-     "second_half_mean": 0.00776,
-     "t": 0.73
-    },
-    "h1": {
-     "first_half_mean": null,
-     "mean": -0.00328,
-     "median": -0.00328,
-     "n": 1,
-     "pos_rate": 0.0,
-     "sd": 0.0,
-     "second_half_mean": -0.00328,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "m_and_a",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.02114,
-     "mean": 0.01021,
-     "median": 0.00761,
-     "n": 7,
-     "pos_rate": 0.571,
-     "sd": 0.02911,
-     "second_half_mean": 0.00201,
-     "t": 0.93
-    },
-    "d3": {
-     "first_half_mean": -0.01096,
-     "mean": -0.02735,
-     "median": 0.00034,
-     "n": 7,
-     "pos_rate": 0.571,
-     "sd": 0.06975,
-     "second_half_mean": -0.03964,
-     "t": -1.04
-    },
-    "d5": {
-     "first_half_mean": 0.00399,
-     "mean": -0.00998,
-     "median": -0.02678,
-     "n": 7,
-     "pos_rate": 0.429,
-     "sd": 0.06953,
-     "second_half_mean": -0.02047,
-     "t": -0.38
-    },
-    "h1": {
-     "first_half_mean": 0.01171,
-     "mean": 0.00421,
-     "median": 0.00421,
-     "n": 2,
-     "pos_rate": 0.5,
-     "sd": 0.01061,
-     "second_half_mean": -0.0033,
-     "t": 0.56
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "earnings",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00542,
-     "mean": -0.01623,
-     "median": -0.00538,
-     "n": 63,
-     "pos_rate": 0.413,
-     "sd": 0.0569,
-     "second_half_mean": -0.03721,
-     "t": -2.26
-    },
-    "d3": {
-     "first_half_mean": 0.01201,
-     "mean": 0.00254,
-     "median": 0.01405,
-     "n": 63,
-     "pos_rate": 0.619,
-     "sd": 0.06144,
-     "second_half_mean": -0.00664,
-     "t": 0.33
-    },
-    "d5": {
-     "first_half_mean": 0.02322,
-     "mean": 0.01569,
-     "median": 0.02552,
-     "n": 63,
-     "pos_rate": 0.619,
-     "sd": 0.07173,
-     "second_half_mean": 0.0084,
-     "t": 1.74
-    },
-    "h1": {
      "first_half_mean": -0.00544,
-     "mean": 0.00212,
-     "median": 0.00305,
-     "n": 9,
-     "pos_rate": 0.556,
-     "sd": 0.0118,
-     "second_half_mean": 0.00818,
-     "t": 0.54
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "guidance",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01119,
-     "mean": -0.03312,
-     "median": -0.01584,
-     "n": 34,
-     "pos_rate": 0.265,
-     "sd": 0.05794,
-     "second_half_mean": -0.05506,
-     "t": -3.33
+     "mean": -0.00215,
+     "median": -0.0018,
+     "n": 94,
+     "pos_rate": 0.436,
+     "sd": 0.03632,
+     "second_half_mean": 0.00114,
+     "t": -0.57
     },
     "d3": {
-     "first_half_mean": -0.00562,
-     "mean": -0.00131,
-     "median": 0.01232,
-     "n": 34,
-     "pos_rate": 0.529,
-     "sd": 0.06733,
-     "second_half_mean": 0.003,
-     "t": -0.11
+     "first_half_mean": 0.00385,
+     "mean": -0.00132,
+     "median": -0.00305,
+     "n": 94,
+     "pos_rate": 0.479,
+     "sd": 0.05787,
+     "second_half_mean": -0.00649,
+     "t": -0.22
     },
     "d5": {
-     "first_half_mean": -0.01891,
-     "mean": 0.00066,
-     "median": 0.01346,
-     "n": 34,
-     "pos_rate": 0.588,
-     "sd": 0.08672,
-     "second_half_mean": 0.02022,
-     "t": 0.04
-    },
-    "h1": {
-     "first_half_mean": 0.01108,
-     "mean": 0.00461,
-     "median": 0.00214,
-     "n": 8,
-     "pos_rate": 0.625,
-     "sd": 0.01763,
-     "second_half_mean": -0.00186,
-     "t": 0.74
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "product",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.05291,
-     "mean": 0.03774,
-     "median": 0.03009,
-     "n": 15,
-     "pos_rate": 1.0,
-     "sd": 0.02467,
-     "second_half_mean": 0.02446,
-     "t": 5.92
-    },
-    "d3": {
-     "first_half_mean": 0.03807,
-     "mean": 0.02315,
-     "median": 0.01767,
-     "n": 15,
-     "pos_rate": 0.8,
-     "sd": 0.05674,
-     "second_half_mean": 0.0101,
-     "t": 1.58
-    },
-    "d5": {
-     "first_half_mean": 0.02786,
-     "mean": 0.0267,
-     "median": 0.02959,
-     "n": 15,
-     "pos_rate": 0.733,
-     "sd": 0.0528,
-     "second_half_mean": 0.02569,
-     "t": 1.96
-    },
-    "h1": {
-     "first_half_mean": 0.00664,
-     "mean": 0.00786,
-     "median": 0.00749,
-     "n": 8,
-     "pos_rate": 0.875,
-     "sd": 0.00808,
-     "second_half_mean": 0.00907,
-     "t": 2.75
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "guidance",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00457,
-     "mean": -0.0274,
-     "median": -0.02324,
-     "n": 22,
-     "pos_rate": 0.273,
-     "sd": 0.05915,
-     "second_half_mean": -0.05023,
-     "t": -2.17
-    },
-    "d3": {
-     "first_half_mean": -0.02325,
-     "mean": -0.01371,
-     "median": -0.01501,
-     "n": 22,
-     "pos_rate": 0.409,
-     "sd": 0.06259,
-     "second_half_mean": -0.00418,
-     "t": -1.03
-    },
-    "d5": {
-     "first_half_mean": -0.01938,
-     "mean": -0.01227,
-     "median": -0.02359,
-     "n": 22,
-     "pos_rate": 0.409,
-     "sd": 0.07281,
-     "second_half_mean": -0.00516,
-     "t": -0.79
-    },
-    "h1": {
-     "first_half_mean": -0.002,
-     "mean": 0.00579,
-     "median": 0.00579,
-     "n": 2,
-     "pos_rate": 0.5,
-     "sd": 0.01101,
-     "second_half_mean": 0.01357,
-     "t": 0.74
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "analyst",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00384,
-     "mean": -0.00712,
-     "median": -0.00694,
-     "n": 54,
-     "pos_rate": 0.352,
-     "sd": 0.03969,
-     "second_half_mean": -0.0104,
-     "t": -1.32
-    },
-    "d3": {
-     "first_half_mean": -0.01352,
-     "mean": -0.00643,
-     "median": -0.00949,
-     "n": 54,
-     "pos_rate": 0.407,
-     "sd": 0.06045,
-     "second_half_mean": 0.00066,
-     "t": -0.78
-    },
-    "d5": {
-     "first_half_mean": -0.02029,
-     "mean": -0.00645,
-     "median": -0.00329,
-     "n": 54,
-     "pos_rate": 0.444,
-     "sd": 0.07439,
-     "second_half_mean": 0.00738,
-     "t": -0.64
-    },
-    "h1": {
-     "first_half_mean": -0.00088,
-     "mean": -0.00049,
-     "median": -0.0027,
-     "n": 16,
-     "pos_rate": 0.375,
-     "sd": 0.00814,
-     "second_half_mean": -0.0001,
-     "t": -0.24
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00026,
-     "mean": 0.00331,
-     "median": -0.00073,
-     "n": 19,
-     "pos_rate": 0.474,
-     "sd": 0.03214,
-     "second_half_mean": 0.00606,
-     "t": 0.45
-    },
-    "d3": {
-     "first_half_mean": 0.01858,
-     "mean": 0.00679,
-     "median": 0.00382,
-     "n": 19,
-     "pos_rate": 0.526,
-     "sd": 0.04419,
-     "second_half_mean": -0.00383,
-     "t": 0.67
-    },
-    "d5": {
-     "first_half_mean": 0.032,
-     "mean": 0.01309,
-     "median": 0.01586,
-     "n": 19,
-     "pos_rate": 0.737,
-     "sd": 0.05572,
-     "second_half_mean": -0.00394,
-     "t": 1.02
-    },
-    "h1": {
-     "first_half_mean": -0.00122,
-     "mean": 0.00146,
-     "median": 0.00195,
-     "n": 6,
-     "pos_rate": 0.5,
-     "sd": 0.00539,
-     "second_half_mean": 0.00415,
-     "t": 0.67
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "macro",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00703,
-     "mean": 0.00235,
-     "median": 0.00074,
-     "n": 16,
-     "pos_rate": 0.562,
-     "sd": 0.01319,
-     "second_half_mean": -0.00234,
-     "t": 0.71
-    },
-    "d3": {
-     "first_half_mean": 0.00461,
-     "mean": -0.00176,
-     "median": 0.00679,
-     "n": 16,
-     "pos_rate": 0.562,
-     "sd": 0.02697,
-     "second_half_mean": -0.00812,
-     "t": -0.26
-    },
-    "d5": {
-     "first_half_mean": 0.0084,
-     "mean": -0.01647,
-     "median": -0.01221,
-     "n": 16,
-     "pos_rate": 0.375,
-     "sd": 0.0395,
-     "second_half_mean": -0.04134,
-     "t": -1.67
-    },
-    "h1": {
-     "first_half_mean": -0.00227,
-     "mean": -0.00171,
-     "median": -0.00136,
-     "n": 8,
-     "pos_rate": 0.25,
-     "sd": 0.00354,
-     "second_half_mean": -0.00116,
-     "t": -1.37
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "other",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.0117,
-     "mean": 0.00301,
-     "median": -0.00299,
-     "n": 33,
-     "pos_rate": 0.455,
-     "sd": 0.03152,
-     "second_half_mean": -0.00517,
-     "t": 0.55
-    },
-    "d3": {
-     "first_half_mean": 0.02093,
-     "mean": 0.0044,
-     "median": 0.00065,
-     "n": 33,
-     "pos_rate": 0.515,
-     "sd": 0.04642,
-     "second_half_mean": -0.01115,
-     "t": 0.54
-    },
-    "d5": {
-     "first_half_mean": 0.01005,
-     "mean": -0.0045,
-     "median": -0.00678,
-     "n": 33,
-     "pos_rate": 0.455,
-     "sd": 0.05737,
-     "second_half_mean": -0.0182,
-     "t": -0.45
-    },
-    "h1": {
-     "first_half_mean": -0.00047,
-     "mean": 0.00046,
-     "median": -0.00103,
-     "n": 10,
-     "pos_rate": 0.5,
-     "sd": 0.00585,
-     "second_half_mean": 0.00138,
-     "t": 0.25
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "product",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.01175,
-     "mean": 0.00691,
-     "median": 0.00504,
-     "n": 124,
-     "pos_rate": 0.532,
-     "sd": 0.04144,
-     "second_half_mean": 0.00207,
-     "t": 1.86
-    },
-    "d3": {
-     "first_half_mean": 0.00785,
-     "mean": 0.00127,
-     "median": 0.00229,
-     "n": 124,
-     "pos_rate": 0.508,
-     "sd": 0.05677,
-     "second_half_mean": -0.00531,
-     "t": 0.25
-    },
-    "d5": {
-     "first_half_mean": 0.00886,
-     "mean": 0.00219,
+     "first_half_mean": 0.00283,
+     "mean": 0.0002,
      "median": 0.00741,
-     "n": 124,
-     "pos_rate": 0.548,
-     "sd": 0.07129,
-     "second_half_mean": -0.00449,
-     "t": 0.34
+     "n": 94,
+     "pos_rate": 0.564,
+     "sd": 0.07234,
+     "second_half_mean": -0.00244,
+     "t": 0.03
     },
     "h1": {
-     "first_half_mean": 0.00028,
-     "mean": -0.00197,
-     "median": -0.00023,
-     "n": 50,
-     "pos_rate": 0.44,
-     "sd": 0.009,
-     "second_half_mean": -0.00422,
-     "t": -1.55
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "earnings",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.01413,
-     "mean": 0.00106,
-     "median": -0.00387,
-     "n": 29,
-     "pos_rate": 0.345,
-     "sd": 0.02254,
-     "second_half_mean": -0.01114,
-     "t": 0.25
-    },
-    "d3": {
-     "first_half_mean": 0.03047,
-     "mean": -0.00116,
-     "median": -0.00142,
-     "n": 29,
-     "pos_rate": 0.414,
-     "sd": 0.05486,
-     "second_half_mean": -0.03069,
-     "t": -0.11
-    },
-    "d5": {
-     "first_half_mean": 0.05625,
-     "mean": 0.02129,
-     "median": 0.01415,
-     "n": 29,
-     "pos_rate": 0.655,
-     "sd": 0.06729,
-     "second_half_mean": -0.01133,
-     "t": 1.7
-    },
-    "h1": {
-     "first_half_mean": -0.00729,
-     "mean": 0.00215,
-     "median": -0.00167,
-     "n": 5,
-     "pos_rate": 0.4,
-     "sd": 0.01168,
-     "second_half_mean": 0.00844,
-     "t": 0.41
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01161,
-     "mean": -0.02493,
-     "median": -0.01016,
-     "n": 7,
-     "pos_rate": 0.286,
-     "sd": 0.05414,
-     "second_half_mean": -0.03493,
-     "t": -1.22
-    },
-    "d3": {
-     "first_half_mean": -0.01862,
-     "mean": -0.00857,
-     "median": 0.00894,
-     "n": 7,
-     "pos_rate": 0.571,
-     "sd": 0.04798,
-     "second_half_mean": -0.00103,
-     "t": -0.47
-    },
-    "d5": {
-     "first_half_mean": -0.05847,
-     "mean": -0.01816,
-     "median": -0.01655,
-     "n": 7,
-     "pos_rate": 0.286,
-     "sd": 0.05661,
-     "second_half_mean": 0.01207,
-     "t": -0.85
-    },
-    "h1": {
-     "first_half_mean": null,
-     "mean": 0.00397,
-     "median": 0.00397,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00397,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "analyst",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00313,
-     "mean": 0.00377,
-     "median": -0.00088,
-     "n": 41,
-     "pos_rate": 0.488,
-     "sd": 0.03018,
-     "second_half_mean": 0.01035,
-     "t": 0.8
-    },
-    "d3": {
-     "first_half_mean": 0.00154,
-     "mean": -0.00472,
-     "median": -0.00449,
-     "n": 41,
-     "pos_rate": 0.39,
-     "sd": 0.04635,
-     "second_half_mean": -0.01067,
-     "t": -0.65
-    },
-    "d5": {
-     "first_half_mean": 0.00123,
-     "mean": 0.00056,
-     "median": 0.0038,
-     "n": 41,
-     "pos_rate": 0.512,
-     "sd": 0.06119,
-     "second_half_mean": -7e-05,
-     "t": 0.06
-    },
-    "h1": {
-     "first_half_mean": -0.00342,
-     "mean": -0.00017,
-     "median": -0.00032,
-     "n": 12,
-     "pos_rate": 0.5,
-     "sd": 0.00878,
-     "second_half_mean": 0.00309,
-     "t": -0.07
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": null,
-     "mean": 0.00931,
-     "median": 0.00931,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00931,
-     "t": null
-    },
-    "d3": {
-     "first_half_mean": null,
-     "mean": 0.01563,
-     "median": 0.01563,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.01563,
-     "t": null
-    },
-    "d5": {
-     "first_half_mean": null,
-     "mean": -0.0506,
-     "median": -0.0506,
-     "n": 1,
-     "pos_rate": 0.0,
-     "sd": 0.0,
-     "second_half_mean": -0.0506,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "legal",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00743,
-     "mean": 0.00827,
-     "median": 0.00742,
-     "n": 16,
-     "pos_rate": 0.688,
-     "sd": 0.02688,
-     "second_half_mean": 0.0091,
-     "t": 1.23
-    },
-    "d3": {
-     "first_half_mean": 0.02298,
-     "mean": 0.01312,
-     "median": 0.01913,
-     "n": 16,
-     "pos_rate": 0.688,
-     "sd": 0.05981,
-     "second_half_mean": 0.00326,
-     "t": 0.88
-    },
-    "d5": {
-     "first_half_mean": 0.01634,
-     "mean": 0.00542,
-     "median": -0.00201,
-     "n": 16,
-     "pos_rate": 0.438,
-     "sd": 0.06358,
-     "second_half_mean": -0.0055,
-     "t": 0.34
-    },
-    "h1": {
-     "first_half_mean": 0.00255,
-     "mean": 0.00248,
-     "median": 0.00275,
-     "n": 5,
-     "pos_rate": 0.8,
-     "sd": 0.00355,
-     "second_half_mean": 0.00243,
-     "t": 1.56
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "rumor",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.0127,
-     "mean": 0.011,
-     "median": 0.01234,
-     "n": 5,
-     "pos_rate": 0.8,
-     "sd": 0.01397,
-     "second_half_mean": 0.00986,
-     "t": 1.76
-    },
-    "d3": {
-     "first_half_mean": -0.00547,
-     "mean": -0.00799,
-     "median": 0.00502,
-     "n": 5,
-     "pos_rate": 0.6,
-     "sd": 0.0556,
-     "second_half_mean": -0.00967,
-     "t": -0.32
-    },
-    "d5": {
-     "first_half_mean": -0.00432,
-     "mean": -0.02251,
-     "median": -0.05617,
-     "n": 5,
-     "pos_rate": 0.4,
-     "sd": 0.0695,
-     "second_half_mean": -0.03464,
-     "t": -0.72
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.01412,
-     "mean": 0.01038,
-     "median": 0.00777,
-     "n": 52,
-     "pos_rate": 0.577,
-     "sd": 0.03527,
-     "second_half_mean": 0.00664,
-     "t": 2.12
-    },
-    "d3": {
-     "first_half_mean": 0.01552,
-     "mean": 0.01924,
-     "median": 0.00907,
-     "n": 52,
-     "pos_rate": 0.577,
-     "sd": 0.05722,
-     "second_half_mean": 0.02297,
-     "t": 2.43
-    },
-    "d5": {
-     "first_half_mean": 0.03874,
-     "mean": 0.03647,
-     "median": 0.0352,
-     "n": 52,
-     "pos_rate": 0.654,
-     "sd": 0.07798,
-     "second_half_mean": 0.03419,
-     "t": 3.37
-    },
-    "h1": {
-     "first_half_mean": -0.00054,
-     "mean": 0.0013,
-     "median": -0.00162,
-     "n": 16,
-     "pos_rate": 0.438,
-     "sd": 0.01219,
-     "second_half_mean": 0.00314,
-     "t": 0.43
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "macro",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00049,
-     "mean": -0.00078,
-     "median": -0.0026,
-     "n": 23,
-     "pos_rate": 0.478,
-     "sd": 0.0134,
-     "second_half_mean": -0.00104,
-     "t": -0.28
-    },
-    "d3": {
-     "first_half_mean": 0.00327,
-     "mean": 0.00917,
-     "median": 0.01732,
-     "n": 23,
-     "pos_rate": 0.522,
-     "sd": 0.02046,
-     "second_half_mean": 0.01457,
-     "t": 2.15
-    },
-    "d5": {
-     "first_half_mean": 0.02066,
-     "mean": 0.03023,
-     "median": 0.02396,
-     "n": 23,
-     "pos_rate": 0.957,
-     "sd": 0.02334,
-     "second_half_mean": 0.03901,
-     "t": 6.21
-    },
-    "h1": {
-     "first_half_mean": -0.00113,
-     "mean": -0.00094,
-     "median": -0.00108,
-     "n": 9,
-     "pos_rate": 0.222,
-     "sd": 0.00128,
-     "second_half_mean": -0.00078,
-     "t": -2.19
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "macro",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00534,
-     "mean": 0.00417,
-     "median": 0.00308,
-     "n": 28,
-     "pos_rate": 0.607,
-     "sd": 0.01531,
-     "second_half_mean": 0.003,
-     "t": 1.44
-    },
-    "d3": {
-     "first_half_mean": 0.00121,
-     "mean": 0.01196,
-     "median": 0.02011,
-     "n": 28,
-     "pos_rate": 0.679,
-     "sd": 0.02181,
-     "second_half_mean": 0.02271,
-     "t": 2.9
-    },
-    "d5": {
-     "first_half_mean": 0.01165,
-     "mean": 0.02827,
-     "median": 0.03021,
-     "n": 28,
-     "pos_rate": 0.893,
-     "sd": 0.02774,
-     "second_half_mean": 0.04488,
-     "t": 5.39
-    },
-    "h1": {
-     "first_half_mean": 0.00018,
-     "mean": -0.00044,
-     "median": -0.00125,
-     "n": 15,
-     "pos_rate": 0.467,
-     "sd": 0.00255,
-     "second_half_mean": -0.00097,
-     "t": -0.66
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "earnings",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.0253,
-     "mean": -0.01543,
-     "median": -0.00557,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.02566,
-     "second_half_mean": -0.00557,
-     "t": -1.2
-    },
-    "d3": {
-     "first_half_mean": -0.04964,
-     "mean": -0.02823,
-     "median": -0.00681,
-     "n": 4,
-     "pos_rate": 0.0,
-     "sd": 0.04735,
-     "second_half_mean": -0.00681,
-     "t": -1.19
-    },
-    "d5": {
-     "first_half_mean": -0.1166,
-     "mean": -0.08495,
-     "median": -0.05329,
-     "n": 4,
-     "pos_rate": 0.0,
-     "sd": 0.07552,
-     "second_half_mean": -0.05329,
-     "t": -2.25
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "earnings",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00978,
-     "mean": -0.02116,
-     "median": -0.02452,
-     "n": 10,
-     "pos_rate": 0.4,
-     "sd": 0.02938,
-     "second_half_mean": -0.03254,
-     "t": -2.28
-    },
-    "d3": {
-     "first_half_mean": -0.02099,
-     "mean": -0.04801,
-     "median": -0.0516,
-     "n": 10,
-     "pos_rate": 0.1,
-     "sd": 0.07058,
-     "second_half_mean": -0.07503,
-     "t": -2.15
-    },
-    "d5": {
-     "first_half_mean": -0.06978,
-     "mean": -0.07667,
-     "median": -0.08402,
-     "n": 10,
-     "pos_rate": 0.1,
-     "sd": 0.08019,
-     "second_half_mean": -0.08356,
-     "t": -3.02
-    },
-    "h1": {
-     "first_half_mean": -0.00477,
-     "mean": -0.00531,
-     "median": -0.00477,
-     "n": 3,
-     "pos_rate": 0.333,
-     "sd": 0.00837,
-     "second_half_mean": -0.00557,
-     "t": -1.1
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "guidance",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00082,
-     "mean": -0.00808,
-     "median": -0.0104,
-     "n": 5,
-     "pos_rate": 0.2,
-     "sd": 0.0073,
-     "second_half_mean": -0.01292,
-     "t": -2.47
-    },
-    "d3": {
-     "first_half_mean": 0.01056,
-     "mean": -0.01034,
-     "median": -0.00674,
-     "n": 5,
-     "pos_rate": 0.2,
-     "sd": 0.0252,
-     "second_half_mean": -0.02427,
-     "t": -0.92
-    },
-    "d5": {
-     "first_half_mean": -0.00346,
-     "mean": -0.02211,
-     "median": -0.02817,
-     "n": 5,
-     "pos_rate": 0.2,
-     "sd": 0.03039,
-     "second_half_mean": -0.03454,
-     "t": -1.63
-    },
-    "h1": {
-     "first_half_mean": null,
-     "mean": -0.01479,
-     "median": -0.01479,
-     "n": 1,
-     "pos_rate": 0.0,
-     "sd": 0.0,
-     "second_half_mean": -0.01479,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "guidance",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.04322,
-     "mean": 0.01773,
-     "median": -0.01255,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.08789,
-     "second_half_mean": 0.07869,
-     "t": 0.4
-    },
-    "d3": {
-     "first_half_mean": -0.07481,
-     "mean": -0.04412,
-     "median": -0.03811,
-     "n": 4,
-     "pos_rate": 0.25,
-     "sd": 0.05243,
-     "second_half_mean": -0.01343,
-     "t": -1.68
-    },
-    "d5": {
-     "first_half_mean": -0.10488,
-     "mean": -0.08648,
-     "median": -0.10145,
-     "n": 4,
-     "pos_rate": 0.0,
-     "sd": 0.05071,
-     "second_half_mean": -0.06808,
-     "t": -3.41
-    },
-    "h1": {
-     "first_half_mean": null,
-     "mean": 0.00026,
-     "median": 0.00026,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00026,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.01235,
-     "mean": 0.01037,
-     "median": 0.01294,
-     "n": 25,
-     "pos_rate": 0.64,
-     "sd": 0.03305,
-     "second_half_mean": 0.00854,
-     "t": 1.57
-    },
-    "d3": {
-     "first_half_mean": 0.03684,
-     "mean": 0.03017,
-     "median": 0.03228,
-     "n": 25,
-     "pos_rate": 0.6,
-     "sd": 0.05983,
-     "second_half_mean": 0.02401,
-     "t": 2.52
-    },
-    "d5": {
-     "first_half_mean": 0.07649,
-     "mean": 0.04242,
-     "median": 0.04772,
-     "n": 25,
-     "pos_rate": 0.72,
-     "sd": 0.06791,
-     "second_half_mean": 0.01098,
-     "t": 3.12
-    },
-    "h1": {
-     "first_half_mean": 0.00192,
-     "mean": -0.00222,
-     "median": -0.00188,
-     "n": 6,
-     "pos_rate": 0.5,
-     "sd": 0.01055,
-     "second_half_mean": -0.00637,
-     "t": -0.52
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "rumor",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01372,
-     "mean": -0.00332,
-     "median": 0.00972,
-     "n": 6,
-     "pos_rate": 0.667,
-     "sd": 0.03191,
-     "second_half_mean": 0.00708,
-     "t": -0.25
-    },
-    "d3": {
-     "first_half_mean": -0.05451,
-     "mean": -0.01995,
-     "median": -0.02541,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.04067,
-     "second_half_mean": 0.01461,
-     "t": -1.2
-    },
-    "d5": {
-     "first_half_mean": -0.04789,
-     "mean": -0.02604,
-     "median": -0.01292,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.05956,
-     "second_half_mean": -0.00418,
-     "t": -1.07
-    },
-    "h1": {
-     "first_half_mean": -0.00369,
-     "mean": -0.0017,
-     "median": -0.0017,
-     "n": 2,
-     "pos_rate": 0.5,
-     "sd": 0.00281,
-     "second_half_mean": 0.00029,
-     "t": -0.86
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "earnings",
-   "conf": "hi",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00984,
-     "mean": -0.02262,
-     "median": -0.01137,
-     "n": 4,
-     "pos_rate": 0.25,
-     "sd": 0.05687,
-     "second_half_mean": -0.05507,
-     "t": -0.8
-    },
-    "d3": {
-     "first_half_mean": 0.03704,
-     "mean": 0.01465,
-     "median": 0.0238,
-     "n": 4,
-     "pos_rate": 0.75,
-     "sd": 0.03374,
-     "second_half_mean": -0.00774,
-     "t": 0.87
-    },
-    "d5": {
-     "first_half_mean": -0.06684,
-     "mean": -0.01794,
-     "median": 0.01123,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.09821,
-     "second_half_mean": 0.03095,
-     "t": -0.37
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "guidance",
-   "conf": "hi",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01137,
-     "mean": -0.03322,
-     "median": -0.01137,
-     "n": 4,
-     "pos_rate": 0.0,
-     "sd": 0.04568,
-     "second_half_mean": -0.05507,
-     "t": -1.45
-    },
-    "d3": {
-     "first_half_mean": 0.00549,
-     "mean": -0.00112,
-     "median": -0.00774,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.03867,
-     "second_half_mean": -0.00774,
-     "t": -0.06
-    },
-    "d5": {
-     "first_half_mean": -0.08113,
-     "mean": -0.02509,
-     "median": -0.00306,
-     "n": 4,
-     "pos_rate": 0.25,
-     "sd": 0.09498,
-     "second_half_mean": 0.03095,
-     "t": -0.53
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "crypto",
-   "category": "other",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00969,
-     "mean": -0.00371,
-     "median": -0.00352,
-     "n": 10,
-     "pos_rate": 0.5,
-     "sd": 0.01776,
-     "second_half_mean": 0.00227,
-     "t": -0.66
-    },
-    "d3": {
-     "first_half_mean": -0.0137,
-     "mean": -0.00331,
-     "median": -0.0096,
-     "n": 10,
-     "pos_rate": 0.2,
-     "sd": 0.02049,
-     "second_half_mean": 0.00709,
-     "t": -0.51
-    },
-    "d5": {
-     "first_half_mean": -0.0262,
-     "mean": 0.00102,
-     "median": 0.01579,
-     "n": 10,
-     "pos_rate": 0.6,
-     "sd": 0.03752,
-     "second_half_mean": 0.02824,
-     "t": 0.09
-    },
-    "h1": {
-     "first_half_mean": -0.00586,
-     "mean": -0.00418,
-     "median": -0.00614,
-     "n": 10,
-     "pos_rate": 0.2,
-     "sd": 0.00759,
-     "second_half_mean": -0.00251,
-     "t": -1.74
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "rumor",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01618,
-     "mean": 0.00108,
-     "median": -0.01502,
-     "n": 7,
-     "pos_rate": 0.286,
-     "sd": 0.02593,
-     "second_half_mean": 0.01404,
-     "t": 0.11
-    },
-    "d3": {
-     "first_half_mean": -0.02301,
-     "mean": -0.01502,
-     "median": -0.03742,
-     "n": 7,
-     "pos_rate": 0.286,
-     "sd": 0.04456,
-     "second_half_mean": -0.00902,
-     "t": -0.89
-    },
-    "d5": {
-     "first_half_mean": -0.04086,
-     "mean": 0.00154,
-     "median": 0.0155,
-     "n": 7,
-     "pos_rate": 0.571,
-     "sd": 0.05365,
-     "second_half_mean": 0.03334,
-     "t": 0.08
-    },
-    "h1": {
-     "first_half_mean": 0.00803,
-     "mean": 0.00361,
-     "median": -0.00063,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.01011,
-     "second_half_mean": -0.00081,
-     "t": 0.71
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "m_and_a",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.02924,
-     "mean": -0.00834,
-     "median": 0.00095,
-     "n": 13,
-     "pos_rate": 0.538,
-     "sd": 0.05688,
-     "second_half_mean": 0.00956,
-     "t": -0.53
-    },
-    "d3": {
-     "first_half_mean": -0.04733,
-     "mean": -0.01624,
-     "median": -0.01029,
-     "n": 13,
-     "pos_rate": 0.462,
-     "sd": 0.06762,
-     "second_half_mean": 0.01042,
-     "t": -0.87
-    },
-    "d5": {
-     "first_half_mean": -0.03864,
-     "mean": -0.01837,
-     "median": -0.02461,
-     "n": 13,
-     "pos_rate": 0.462,
-     "sd": 0.04899,
-     "second_half_mean": -0.001,
-     "t": -1.35
-    },
-    "h1": {
-     "first_half_mean": -0.00771,
-     "mean": -0.00566,
-     "median": -0.00361,
-     "n": 4,
-     "pos_rate": 0.0,
-     "sd": 0.0067,
-     "second_half_mean": -0.00361,
-     "t": -1.69
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "earnings",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": null,
-     "mean": 0.00765,
-     "median": 0.00765,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00765,
-     "t": null
-    },
-    "d3": {
-     "first_half_mean": null,
-     "mean": 0.03571,
-     "median": 0.03571,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.03571,
-     "t": null
-    },
-    "d5": {
-     "first_half_mean": null,
-     "mean": 0.00983,
-     "median": 0.00983,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00983,
-     "t": null
-    },
-    "h1": {
-     "first_half_mean": null,
-     "mean": 0.00229,
-     "median": 0.00229,
-     "n": 1,
-     "pos_rate": 1.0,
-     "sd": 0.0,
-     "second_half_mean": 0.00229,
-     "t": null
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "analyst",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01382,
-     "mean": -0.0006,
-     "median": -0.01212,
-     "n": 11,
-     "pos_rate": 0.455,
-     "sd": 0.05474,
-     "second_half_mean": 0.01041,
-     "t": -0.04
-    },
-    "d3": {
-     "first_half_mean": -0.01318,
-     "mean": -0.00653,
-     "median": -0.00197,
-     "n": 11,
-     "pos_rate": 0.273,
-     "sd": 0.05287,
-     "second_half_mean": -0.00098,
-     "t": -0.41
-    },
-    "d5": {
-     "first_half_mean": -0.01538,
-     "mean": 0.02277,
-     "median": 0.0352,
-     "n": 11,
-     "pos_rate": 0.727,
-     "sd": 0.07648,
-     "second_half_mean": 0.05456,
-     "t": 0.99
-    },
-    "h1": {
-     "first_half_mean": -0.00474,
-     "mean": -0.00453,
-     "median": -0.00433,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.00943,
-     "second_half_mean": -0.00433,
-     "t": -0.96
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable": false
-  },
-  {
-   "asset": "crypto",
-   "category": "other",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.01653,
-     "mean": 0.00898,
-     "median": 0.01303,
-     "n": 5,
-     "pos_rate": 0.6,
-     "sd": 0.02702,
-     "second_half_mean": 0.02599,
-     "t": 0.74
-    },
-    "d3": {
-     "first_half_mean": -0.00433,
-     "mean": 0.02259,
-     "median": 0.01773,
-     "n": 5,
-     "pos_rate": 0.8,
-     "sd": 0.03618,
-     "second_half_mean": 0.04054,
-     "t": 1.4
-    },
-    "d5": {
-     "first_half_mean": 0.01358,
-     "mean": 0.05557,
-     "median": 0.02736,
-     "n": 5,
-     "pos_rate": 1.0,
-     "sd": 0.05686,
-     "second_half_mean": 0.08356,
-     "t": 2.19
-    },
-    "h1": {
-     "first_half_mean": -0.0048,
-     "mean": -0.00181,
-     "median": -0.00466,
-     "n": 5,
-     "pos_rate": 0.2,
-     "sd": 0.00875,
-     "second_half_mean": 0.00019,
-     "t": -0.46
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "insider",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.04877,
-     "mean": 0.01678,
-     "median": -0.00196,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.09632,
-     "second_half_mean": 0.08233,
-     "t": 0.35
-    },
-    "d3": {
-     "first_half_mean": -0.0729,
-     "mean": 0.01652,
-     "median": -0.00639,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.14128,
-     "second_half_mean": 0.10595,
-     "t": 0.23
-    },
-    "d5": {
-     "first_half_mean": -0.08236,
-     "mean": 0.01148,
-     "median": -0.00703,
-     "n": 4,
-     "pos_rate": 0.5,
-     "sd": 0.14206,
-     "second_half_mean": 0.10531,
-     "t": 0.16
+     "first_half_mean": -0.0014,
+     "mean": -0.00238,
+     "median": -0.00087,
+     "n": 40,
+     "pos_rate": 0.425,
+     "sd": 0.01,
+     "second_half_mean": -0.00336,
+     "t": -1.51
     }
    },
    "level": "fine",
@@ -1982,6 +553,57 @@
    "tradeable": false
   },
   {
+   "asset": "stock",
+   "category": "m_and_a",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.02497,
+     "mean": -0.00594,
+     "median": 0.00354,
+     "n": 12,
+     "pos_rate": 0.583,
+     "sd": 0.05872,
+     "second_half_mean": 0.01309,
+     "t": -0.35
+    },
+    "d3": {
+     "first_half_mean": -0.03041,
+     "mean": -0.00827,
+     "median": -0.00328,
+     "n": 12,
+     "pos_rate": 0.5,
+     "sd": 0.06393,
+     "second_half_mean": 0.01387,
+     "t": -0.45
+    },
+    "d5": {
+     "first_half_mean": -0.02801,
+     "mean": -0.01254,
+     "median": -0.0086,
+     "n": 12,
+     "pos_rate": 0.5,
+     "sd": 0.04621,
+     "second_half_mean": 0.00294,
+     "t": -0.94
+    },
+    "h1": {
+     "first_half_mean": -0.00771,
+     "mean": -0.00566,
+     "median": -0.00361,
+     "n": 4,
+     "pos_rate": 0.0,
+     "sd": 0.0067,
+     "second_half_mean": -0.00361,
+     "t": -1.69
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
    "asset": "index",
    "category": "macro",
    "conf": "lo",
@@ -2030,6 +652,680 @@
    },
    "level": "fine",
    "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "index",
+   "category": "macro",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00242,
+     "mean": 0.00321,
+     "median": 0.00238,
+     "n": 23,
+     "pos_rate": 0.522,
+     "sd": 0.01669,
+     "second_half_mean": 0.00393,
+     "t": 0.92
+    },
+    "d3": {
+     "first_half_mean": 0.00387,
+     "mean": 0.01392,
+     "median": 0.02011,
+     "n": 23,
+     "pos_rate": 0.739,
+     "sd": 0.02165,
+     "second_half_mean": 0.02314,
+     "t": 3.08
+    },
+    "d5": {
+     "first_half_mean": 0.00798,
+     "mean": 0.02826,
+     "median": 0.03301,
+     "n": 23,
+     "pos_rate": 0.87,
+     "sd": 0.03026,
+     "second_half_mean": 0.04686,
+     "t": 4.48
+    },
+    "h1": {
+     "first_half_mean": -0.00029,
+     "mean": -0.00086,
+     "median": -0.00132,
+     "n": 12,
+     "pos_rate": 0.417,
+     "sd": 0.00227,
+     "second_half_mean": -0.00142,
+     "t": -1.31
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "crypto",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00937,
+     "mean": 0.01155,
+     "median": 0.02071,
+     "n": 4,
+     "pos_rate": 0.75,
+     "sd": 0.03048,
+     "second_half_mean": 0.03248,
+     "t": 0.76
+    },
+    "d3": {
+     "first_half_mean": 0.01196,
+     "mean": 0.03484,
+     "median": 0.0346,
+     "n": 4,
+     "pos_rate": 1.0,
+     "sd": 0.02731,
+     "second_half_mean": 0.05772,
+     "t": 2.55
+    },
+    "d5": {
+     "first_half_mean": 0.01915,
+     "mean": 0.0654,
+     "median": 0.05254,
+     "n": 4,
+     "pos_rate": 1.0,
+     "sd": 0.06054,
+     "second_half_mean": 0.11166,
+     "t": 2.16
+    },
+    "h1": {
+     "first_half_mean": 0.00426,
+     "mean": -0.00109,
+     "median": -0.00448,
+     "n": 4,
+     "pos_rate": 0.25,
+     "sd": 0.00994,
+     "second_half_mean": -0.00645,
+     "t": -0.22
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "earnings",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.08833,
+     "mean": -0.03751,
+     "median": -0.01058,
+     "n": 30,
+     "pos_rate": 0.3,
+     "sd": 0.07099,
+     "second_half_mean": 0.0133,
+     "t": -2.89
+    },
+    "d3": {
+     "first_half_mean": -0.0339,
+     "mean": -0.00024,
+     "median": 0.01592,
+     "n": 30,
+     "pos_rate": 0.6,
+     "sd": 0.06232,
+     "second_half_mean": 0.03341,
+     "t": -0.02
+    },
+    "d5": {
+     "first_half_mean": -0.0023,
+     "mean": 0.01424,
+     "median": 0.0245,
+     "n": 30,
+     "pos_rate": 0.533,
+     "sd": 0.06872,
+     "second_half_mean": 0.03078,
+     "t": 1.14
+    },
+    "h1": {
+     "first_half_mean": 0.00276,
+     "mean": 0.00946,
+     "median": 0.00733,
+     "n": 4,
+     "pos_rate": 0.75,
+     "sd": 0.01255,
+     "second_half_mean": 0.01615,
+     "t": 1.51
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "guidance",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.10663,
+     "mean": -0.05362,
+     "median": -0.03814,
+     "n": 10,
+     "pos_rate": 0.1,
+     "sd": 0.0771,
+     "second_half_mean": -0.00061,
+     "t": -2.2
+    },
+    "d3": {
+     "first_half_mean": -0.02049,
+     "mean": -0.00305,
+     "median": 0.0171,
+     "n": 10,
+     "pos_rate": 0.6,
+     "sd": 0.07037,
+     "second_half_mean": 0.01438,
+     "t": -0.14
+    },
+    "d5": {
+     "first_half_mean": 0.01277,
+     "mean": -0.00709,
+     "median": -0.0095,
+     "n": 10,
+     "pos_rate": 0.4,
+     "sd": 0.08431,
+     "second_half_mean": -0.02694,
+     "t": -0.27
+    },
+    "h1": {
+     "first_half_mean": null,
+     "mean": 0.01357,
+     "median": 0.01357,
+     "n": 1,
+     "pos_rate": 1.0,
+     "sd": 0.0,
+     "second_half_mean": 0.01357,
+     "t": null
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "earnings",
+   "conf": "hi",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00853,
+     "mean": -0.05507,
+     "median": -0.05507,
+     "n": 2,
+     "pos_rate": 0.0,
+     "sd": 0.06582,
+     "second_half_mean": -0.10162,
+     "t": -1.18
+    },
+    "d3": {
+     "first_half_mean": -0.03328,
+     "mean": -0.00774,
+     "median": -0.00774,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.03612,
+     "second_half_mean": 0.0178,
+     "t": -0.3
+    },
+    "d5": {
+     "first_half_mean": -0.00306,
+     "mean": 0.03095,
+     "median": 0.03095,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.04811,
+     "second_half_mean": 0.06497,
+     "t": 0.91
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "guidance",
+   "conf": "hi",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00853,
+     "mean": -0.03956,
+     "median": -0.00853,
+     "n": 3,
+     "pos_rate": 0.0,
+     "sd": 0.05374,
+     "second_half_mean": -0.05507,
+     "t": -1.27
+    },
+    "d3": {
+     "first_half_mean": -0.03328,
+     "mean": -0.01626,
+     "median": -0.03328,
+     "n": 3,
+     "pos_rate": 0.333,
+     "sd": 0.02949,
+     "second_half_mean": -0.00774,
+     "t": -0.95
+    },
+    "d5": {
+     "first_half_mean": -0.00306,
+     "mean": 0.01961,
+     "median": -0.00306,
+     "n": 3,
+     "pos_rate": 0.333,
+     "sd": 0.03928,
+     "second_half_mean": 0.03095,
+     "t": 0.86
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "guidance",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.01678,
+     "mean": -0.01292,
+     "median": -0.01158,
+     "n": 3,
+     "pos_rate": 0.0,
+     "sd": 0.0034,
+     "second_half_mean": -0.01099,
+     "t": -6.58
+    },
+    "d3": {
+     "first_half_mean": -0.04674,
+     "mean": -0.02427,
+     "median": -0.01934,
+     "n": 3,
+     "pos_rate": 0.0,
+     "sd": 0.02045,
+     "second_half_mean": -0.01304,
+     "t": -2.06
+    },
+    "d5": {
+     "first_half_mean": -0.04746,
+     "mean": -0.03454,
+     "median": -0.02817,
+     "n": 3,
+     "pos_rate": 0.0,
+     "sd": 0.01119,
+     "second_half_mean": -0.02808,
+     "t": -5.35
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "index",
+   "category": "macro",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.01169,
+     "mean": -0.00446,
+     "median": -0.00761,
+     "n": 18,
+     "pos_rate": 0.333,
+     "sd": 0.01273,
+     "second_half_mean": 0.00277,
+     "t": -1.49
+    },
+    "d3": {
+     "first_half_mean": -0.00623,
+     "mean": 0.00747,
+     "median": -0.00523,
+     "n": 18,
+     "pos_rate": 0.444,
+     "sd": 0.02147,
+     "second_half_mean": 0.02118,
+     "t": 1.48
+    },
+    "d5": {
+     "first_half_mean": 0.01375,
+     "mean": 0.02889,
+     "median": 0.02396,
+     "n": 18,
+     "pos_rate": 0.944,
+     "sd": 0.02529,
+     "second_half_mean": 0.04403,
+     "t": 4.85
+    },
+    "h1": {
+     "first_half_mean": -0.00186,
+     "mean": -0.00083,
+     "median": -0.00099,
+     "n": 6,
+     "pos_rate": 0.333,
+     "sd": 0.00148,
+     "second_half_mean": 0.0002,
+     "t": -1.38
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00927,
+     "mean": 0.00974,
+     "median": 0.01294,
+     "n": 23,
+     "pos_rate": 0.609,
+     "sd": 0.03443,
+     "second_half_mean": 0.01017,
+     "t": 1.36
+    },
+    "d3": {
+     "first_half_mean": 0.03791,
+     "mean": 0.03051,
+     "median": 0.03228,
+     "n": 23,
+     "pos_rate": 0.565,
+     "sd": 0.06226,
+     "second_half_mean": 0.02372,
+     "t": 2.35
+    },
+    "d5": {
+     "first_half_mean": 0.0605,
+     "mean": 0.03888,
+     "median": 0.0352,
+     "n": 23,
+     "pos_rate": 0.696,
+     "sd": 0.06959,
+     "second_half_mean": 0.01906,
+     "t": 2.68
+    },
+    "h1": {
+     "first_half_mean": 0.00192,
+     "mean": -0.00222,
+     "median": -0.00188,
+     "n": 6,
+     "pos_rate": 0.5,
+     "sd": 0.01055,
+     "second_half_mean": -0.00637,
+     "t": -0.52
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "guidance",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.13367,
+     "mean": -0.06798,
+     "median": -0.06692,
+     "n": 14,
+     "pos_rate": 0.143,
+     "sd": 0.06929,
+     "second_half_mean": -0.00229,
+     "t": -3.67
+    },
+    "d3": {
+     "first_half_mean": -0.02337,
+     "mean": 0.00428,
+     "median": 0.03835,
+     "n": 14,
+     "pos_rate": 0.571,
+     "sd": 0.07022,
+     "second_half_mean": 0.03193,
+     "t": 0.23
+    },
+    "d5": {
+     "first_half_mean": 0.02748,
+     "mean": 0.02284,
+     "median": 0.03555,
+     "n": 14,
+     "pos_rate": 0.571,
+     "sd": 0.08189,
+     "second_half_mean": 0.0182,
+     "t": 1.04
+    },
+    "h1": {
+     "first_half_mean": 0.00991,
+     "mean": -0.00296,
+     "median": 0.00281,
+     "n": 3,
+     "pos_rate": 0.667,
+     "sd": 0.01653,
+     "second_half_mean": -0.0094,
+     "t": -0.31
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "rumor",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00895,
+     "mean": 0.01404,
+     "median": 0.01339,
+     "n": 4,
+     "pos_rate": 0.5,
+     "sd": 0.02868,
+     "second_half_mean": 0.03702,
+     "t": 0.98
+    },
+    "d3": {
+     "first_half_mean": -0.04732,
+     "mean": -0.00902,
+     "median": -0.02172,
+     "n": 4,
+     "pos_rate": 0.25,
+     "sd": 0.0534,
+     "second_half_mean": 0.02928,
+     "t": -0.34
+    },
+    "d5": {
+     "first_half_mean": 0.02428,
+     "mean": 0.03334,
+     "median": 0.0424,
+     "n": 4,
+     "pos_rate": 0.75,
+     "sd": 0.03197,
+     "second_half_mean": 0.0424,
+     "t": 2.09
+    },
+    "h1": {
+     "first_half_mean": 0.00803,
+     "mean": 0.00361,
+     "median": -0.00063,
+     "n": 4,
+     "pos_rate": 0.5,
+     "sd": 0.01011,
+     "second_half_mean": -0.00081,
+     "t": 0.71
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "crypto",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.03177,
+     "mean": 0.0018,
+     "median": 0.0018,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.04748,
+     "second_half_mean": 0.03538,
+     "t": 0.05
+    },
+    "d3": {
+     "first_half_mean": 0.01773,
+     "mean": 0.03213,
+     "median": 0.03213,
+     "n": 2,
+     "pos_rate": 1.0,
+     "sd": 0.02037,
+     "second_half_mean": 0.04653,
+     "t": 2.23
+    },
+    "d5": {
+     "first_half_mean": 0.01094,
+     "mean": 0.03964,
+     "median": 0.03964,
+     "n": 2,
+     "pos_rate": 1.0,
+     "sd": 0.04059,
+     "second_half_mean": 0.06833,
+     "t": 1.38
+    },
+    "h1": {
+     "first_half_mean": -0.00685,
+     "mean": 0.00326,
+     "median": 0.00326,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.01429,
+     "second_half_mean": 0.01336,
+     "t": 0.32
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00414,
+     "mean": -0.00399,
+     "median": 0.01474,
+     "n": 9,
+     "pos_rate": 0.667,
+     "sd": 0.03532,
+     "second_half_mean": -0.0105,
+     "t": -0.34
+    },
+    "d3": {
+     "first_half_mean": 0.03139,
+     "mean": 0.00725,
+     "median": 0.0072,
+     "n": 9,
+     "pos_rate": 0.667,
+     "sd": 0.06057,
+     "second_half_mean": -0.01207,
+     "t": 0.36
+    },
+    "d5": {
+     "first_half_mean": 0.0277,
+     "mean": 0.00713,
+     "median": 0.01115,
+     "n": 9,
+     "pos_rate": 0.667,
+     "sd": 0.05521,
+     "second_half_mean": -0.00932,
+     "t": 0.39
+    },
+    "h1": {
+     "first_half_mean": -0.00819,
+     "mean": 0.00828,
+     "median": -0.00275,
+     "n": 3,
+     "pos_rate": 0.333,
+     "sd": 0.02397,
+     "second_half_mean": 0.01652,
+     "t": 0.6
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "guidance",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": null,
+     "mean": 0.14304,
+     "median": 0.14304,
+     "n": 1,
+     "pos_rate": 1.0,
+     "sd": 0.0,
+     "second_half_mean": 0.14304,
+     "t": null
+    },
+    "d3": {
+     "first_half_mean": null,
+     "mean": -0.04035,
+     "median": -0.04035,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.04035,
+     "t": null
+    },
+    "d5": {
+     "first_half_mean": null,
+     "mean": -0.12,
+     "median": -0.12,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.12,
+     "t": null
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
    "tradeable": false
   },
   {
@@ -2227,6 +1523,108 @@
    "tradeable": false
   },
   {
+   "asset": "stock",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00914,
+     "mean": 0.00475,
+     "median": 0.00214,
+     "n": 14,
+     "pos_rate": 0.5,
+     "sd": 0.03384,
+     "second_half_mean": 0.01863,
+     "t": 0.52
+    },
+    "d3": {
+     "first_half_mean": -0.02246,
+     "mean": -0.00306,
+     "median": -0.00273,
+     "n": 14,
+     "pos_rate": 0.5,
+     "sd": 0.03798,
+     "second_half_mean": 0.01634,
+     "t": -0.3
+    },
+    "d5": {
+     "first_half_mean": -0.01692,
+     "mean": 0.00164,
+     "median": 0.01382,
+     "n": 14,
+     "pos_rate": 0.643,
+     "sd": 0.05542,
+     "second_half_mean": 0.02021,
+     "t": 0.11
+    },
+    "h1": {
+     "first_half_mean": -8e-05,
+     "mean": 0.00122,
+     "median": 0.00252,
+     "n": 4,
+     "pos_rate": 0.5,
+     "sd": 0.00673,
+     "second_half_mean": 0.00252,
+     "t": 0.36
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "analyst",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.01521,
+     "mean": 0.00055,
+     "median": -0.00918,
+     "n": 10,
+     "pos_rate": 0.5,
+     "sd": 0.05756,
+     "second_half_mean": 0.0163,
+     "t": 0.03
+    },
+    "d3": {
+     "first_half_mean": -0.01069,
+     "mean": -0.00574,
+     "median": -0.00197,
+     "n": 10,
+     "pos_rate": 0.3,
+     "sd": 0.05566,
+     "second_half_mean": -0.00079,
+     "t": -0.33
+    },
+    "d5": {
+     "first_half_mean": 0.00109,
+     "mean": 0.02976,
+     "median": 0.0352,
+     "n": 10,
+     "pos_rate": 0.8,
+     "sd": 0.07683,
+     "second_half_mean": 0.05843,
+     "t": 1.22
+    },
+    "h1": {
+     "first_half_mean": -0.00474,
+     "mean": -0.00453,
+     "median": -0.00433,
+     "n": 4,
+     "pos_rate": 0.5,
+     "sd": 0.00943,
+     "second_half_mean": -0.00433,
+     "t": -0.96
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
    "asset": "crypto",
    "category": "macro",
    "conf": "lo",
@@ -2271,6 +1669,98 @@
      "sd": 0.00028,
      "second_half_mean": -0.00555,
      "t": -34.76
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "legal",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.01559,
+     "mean": 0.01242,
+     "median": 0.00742,
+     "n": 13,
+     "pos_rate": 0.769,
+     "sd": 0.02758,
+     "second_half_mean": 0.0097,
+     "t": 1.62
+    },
+    "d3": {
+     "first_half_mean": 0.04402,
+     "mean": 0.02072,
+     "median": 0.02086,
+     "n": 13,
+     "pos_rate": 0.846,
+     "sd": 0.06388,
+     "second_half_mean": 0.00074,
+     "t": 1.17
+    },
+    "d5": {
+     "first_half_mean": 0.05128,
+     "mean": 0.01594,
+     "median": 0.01011,
+     "n": 13,
+     "pos_rate": 0.538,
+     "sd": 0.06532,
+     "second_half_mean": -0.01435,
+     "t": 0.88
+    },
+    "h1": {
+     "first_half_mean": 0.00255,
+     "mean": 0.00248,
+     "median": 0.00275,
+     "n": 5,
+     "pos_rate": 0.8,
+     "sd": 0.00355,
+     "second_half_mean": 0.00243,
+     "t": 1.56
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "insider",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.07809,
+     "mean": 0.02886,
+     "median": 0.01552,
+     "n": 3,
+     "pos_rate": 0.667,
+     "sd": 0.11419,
+     "second_half_mean": 0.08233,
+     "t": 0.44
+    },
+    "d3": {
+     "first_half_mean": -0.13029,
+     "mean": 0.0272,
+     "median": 0.00274,
+     "n": 3,
+     "pos_rate": 0.667,
+     "sd": 0.17104,
+     "second_half_mean": 0.10595,
+     "t": 0.28
+    },
+    "d5": {
+     "first_half_mean": -0.14124,
+     "mean": 0.02313,
+     "median": 0.00941,
+     "n": 3,
+     "pos_rate": 0.667,
+     "sd": 0.17164,
+     "second_half_mean": 0.10531,
+     "t": 0.23
     }
    },
    "level": "fine",
@@ -2326,6 +1816,149 @@
    },
    "level": "fine",
    "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "product",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.01395,
+     "mean": 0.02312,
+     "median": 0.02075,
+     "n": 7,
+     "pos_rate": 1.0,
+     "sd": 0.01274,
+     "second_half_mean": 0.02999,
+     "t": 4.8
+    },
+    "d3": {
+     "first_half_mean": 0.0241,
+     "mean": 0.00728,
+     "median": 0.01767,
+     "n": 7,
+     "pos_rate": 0.857,
+     "sd": 0.03683,
+     "second_half_mean": -0.00532,
+     "t": 0.52
+    },
+    "d5": {
+     "first_half_mean": 0.02319,
+     "mean": 0.02571,
+     "median": 0.03356,
+     "n": 7,
+     "pos_rate": 0.857,
+     "sd": 0.02249,
+     "second_half_mean": 0.0276,
+     "t": 3.03
+    },
+    "h1": {
+     "first_half_mean": 0.00749,
+     "mean": 0.00919,
+     "median": 0.00967,
+     "n": 5,
+     "pos_rate": 1.0,
+     "sd": 0.00705,
+     "second_half_mean": 0.01033,
+     "t": 2.91
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "rumor",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.00972,
+     "mean": 0.00814,
+     "median": 0.00972,
+     "n": 5,
+     "pos_rate": 0.8,
+     "sd": 0.01699,
+     "second_half_mean": 0.00708,
+     "t": 1.07
+    },
+    "d3": {
+     "first_half_mean": -0.05735,
+     "mean": -0.01417,
+     "median": -0.00197,
+     "n": 5,
+     "pos_rate": 0.4,
+     "sd": 0.04262,
+     "second_half_mean": 0.01461,
+     "t": -0.74
+    },
+    "d5": {
+     "first_half_mean": -0.01292,
+     "mean": -0.00768,
+     "median": -0.01292,
+     "n": 5,
+     "pos_rate": 0.4,
+     "sd": 0.04366,
+     "second_half_mean": -0.00418,
+     "t": -0.39
+    },
+    "h1": {
+     "first_half_mean": -0.00369,
+     "mean": -0.0017,
+     "median": -0.0017,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.00281,
+     "second_half_mean": 0.00029,
+     "t": -0.86
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.02394,
+     "mean": -0.03356,
+     "median": -0.01019,
+     "n": 6,
+     "pos_rate": 0.167,
+     "sd": 0.05378,
+     "second_half_mean": -0.04318,
+     "t": -1.53
+    },
+    "d3": {
+     "first_half_mean": -0.04133,
+     "mean": -0.01346,
+     "median": -0.01121,
+     "n": 6,
+     "pos_rate": 0.5,
+     "sd": 0.05061,
+     "second_half_mean": 0.0144,
+     "t": -0.65
+    },
+    "d5": {
+     "first_half_mean": -0.02293,
+     "mean": -0.01401,
+     "median": -0.0151,
+     "n": 6,
+     "pos_rate": 0.333,
+     "sd": 0.06084,
+     "second_half_mean": -0.0051,
+     "t": -0.56
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
    "tradeable": false
   },
   {
@@ -2469,6 +2102,57 @@
    },
    "level": "fine",
    "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "crypto",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": null,
+     "mean": -0.03287,
+     "median": -0.03287,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.03287,
+     "t": null
+    },
+    "d3": {
+     "first_half_mean": null,
+     "mean": -0.11022,
+     "median": -0.11022,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.11022,
+     "t": null
+    },
+    "d5": {
+     "first_half_mean": null,
+     "mean": -0.12065,
+     "median": -0.12065,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.12065,
+     "t": null
+    },
+    "h1": {
+     "first_half_mean": null,
+     "mean": -0.00654,
+     "median": -0.00654,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.00654,
+     "t": null
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
    "tradeable": false
   },
   {
@@ -2626,6 +2310,47 @@
   },
   {
    "asset": "stock",
+   "category": "m_and_a",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.00596,
+     "mean": 0.00015,
+     "median": -0.00596,
+     "n": 3,
+     "pos_rate": 0.333,
+     "sd": 0.01963,
+     "second_half_mean": 0.0032,
+     "t": 0.01
+    },
+    "d3": {
+     "first_half_mean": 0.01732,
+     "mean": -0.00099,
+     "median": 0.01335,
+     "n": 3,
+     "pos_rate": 0.667,
+     "sd": 0.02834,
+     "second_half_mean": -0.01014,
+     "t": -0.06
+    },
+    "d5": {
+     "first_half_mean": -0.02678,
+     "mean": -0.01701,
+     "median": -0.02678,
+     "n": 3,
+     "pos_rate": 0.333,
+     "sd": 0.02173,
+     "second_half_mean": -0.01213,
+     "t": -1.36
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
    "category": "insider",
    "conf": "lo",
    "direction": "bear",
@@ -2769,49 +2494,192 @@
   },
   {
    "asset": "stock",
+   "category": "legal",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": null,
+     "mean": -0.02779,
+     "median": -0.02779,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.02779,
+     "t": null
+    },
+    "d3": {
+     "first_half_mean": null,
+     "mean": -0.04853,
+     "median": -0.04853,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.04853,
+     "t": null
+    },
+    "d5": {
+     "first_half_mean": null,
+     "mean": -0.03083,
+     "median": -0.03083,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.03083,
+     "t": null
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "all",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.01044,
+     "mean": 0.00927,
+     "median": 0.00799,
+     "n": 247,
+     "pos_rate": 0.583,
+     "sd": 0.03497,
+     "second_half_mean": 0.0081,
+     "t": 4.17
+    },
+    "d3": {
+     "first_half_mean": 0.01461,
+     "mean": 0.0146,
+     "median": 0.00665,
+     "n": 247,
+     "pos_rate": 0.567,
+     "sd": 0.05491,
+     "second_half_mean": 0.01459,
+     "t": 4.18
+    },
+    "d5": {
+     "first_half_mean": 0.0273,
+     "mean": 0.02199,
+     "median": 0.0263,
+     "n": 247,
+     "pos_rate": 0.595,
+     "sd": 0.07319,
+     "second_half_mean": 0.01673,
+     "t": 4.72
+    },
+    "h1": {
+     "first_half_mean": -0.00274,
+     "mean": -0.00072,
+     "median": -0.00114,
+     "n": 81,
+     "pos_rate": 0.469,
+     "sd": 0.01137,
+     "second_half_mean": 0.00125,
+     "t": -0.57
+    }
+   },
+   "level": "conf",
+   "mag": "all",
+   "tradeable": false
+  },
+  {
+   "asset": "index",
    "category": "all",
    "conf": "lo",
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.01015,
-     "mean": -0.00438,
-     "median": -0.00182,
-     "n": 477,
-     "pos_rate": 0.453,
-     "sd": 0.04535,
-     "second_half_mean": 0.00137,
-     "t": -2.11
+     "first_half_mean": -0.00111,
+     "mean": 0.00031,
+     "median": 0.00074,
+     "n": 19,
+     "pos_rate": 0.526,
+     "sd": 0.01762,
+     "second_half_mean": 0.00159,
+     "t": 0.08
     },
     "d3": {
-     "first_half_mean": -0.00983,
-     "mean": -0.00237,
-     "median": 0.00229,
-     "n": 477,
-     "pos_rate": 0.507,
-     "sd": 0.05945,
-     "second_half_mean": 0.00505,
-     "t": -0.87
+     "first_half_mean": -0.00685,
+     "mean": -0.00383,
+     "median": 0.00323,
+     "n": 19,
+     "pos_rate": 0.526,
+     "sd": 0.02768,
+     "second_half_mean": -0.00111,
+     "t": -0.6
     },
     "d5": {
-     "first_half_mean": -0.00064,
-     "mean": 0.00153,
-     "median": 0.00651,
-     "n": 477,
-     "pos_rate": 0.543,
-     "sd": 0.06901,
-     "second_half_mean": 0.0037,
-     "t": 0.48
+     "first_half_mean": 0.0036,
+     "mean": -0.01364,
+     "median": -0.01183,
+     "n": 19,
+     "pos_rate": 0.368,
+     "sd": 0.03703,
+     "second_half_mean": -0.02916,
+     "t": -1.61
     },
     "h1": {
-     "first_half_mean": 0.00078,
-     "mean": 0.00118,
+     "first_half_mean": -0.00342,
+     "mean": -0.00229,
+     "median": -0.0014,
+     "n": 8,
+     "pos_rate": 0.125,
+     "sd": 0.00292,
+     "second_half_mean": -0.00116,
+     "t": -2.22
+    }
+   },
+   "level": "conf",
+   "mag": "all",
+   "tradeable": false
+  },
+  {
+   "asset": "stock",
+   "category": "all",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.02286,
+     "mean": -0.01124,
+     "median": -0.0053,
+     "n": 311,
+     "pos_rate": 0.395,
+     "sd": 0.0484,
+     "second_half_mean": 0.00031,
+     "t": -4.09
+    },
+    "d3": {
+     "first_half_mean": -0.00699,
+     "mean": -0.00359,
+     "median": -6e-05,
+     "n": 311,
+     "pos_rate": 0.495,
+     "sd": 0.05797,
+     "second_half_mean": -0.00022,
+     "t": -1.09
+    },
+    "d5": {
+     "first_half_mean": 0.00242,
+     "mean": 0.00116,
+     "median": 0.00548,
+     "n": 311,
+     "pos_rate": 0.534,
+     "sd": 0.0643,
+     "second_half_mean": -0.0001,
+     "t": 0.32
+    },
+    "h1": {
+     "first_half_mean": 0.0025,
+     "mean": 0.0013,
      "median": -0.00025,
-     "n": 145,
-     "pos_rate": 0.462,
-     "sd": 0.01105,
-     "second_half_mean": 0.00157,
-     "t": 1.28
+     "n": 103,
+     "pos_rate": 0.476,
+     "sd": 0.01193,
+     "second_half_mean": 0.00013,
+     "t": 1.11
     }
    },
    "level": "conf",
@@ -2825,146 +2693,44 @@
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.01987,
-     "mean": -0.0218,
+     "first_half_mean": -0.03322,
+     "mean": -0.02144,
      "median": -0.02373,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.0265,
-     "second_half_mean": -0.02373,
-     "t": -2.02
+     "n": 4,
+     "pos_rate": 0.25,
+     "sd": 0.02786,
+     "second_half_mean": -0.00966,
+     "t": -1.54
     },
     "d3": {
-     "first_half_mean": -0.02714,
-     "mean": -0.04655,
-     "median": -0.03951,
-     "n": 6,
+     "first_half_mean": -0.02996,
+     "mean": -0.05008,
+     "median": -0.04384,
+     "n": 4,
      "pos_rate": 0.0,
-     "sd": 0.03612,
-     "second_half_mean": -0.06597,
-     "t": -3.16
+     "sd": 0.04598,
+     "second_half_mean": -0.0702,
+     "t": -2.18
     },
     "d5": {
-     "first_half_mean": -0.03614,
-     "mean": -0.06266,
-     "median": -0.03813,
-     "n": 6,
+     "first_half_mean": -0.08566,
+     "mean": -0.07505,
+     "median": -0.07665,
+     "n": 4,
      "pos_rate": 0.0,
-     "sd": 0.05348,
-     "second_half_mean": -0.08918,
-     "t": -2.87
+     "sd": 0.06427,
+     "second_half_mean": -0.06443,
+     "t": -2.34
     },
     "h1": {
-     "first_half_mean": -0.00709,
-     "mean": -0.00698,
+     "first_half_mean": -0.00754,
+     "mean": -0.00712,
      "median": -0.00705,
-     "n": 6,
+     "n": 4,
      "pos_rate": 0.0,
-     "sd": 0.0007,
-     "second_half_mean": -0.00688,
-     "t": -24.42
-    }
-   },
-   "level": "conf",
-   "mag": "all",
-   "tradeable": false
-  },
-  {
-   "asset": "stock",
-   "category": "all",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.00956,
-     "mean": 0.00725,
-     "median": 0.00742,
-     "n": 302,
-     "pos_rate": 0.573,
-     "sd": 0.03471,
-     "second_half_mean": 0.00494,
-     "t": 3.63
-    },
-    "d3": {
-     "first_half_mean": 0.00877,
-     "mean": 0.01087,
-     "median": 0.00287,
-     "n": 302,
-     "pos_rate": 0.526,
-     "sd": 0.05551,
-     "second_half_mean": 0.01297,
-     "t": 3.4
-    },
-    "d5": {
-     "first_half_mean": 0.00994,
-     "mean": 0.01471,
-     "median": 0.01813,
-     "n": 302,
-     "pos_rate": 0.546,
-     "sd": 0.07532,
-     "second_half_mean": 0.01949,
-     "t": 3.39
-    },
-    "h1": {
-     "first_half_mean": -0.00299,
-     "mean": -0.00081,
-     "median": -0.00089,
-     "n": 94,
-     "pos_rate": 0.479,
-     "sd": 0.01084,
-     "second_half_mean": 0.00136,
-     "t": -0.73
-    }
-   },
-   "level": "conf",
-   "mag": "all",
-   "tradeable": false
-  },
-  {
-   "asset": "index",
-   "category": "all",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00106,
-     "mean": 0.00108,
-     "median": 0.00074,
-     "n": 21,
-     "pos_rate": 0.571,
-     "sd": 0.01689,
-     "second_half_mean": 0.00301,
-     "t": 0.29
-    },
-    "d3": {
-     "first_half_mean": -0.00871,
-     "mean": -0.0034,
-     "median": 0.00323,
-     "n": 21,
-     "pos_rate": 0.524,
-     "sd": 0.02671,
-     "second_half_mean": 0.00143,
-     "t": -0.58
-    },
-    "d5": {
-     "first_half_mean": -0.00538,
-     "mean": -0.01551,
-     "median": -0.01183,
-     "n": 21,
-     "pos_rate": 0.333,
-     "sd": 0.03604,
-     "second_half_mean": -0.02473,
-     "t": -1.97
-    },
-    "h1": {
-     "first_half_mean": -0.0018,
-     "mean": -0.00167,
-     "median": -0.0013,
-     "n": 9,
-     "pos_rate": 0.222,
-     "sd": 0.00331,
-     "second_half_mean": -0.00156,
-     "t": -1.51
+     "sd": 0.00057,
+     "second_half_mean": -0.00671,
+     "t": -25.14
     }
    },
    "level": "conf",
@@ -2978,44 +2744,95 @@
    "direction": "bear",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.00239,
-     "mean": 0.00232,
-     "median": 0.00244,
-     "n": 55,
-     "pos_rate": 0.582,
-     "sd": 0.01407,
-     "second_half_mean": 0.00226,
-     "t": 1.22
+     "first_half_mean": -0.00528,
+     "mean": 0.00034,
+     "median": -0.0026,
+     "n": 44,
+     "pos_rate": 0.477,
+     "sd": 0.01497,
+     "second_half_mean": 0.00595,
+     "t": 0.15
     },
     "d3": {
-     "first_half_mean": 0.00309,
-     "mean": 0.0126,
+     "first_half_mean": -0.00165,
+     "mean": 0.01287,
      "median": 0.02011,
-     "n": 55,
+     "n": 44,
      "pos_rate": 0.636,
-     "sd": 0.02155,
-     "second_half_mean": 0.02177,
-     "t": 4.34
+     "sd": 0.02203,
+     "second_half_mean": 0.02739,
+     "t": 3.87
     },
     "d5": {
-     "first_half_mean": 0.01571,
-     "mean": 0.02585,
-     "median": 0.02911,
-     "n": 55,
-     "pos_rate": 0.891,
-     "sd": 0.03082,
-     "second_half_mean": 0.03564,
-     "t": 6.22
+     "first_half_mean": 0.01124,
+     "mean": 0.0249,
+     "median": 0.02396,
+     "n": 44,
+     "pos_rate": 0.864,
+     "sd": 0.03373,
+     "second_half_mean": 0.03855,
+     "t": 4.9
     },
     "h1": {
-     "first_half_mean": -0.00012,
-     "mean": -0.00028,
-     "median": -0.00099,
-     "n": 28,
+     "first_half_mean": -0.00087,
+     "mean": -0.0005,
+     "median": -0.00108,
+     "n": 21,
      "pos_rate": 0.429,
-     "sd": 0.00329,
-     "second_half_mean": -0.00045,
-     "t": -0.46
+     "sd": 0.00353,
+     "second_half_mean": -0.00016,
+     "t": -0.65
+    }
+   },
+   "level": "conf",
+   "mag": "all",
+   "tradeable": false
+  },
+  {
+   "asset": "crypto",
+   "category": "all",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.01579,
+     "mean": 0.00098,
+     "median": 0.00649,
+     "n": 13,
+     "pos_rate": 0.538,
+     "sd": 0.0241,
+     "second_half_mean": 0.01535,
+     "t": 0.15
+    },
+    "d3": {
+     "first_half_mean": 0.00662,
+     "mean": 0.03015,
+     "median": 0.02931,
+     "n": 13,
+     "pos_rate": 0.769,
+     "sd": 0.02528,
+     "second_half_mean": 0.05032,
+     "t": 4.3
+    },
+    "d5": {
+     "first_half_mean": 0.01656,
+     "mean": 0.05782,
+     "median": 0.05195,
+     "n": 13,
+     "pos_rate": 1.0,
+     "sd": 0.04684,
+     "second_half_mean": 0.09319,
+     "t": 4.45
+    },
+    "h1": {
+     "first_half_mean": -0.00156,
+     "mean": -0.00169,
+     "median": -0.00545,
+     "n": 13,
+     "pos_rate": 0.308,
+     "sd": 0.00809,
+     "second_half_mean": -0.00181,
+     "t": -0.75
     }
    },
    "level": "conf",
@@ -3029,85 +2846,34 @@
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.00076,
-     "mean": -0.02792,
-     "median": -0.01137,
-     "n": 8,
-     "pos_rate": 0.125,
-     "sd": 0.04809,
-     "second_half_mean": -0.05507,
-     "t": -1.64
+     "first_half_mean": -0.00853,
+     "mean": -0.04577,
+     "median": -0.00853,
+     "n": 5,
+     "pos_rate": 0.0,
+     "sd": 0.05099,
+     "second_half_mean": -0.07059,
+     "t": -2.01
     },
     "d3": {
-     "first_half_mean": 0.02127,
-     "mean": 0.00676,
-     "median": 0.0178,
-     "n": 8,
-     "pos_rate": 0.625,
-     "sd": 0.03464,
-     "second_half_mean": -0.00774,
-     "t": 0.55
+     "first_half_mean": -0.03328,
+     "mean": -0.01285,
+     "median": -0.03328,
+     "n": 5,
+     "pos_rate": 0.4,
+     "sd": 0.02798,
+     "second_half_mean": 0.00077,
+     "t": -1.03
     },
     "d5": {
-     "first_half_mean": -0.07398,
-     "mean": -0.02151,
+     "first_half_mean": -0.00306,
+     "mean": 0.02415,
      "median": -0.00306,
-     "n": 8,
-     "pos_rate": 0.375,
-     "sd": 0.08952,
-     "second_half_mean": 0.03095,
-     "t": -0.68
-    }
-   },
-   "level": "conf",
-   "mag": "all",
-   "tradeable": false
-  },
-  {
-   "asset": "crypto",
-   "category": "all",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00959,
-     "mean": -0.00133,
-     "median": 0.00064,
-     "n": 22,
-     "pos_rate": 0.5,
-     "sd": 0.0191,
-     "second_half_mean": 0.00693,
-     "t": -0.33
-    },
-    "d3": {
-     "first_half_mean": -0.00802,
-     "mean": 0.01219,
-     "median": -0.00065,
-     "n": 22,
-     "pos_rate": 0.455,
-     "sd": 0.02954,
-     "second_half_mean": 0.03241,
-     "t": 1.94
-    },
-    "d5": {
-     "first_half_mean": -0.00281,
-     "mean": 0.03176,
-     "median": 0.02064,
-     "n": 22,
-     "pos_rate": 0.818,
-     "sd": 0.05152,
-     "second_half_mean": 0.06634,
-     "t": 2.89
-    },
-    "h1": {
-     "first_half_mean": -0.00589,
-     "mean": -0.00341,
-     "median": -0.00555,
-     "n": 22,
-     "pos_rate": 0.227,
-     "sd": 0.0071,
-     "second_half_mean": -0.00093,
-     "t": -2.25
+     "n": 5,
+     "pos_rate": 0.4,
+     "sd": 0.03726,
+     "second_half_mean": 0.04229,
+     "t": 1.45
     }
    },
    "level": "conf",
@@ -3169,47 +2935,47 @@
    "asset": "stock",
    "category": "all",
    "conf": "all",
-   "direction": "bull",
+   "direction": "bear",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.01067,
-     "mean": -0.00477,
-     "median": -0.00211,
-     "n": 485,
-     "pos_rate": 0.447,
-     "sd": 0.04545,
-     "second_half_mean": 0.00112,
-     "t": -2.31
+     "first_half_mean": 0.0102,
+     "mean": 0.00915,
+     "median": 0.00771,
+     "n": 248,
+     "pos_rate": 0.581,
+     "sd": 0.03495,
+     "second_half_mean": 0.0081,
+     "t": 4.13
     },
     "d3": {
-     "first_half_mean": -0.00962,
-     "mean": -0.00222,
-     "median": 0.00229,
-     "n": 485,
-     "pos_rate": 0.509,
-     "sd": 0.05911,
-     "second_half_mean": 0.00514,
-     "t": -0.83
+     "first_half_mean": 0.01448,
+     "mean": 0.01453,
+     "median": 0.00658,
+     "n": 248,
+     "pos_rate": 0.565,
+     "sd": 0.05481,
+     "second_half_mean": 0.01459,
+     "t": 4.18
     },
     "d5": {
-     "first_half_mean": -0.00151,
-     "mean": 0.00115,
-     "median": 0.00625,
-     "n": 485,
-     "pos_rate": 0.54,
-     "sd": 0.06934,
-     "second_half_mean": 0.00381,
-     "t": 0.37
+     "first_half_mean": 0.02736,
+     "mean": 0.02205,
+     "median": 0.02644,
+     "n": 248,
+     "pos_rate": 0.597,
+     "sd": 0.07304,
+     "second_half_mean": 0.01673,
+     "t": 4.75
     },
     "h1": {
-     "first_half_mean": 0.00078,
-     "mean": 0.00118,
-     "median": -0.00025,
-     "n": 145,
-     "pos_rate": 0.462,
-     "sd": 0.01105,
-     "second_half_mean": 0.00157,
-     "t": 1.28
+     "first_half_mean": -0.00422,
+     "mean": -0.00148,
+     "median": -0.00119,
+     "n": 82,
+     "pos_rate": 0.463,
+     "sd": 0.01324,
+     "second_half_mean": 0.00125,
+     "t": -1.01
     }
    },
    "level": "asset",
@@ -3217,50 +2983,50 @@
    "tradeable": false
   },
   {
-   "asset": "crypto",
+   "asset": "index",
    "category": "all",
    "conf": "all",
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.01987,
-     "mean": -0.0218,
-     "median": -0.02373,
-     "n": 6,
-     "pos_rate": 0.333,
-     "sd": 0.0265,
-     "second_half_mean": -0.02373,
-     "t": -2.02
+     "first_half_mean": -0.00111,
+     "mean": 0.00031,
+     "median": 0.00074,
+     "n": 19,
+     "pos_rate": 0.526,
+     "sd": 0.01762,
+     "second_half_mean": 0.00159,
+     "t": 0.08
     },
     "d3": {
-     "first_half_mean": -0.02714,
-     "mean": -0.04655,
-     "median": -0.03951,
-     "n": 6,
-     "pos_rate": 0.0,
-     "sd": 0.03612,
-     "second_half_mean": -0.06597,
-     "t": -3.16
+     "first_half_mean": -0.00685,
+     "mean": -0.00383,
+     "median": 0.00323,
+     "n": 19,
+     "pos_rate": 0.526,
+     "sd": 0.02768,
+     "second_half_mean": -0.00111,
+     "t": -0.6
     },
     "d5": {
-     "first_half_mean": -0.03614,
-     "mean": -0.06266,
-     "median": -0.03813,
-     "n": 6,
-     "pos_rate": 0.0,
-     "sd": 0.05348,
-     "second_half_mean": -0.08918,
-     "t": -2.87
+     "first_half_mean": 0.0036,
+     "mean": -0.01364,
+     "median": -0.01183,
+     "n": 19,
+     "pos_rate": 0.368,
+     "sd": 0.03703,
+     "second_half_mean": -0.02916,
+     "t": -1.61
     },
     "h1": {
-     "first_half_mean": -0.00709,
-     "mean": -0.00698,
-     "median": -0.00705,
-     "n": 6,
-     "pos_rate": 0.0,
-     "sd": 0.0007,
-     "second_half_mean": -0.00688,
-     "t": -24.42
+     "first_half_mean": -0.00342,
+     "mean": -0.00229,
+     "median": -0.0014,
+     "n": 8,
+     "pos_rate": 0.125,
+     "sd": 0.00292,
+     "second_half_mean": -0.00116,
+     "t": -2.22
     }
    },
    "level": "asset",
@@ -3271,47 +3037,47 @@
    "asset": "stock",
    "category": "all",
    "conf": "all",
-   "direction": "bear",
+   "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.00956,
-     "mean": 0.00716,
-     "median": 0.00742,
-     "n": 303,
-     "pos_rate": 0.571,
-     "sd": 0.03468,
-     "second_half_mean": 0.00478,
-     "t": 3.59
+     "first_half_mean": -0.02365,
+     "mean": -0.01178,
+     "median": -0.00557,
+     "n": 316,
+     "pos_rate": 0.389,
+     "sd": 0.04854,
+     "second_half_mean": 9e-05,
+     "t": -4.31
     },
     "d3": {
-     "first_half_mean": 0.00877,
-     "mean": 0.01083,
-     "median": 0.00274,
-     "n": 303,
-     "pos_rate": 0.525,
-     "sd": 0.05542,
-     "second_half_mean": 0.01287,
-     "t": 3.4
+     "first_half_mean": -0.00715,
+     "mean": -0.00374,
+     "median": -6e-05,
+     "n": 316,
+     "pos_rate": 0.494,
+     "sd": 0.05761,
+     "second_half_mean": -0.00033,
+     "t": -1.15
     },
     "d5": {
-     "first_half_mean": 0.00994,
-     "mean": 0.01478,
-     "median": 0.01813,
-     "n": 303,
-     "pos_rate": 0.548,
-     "sd": 0.07521,
-     "second_half_mean": 0.01959,
-     "t": 3.42
+     "first_half_mean": 0.00324,
+     "mean": 0.00152,
+     "median": 0.00464,
+     "n": 316,
+     "pos_rate": 0.532,
+     "sd": 0.06399,
+     "second_half_mean": -0.00019,
+     "t": 0.42
     },
     "h1": {
-     "first_half_mean": -0.00444,
-     "mean": -0.00147,
-     "median": -0.00113,
-     "n": 95,
-     "pos_rate": 0.474,
-     "sd": 0.01254,
-     "second_half_mean": 0.00144,
-     "t": -1.14
+     "first_half_mean": 0.0025,
+     "mean": 0.0013,
+     "median": -0.00025,
+     "n": 103,
+     "pos_rate": 0.476,
+     "sd": 0.01193,
+     "second_half_mean": 0.00013,
+     "t": 1.11
     }
    },
    "level": "asset",
@@ -3319,50 +3085,50 @@
    "tradeable": false
   },
   {
-   "asset": "index",
+   "asset": "crypto",
    "category": "all",
    "conf": "all",
    "direction": "bull",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.00106,
-     "mean": 0.00108,
-     "median": 0.00074,
-     "n": 21,
-     "pos_rate": 0.571,
-     "sd": 0.01689,
-     "second_half_mean": 0.00301,
-     "t": 0.29
+     "first_half_mean": -0.03322,
+     "mean": -0.02144,
+     "median": -0.02373,
+     "n": 4,
+     "pos_rate": 0.25,
+     "sd": 0.02786,
+     "second_half_mean": -0.00966,
+     "t": -1.54
     },
     "d3": {
-     "first_half_mean": -0.00871,
-     "mean": -0.0034,
-     "median": 0.00323,
-     "n": 21,
-     "pos_rate": 0.524,
-     "sd": 0.02671,
-     "second_half_mean": 0.00143,
-     "t": -0.58
+     "first_half_mean": -0.02996,
+     "mean": -0.05008,
+     "median": -0.04384,
+     "n": 4,
+     "pos_rate": 0.0,
+     "sd": 0.04598,
+     "second_half_mean": -0.0702,
+     "t": -2.18
     },
     "d5": {
-     "first_half_mean": -0.00538,
-     "mean": -0.01551,
-     "median": -0.01183,
-     "n": 21,
-     "pos_rate": 0.333,
-     "sd": 0.03604,
-     "second_half_mean": -0.02473,
-     "t": -1.97
+     "first_half_mean": -0.08566,
+     "mean": -0.07505,
+     "median": -0.07665,
+     "n": 4,
+     "pos_rate": 0.0,
+     "sd": 0.06427,
+     "second_half_mean": -0.06443,
+     "t": -2.34
     },
     "h1": {
-     "first_half_mean": -0.0018,
-     "mean": -0.00167,
-     "median": -0.0013,
-     "n": 9,
-     "pos_rate": 0.222,
-     "sd": 0.00331,
-     "second_half_mean": -0.00156,
-     "t": -1.51
+     "first_half_mean": -0.00754,
+     "mean": -0.00712,
+     "median": -0.00705,
+     "n": 4,
+     "pos_rate": 0.0,
+     "sd": 0.00057,
+     "second_half_mean": -0.00671,
+     "t": -25.14
     }
    },
    "level": "asset",
@@ -3376,44 +3142,44 @@
    "direction": "bear",
    "horizons": {
     "d1": {
-     "first_half_mean": 0.00239,
-     "mean": 0.00232,
-     "median": 0.00244,
-     "n": 55,
-     "pos_rate": 0.582,
-     "sd": 0.01407,
-     "second_half_mean": 0.00226,
-     "t": 1.22
+     "first_half_mean": -0.00528,
+     "mean": 0.00034,
+     "median": -0.0026,
+     "n": 44,
+     "pos_rate": 0.477,
+     "sd": 0.01497,
+     "second_half_mean": 0.00595,
+     "t": 0.15
     },
     "d3": {
-     "first_half_mean": 0.00309,
-     "mean": 0.0126,
+     "first_half_mean": -0.00165,
+     "mean": 0.01287,
      "median": 0.02011,
-     "n": 55,
+     "n": 44,
      "pos_rate": 0.636,
-     "sd": 0.02155,
-     "second_half_mean": 0.02177,
-     "t": 4.34
+     "sd": 0.02203,
+     "second_half_mean": 0.02739,
+     "t": 3.87
     },
     "d5": {
-     "first_half_mean": 0.01571,
-     "mean": 0.02585,
-     "median": 0.02911,
-     "n": 55,
-     "pos_rate": 0.891,
-     "sd": 0.03082,
-     "second_half_mean": 0.03564,
-     "t": 6.22
+     "first_half_mean": 0.01124,
+     "mean": 0.0249,
+     "median": 0.02396,
+     "n": 44,
+     "pos_rate": 0.864,
+     "sd": 0.03373,
+     "second_half_mean": 0.03855,
+     "t": 4.9
     },
     "h1": {
-     "first_half_mean": -0.00012,
-     "mean": -0.00028,
-     "median": -0.00099,
-     "n": 28,
+     "first_half_mean": -0.00087,
+     "mean": -0.0005,
+     "median": -0.00108,
+     "n": 21,
      "pos_rate": 0.429,
-     "sd": 0.00329,
-     "second_half_mean": -0.00045,
-     "t": -0.46
+     "sd": 0.00353,
+     "second_half_mean": -0.00016,
+     "t": -0.65
     }
    },
    "level": "asset",
@@ -3427,44 +3193,44 @@
    "direction": "bear",
    "horizons": {
     "d1": {
-     "first_half_mean": -0.00959,
-     "mean": -0.00133,
-     "median": 0.00064,
-     "n": 22,
-     "pos_rate": 0.5,
-     "sd": 0.0191,
-     "second_half_mean": 0.00693,
-     "t": -0.33
+     "first_half_mean": -0.01579,
+     "mean": 0.00098,
+     "median": 0.00649,
+     "n": 13,
+     "pos_rate": 0.538,
+     "sd": 0.0241,
+     "second_half_mean": 0.01535,
+     "t": 0.15
     },
     "d3": {
-     "first_half_mean": -0.00802,
-     "mean": 0.01219,
-     "median": -0.00065,
-     "n": 22,
-     "pos_rate": 0.455,
-     "sd": 0.02954,
-     "second_half_mean": 0.03241,
-     "t": 1.94
+     "first_half_mean": 0.00662,
+     "mean": 0.03015,
+     "median": 0.02931,
+     "n": 13,
+     "pos_rate": 0.769,
+     "sd": 0.02528,
+     "second_half_mean": 0.05032,
+     "t": 4.3
     },
     "d5": {
-     "first_half_mean": -0.00281,
-     "mean": 0.03176,
-     "median": 0.02064,
-     "n": 22,
-     "pos_rate": 0.818,
-     "sd": 0.05152,
-     "second_half_mean": 0.06634,
-     "t": 2.89
+     "first_half_mean": 0.01656,
+     "mean": 0.05782,
+     "median": 0.05195,
+     "n": 13,
+     "pos_rate": 1.0,
+     "sd": 0.04684,
+     "second_half_mean": 0.09319,
+     "t": 4.45
     },
     "h1": {
-     "first_half_mean": -0.00589,
-     "mean": -0.00341,
-     "median": -0.00555,
-     "n": 22,
-     "pos_rate": 0.227,
-     "sd": 0.0071,
-     "second_half_mean": -0.00093,
-     "t": -2.25
+     "first_half_mean": -0.00156,
+     "mean": -0.00169,
+     "median": -0.00545,
+     "n": 13,
+     "pos_rate": 0.308,
+     "sd": 0.00809,
+     "second_half_mean": -0.00181,
+     "t": -0.75
     }
    },
    "level": "asset",
@@ -3473,140 +3239,17 @@
   }
  ],
  "counts": {
-  "bear": 380,
-  "bull": 512,
-  "duplicate": 128,
-  "none": 3956,
+  "bear": 305,
+  "bull": 339,
+  "duplicate": 77,
+  "none": 2943,
   "open": 0,
-  "raw": 6596,
-  "scored": 892,
-  "signals": 6589,
-  "unscorable": 1613
+  "raw": 5276,
+  "scored": 644,
+  "signals": 5272,
+  "unscorable": 1608
  },
  "crypto_15m": [
-  {
-   "asset": "crypto",
-   "category": "regulatory",
-   "conf": "lo",
-   "direction": "bull",
-   "horizons": {
-    "d1": {
-     "first_half_mean": 0.0098,
-     "mean": -0.01675,
-     "median": -0.02309,
-     "n": 3,
-     "pos_rate": 0.333,
-     "sd": 0.02402,
-     "second_half_mean": -0.03003,
-     "t": -1.21
-    },
-    "d3": {
-     "first_half_mean": -0.02361,
-     "mean": -0.054,
-     "median": -0.03456,
-     "n": 3,
-     "pos_rate": 0.0,
-     "sd": 0.04349,
-     "second_half_mean": -0.06919,
-     "t": -2.15
-    },
-    "d5": {
-     "first_half_mean": -0.02988,
-     "mean": -0.06884,
-     "median": -0.04581,
-     "n": 3,
-     "pos_rate": 0.0,
-     "sd": 0.05427,
-     "second_half_mean": -0.08831,
-     "t": -2.2
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable_15m": false
-  },
-  {
-   "asset": "crypto",
-   "category": "other",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.00693,
-     "mean": -0.00772,
-     "median": -0.00966,
-     "n": 10,
-     "pos_rate": 0.2,
-     "sd": 0.01514,
-     "second_half_mean": -0.00852,
-     "t": -1.61
-    },
-    "d3": {
-     "first_half_mean": -0.00905,
-     "mean": 0.00176,
-     "median": -0.00553,
-     "n": 10,
-     "pos_rate": 0.2,
-     "sd": 0.02211,
-     "second_half_mean": 0.01256,
-     "t": 0.25
-    },
-    "d5": {
-     "first_half_mean": -0.03004,
-     "mean": -0.0148,
-     "median": -0.03174,
-     "n": 10,
-     "pos_rate": 0.4,
-     "sd": 0.04151,
-     "second_half_mean": 0.00044,
-     "t": -1.13
-    }
-   },
-   "level": "fine",
-   "mag": "m2+",
-   "tradeable_15m": false
-  },
-  {
-   "asset": "crypto",
-   "category": "other",
-   "conf": "lo",
-   "direction": "bear",
-   "horizons": {
-    "d1": {
-     "first_half_mean": -0.0142,
-     "mean": 0.01048,
-     "median": 0.00089,
-     "n": 5,
-     "pos_rate": 0.6,
-     "sd": 0.02766,
-     "second_half_mean": 0.02694,
-     "t": 0.85
-    },
-    "d3": {
-     "first_half_mean": -0.00753,
-     "mean": 0.02998,
-     "median": 0.03753,
-     "n": 5,
-     "pos_rate": 0.8,
-     "sd": 0.03796,
-     "second_half_mean": 0.05499,
-     "t": 1.77
-    },
-    "d5": {
-     "first_half_mean": -0.0285,
-     "mean": 0.03376,
-     "median": 0.06298,
-     "n": 5,
-     "pos_rate": 0.8,
-     "sd": 0.06339,
-     "second_half_mean": 0.07527,
-     "t": 1.19
-    }
-   },
-   "level": "fine",
-   "mag": "m1",
-   "tradeable_15m": false
-  },
   {
    "asset": "crypto",
    "category": "other",
@@ -3646,6 +3289,88 @@
    },
    "level": "fine",
    "mag": "m1",
+   "tradeable_15m": false
+  },
+  {
+   "asset": "crypto",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": 0.01419,
+     "mean": 0.01674,
+     "median": 0.0193,
+     "n": 4,
+     "pos_rate": 0.75,
+     "sd": 0.02754,
+     "second_half_mean": 0.0193,
+     "t": 1.22
+    },
+    "d3": {
+     "first_half_mean": 0.0218,
+     "mean": 0.04276,
+     "median": 0.04506,
+     "n": 4,
+     "pos_rate": 1.0,
+     "sd": 0.02886,
+     "second_half_mean": 0.06372,
+     "t": 2.96
+    },
+    "d5": {
+     "first_half_mean": 0.03631,
+     "mean": 0.05886,
+     "median": 0.0709,
+     "n": 4,
+     "pos_rate": 1.0,
+     "sd": 0.03402,
+     "second_half_mean": 0.08142,
+     "t": 3.46
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable_15m": false
+  },
+  {
+   "asset": "crypto",
+   "category": "other",
+   "conf": "lo",
+   "direction": "bear",
+   "horizons": {
+    "d1": {
+     "first_half_mean": -0.0317,
+     "mean": -0.00268,
+     "median": -0.00268,
+     "n": 2,
+     "pos_rate": 0.5,
+     "sd": 0.04104,
+     "second_half_mean": 0.02634,
+     "t": -0.09
+    },
+    "d3": {
+     "first_half_mean": 0.01779,
+     "mean": 0.0388,
+     "median": 0.0388,
+     "n": 2,
+     "pos_rate": 1.0,
+     "sd": 0.02971,
+     "second_half_mean": 0.05981,
+     "t": 1.85
+    },
+    "d5": {
+     "first_half_mean": 0.011,
+     "mean": 0.04054,
+     "median": 0.04054,
+     "n": 2,
+     "pos_rate": 1.0,
+     "sd": 0.04177,
+     "second_half_mean": 0.07007,
+     "t": 1.37
+    }
+   },
+   "level": "fine",
+   "mag": "m2+",
    "tradeable_15m": false
   },
   {
@@ -3773,6 +3498,47 @@
   },
   {
    "asset": "crypto",
+   "category": "regulatory",
+   "conf": "lo",
+   "direction": "bull",
+   "horizons": {
+    "d1": {
+     "first_half_mean": null,
+     "mean": -0.02309,
+     "median": -0.02309,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.02309,
+     "t": null
+    },
+    "d3": {
+     "first_half_mean": null,
+     "mean": -0.10382,
+     "median": -0.10382,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.10382,
+     "t": null
+    },
+    "d5": {
+     "first_half_mean": null,
+     "mean": -0.13082,
+     "median": -0.13082,
+     "n": 1,
+     "pos_rate": 0.0,
+     "sd": 0.0,
+     "second_half_mean": -0.13082,
+     "t": null
+    }
+   },
+   "level": "fine",
+   "mag": "m1",
+   "tradeable_15m": false
+  },
+  {
+   "asset": "crypto",
    "category": "product",
    "conf": "lo",
    "direction": "bull",
@@ -3833,10 +3599,10 @@
    "scanner uptime 89% < 95%",
    "no bucket passes (n>=40, mean>0, median>0, t>=2.0, both halves>0, bull)"
   ],
-  "scored_d3": 892,
+  "scored_d3": 644,
   "tradeable": [],
   "uptime_28d": 0.889,
-  "weeks": 9.2
+  "weeks": 8.7
  },
  "prompt_versions": [
   "classify-v1"
