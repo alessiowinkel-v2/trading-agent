@@ -661,3 +661,85 @@ Process on the days that ran was clean (every skip has a gate, no orders without
 11. 🟡 Day-1 mechanics test: not re-verified this week (STRESS_TEST.md is the user's).
 
 Reviewed:
+
+---
+
+## Week ending 2027-01-01
+
+### Stats
+| Metric | Value |
+|---|---|
+| Start (close 2026-12-24) | $1,938.11 |
+| End | $1,902.45 |
+| Week return | -1.84% |
+| SPY week | unavailable (latest SPY bar is 2026-12-31) |
+| Bot vs SPY (week) | n/a |
+| Phase return / SPY phase | -4.88% / unavailable (EOD 12-31: bot -4.94% vs SPY -6.01%) |
+| Max intraweek DD (daily closes) | -1.84% |
+| Max DD since start | -7.72% |
+| Entries this week | 0 (cap 3) |
+| Closed round trips | 0 (W:0 / L:0) |
+| Avg invested at EOD | 72.0% |
+| EODs below their regime floor | 0 of 4 |
+
+KS: all 13 PASS. Regime risk-off (SPY 723.41 vs SMA200 738.34, 3 closes below). Core SPYM 49.2% vs 50% target, HOLD.
+
+### Cadence
+| Day | pre-market | market-open | midday | eod |
+|---|---|---|---|---|
+| 2026-12-28 | OK | OK | OK | OK |
+| 2026-12-29 | OK | OK | OK | OK |
+| 2026-12-30 | OK | OK | OK | OK |
+| 2026-12-31 | OK | OK | OK | OK |
+| 2027-01-01 | SKIPPED | SKIPPED | SKIPPED | SKIPPED |
+
+### Execution
+- Planned orders: 0 | with an outcome line: n/a | filled: 0 | stops verified: n/a (no satellite fills; PG and WELL stops live every EOD)
+- Closed trades: none.
+- 12-30 midday: KS-7 stale data failed (SPYM last trade 17 min old > 15) and blocked buys for that run only; recorded, no order depended on it.
+
+### Pipeline
+- Research days with ≥2 candidates from ≥2 sectors: 4/4 (12-28 PG/CMG/NUE/RTX/SO; 12-29; 12-30; 12-31 AMT/NUE/CMG/RTX).
+- Timing blocks cited outside EVENTS.md: 0. Every skip was G9 (positions 2/2 in risk-off, sats above 35%).
+
+### News sleeve
+GATE: NOT MET — scanner uptime 89% < 95%; no bucket passes (n>=40, mean>0, median>0, t>=2.0, both halves>0, bull). Weeks scanned 8.7 (need 6), signals scored at d3 644 (need 150), uptime 28d 89% (need 95%).
+Tradeable buckets: none.
+
+### Grade: B
+Caps applied: none. PASS candidates existed on 12-28..12-31 but SAT_SLOTS=0 (2/2 in risk-off), so the no-entry cap does not apply; cadence all OK; 0 EODs below floor.
+Clean process all week (every skip has a gate, stops live, every run committed); B not A because the week produced no entries or decisions to test the process, and the 12-30 midday KS-7 trip shows data-age fragility.
+
+### What worked / What didn't
+- Worked: full cadence after last week's gaps; core held in band; the 50% risk-off core lost less than SPY (phase -4.94% vs -6.01% at 12-31).
+- Didn't: the bot is in a risk-off cycle with satellites stuck at 2/2 and PASS names (CMG, SO, RTX, NUE) unused; SPY week/max-DD figure unavailable at run time again.
+
+### Lessons
+- None new this week.
+
+### Rule changes (only via `scripts/rules.py`)
+- Status: HARD_LIMITS=ok | DRIFT=none | BUDGET param changes 0/2, watchlist 0/5
+- Reviews decided: A002 KEPT (invested 71.8-72.2% on 4/4 EODs vs floor 45%; phase -4.88% vs SPY -6.01% at 12-31; phase max DD -7.72% but SPY max DD unavailable, so the revert test is unverified; rebound case untested). A003 KEPT, untested (no risk-on stretch with full slots since 12-02). A004 KEPT, untested (0 KS-11 trips since 12-02).
+- New: none (no problem met the ≥3-occurrence bar).
+- Refused: none
+- Events runway: last date 2027-12-10, nothing to add.
+- UNDER_REVIEW=none
+
+### Change requests for the user
+- Max DD since start is -7.72% against the 8% graduation limit; SPY's max DD over the phase is not printed by any script, so graduation item 7 cannot be verified. Request: have ks.py --week print SPY max DD (and SPY week when the latest bar is the prior day).
+- Scheduler: no missed runs this week; the earlier cadence gaps remain in the record.
+
+### Graduation checklist
+1. 🟡 Clean OK/SKIPPED streak restarted 12-23; about 7 clean trading days, need 15.
+2. ✅ Core bought day 1; later rebalances filled (11-23 sell, 12-02/12-04 buys).
+3. 🟡 Satellite entries/closes with stops: 0 entries this week; earlier closed trades XLE, ABBV, JNJ, KO; full count not recounted.
+4. 🟡 Invested ≥70% on 4/4 EODs this week (71.8-72.2%); earlier risk-off stretches were below 70% (LESSONS 11-27).
+5. 🟡 Candidate coverage 4/4 this week; 12-15, 12-21, 12-22 had no research record earlier.
+6. ✅ Zero timing blocks outside the closed list.
+7. 🟡 Max DD -7.72% (≤8%); SPY max DD unavailable, so the +1pp test is unverified.
+8. 🟡 Phase -4.88% vs SPY phase -6.01% at 12-31 EOD (within range); final SPY figure unavailable.
+9. ✅ ks.py output in every EOD record; no uncaught breach.
+10. ❌ No `Reviewed:` lines yet.
+11. 🟡 Day-1 mechanics test not re-verified (STRESS_TEST.md is the user's).
+
+Reviewed:
