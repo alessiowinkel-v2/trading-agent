@@ -1409,3 +1409,7 @@ KS failing: none
 MISSING_COMMITS: none
 **Notes:** Quiet day, no orders; equity -0.82% vs SPY -0.85%, phase -4.94% vs SPY -6.01%. Both satellites stopped, MAINTENANCE none. Next session 2027-01-04 (01-01 market holiday); no blocking event until NFP 2027-01-08.
 Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=n/a
+
+### 2027-01-01 — market-open: SKIPPED (market closed)
+- Preflight exit 30: not a trading day (NEXT_OPEN 2027-01-04).
+Health: run 10:12 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
