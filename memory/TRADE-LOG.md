@@ -1413,3 +1413,6 @@ Health: run 16:37 ET | preflight=0 | mode=PAPER | ks=0 | notify=ok | perplexity=
 ### 2027-01-01 — market-open: SKIPPED (market closed)
 - Preflight exit 30: not a trading day (NEXT_OPEN 2027-01-04).
 Health: run 10:12 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
+### 2027-01-01 — midday: SKIPPED (market closed)
+- Preflight exit 30: not a trading day (NEXT_OPEN 2027-01-04).
+Health: run 13:10 ET | preflight=30 | mode=PAPER | ks=n/a | notify=n/a | perplexity=n/a
